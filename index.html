@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MQ9LXHWQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rashed Rahman | Digital Marketer &amp; GoHighLevel CRM Specialist</title>
@@ -467,6 +473,10 @@ form.addEventListener('submit',async e=>{e.preventDefault();
   const d=await r.json().catch(()=>({}));
   if(!r.ok||d.success!==true)throw new Error(d.message||'failed');
   form.reset();out.textContent='Message sent. I\'ll get back to you soon.';btn.textContent='Sent';
+  window.dataLayer=window.dataLayer||[];
+  window.dataLayer.push({event:'generate_lead',form_id:'contact_form',form_name:'Portfolio contact form',form_location:'home_contact_section',lead_has_phone:ph?'yes':'no'});
+  try{sessionStorage.setItem('lead_sent','1')}catch(_){}
+  setTimeout(()=>{location.href='/thank-you'},600);
   setTimeout(()=>{btn.disabled=false;btn.textContent='Send Message'},4000);
  }catch(err){
   out.textContent='Your message could not be sent. Please email rashed154324@gmail.com or message me on WhatsApp at +880 1839 697854.';
