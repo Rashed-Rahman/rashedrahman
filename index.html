@@ -366,10 +366,15 @@ footer nav{display:flex;gap:20px;flex-wrap:wrap}footer a{text-decoration:none}fo
 .top{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:999px;min-height:44px;padding:0 16px;font:inherit;cursor:pointer}
 </style>
 </main>
+<style>
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:50;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;font-size:15px;box-shadow:0 14px 40px -12px rgba(0,0,0,.5);transition:opacity .25s,transform .25s;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <footer><div class="wrap">
   <a class="logo" href="#top" aria-label="Rashed Rahman"><svg viewBox="203.7 343.0 392.5 114.1"><use href="#logo"/></svg></a>
   <span>© 2026 Rashed Rahman. Bengali (native), English (professional)</span>
-  <nav><a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener">LinkedIn</a><a href="mailto:rashed154324@gmail.com">Email</a><a href="https://wa.me/8801839697854" rel="noopener">WhatsApp</a><a href="/Rashed-Rahman-Resume.pdf" download="Rashed-Rahman-Resume.pdf">Resume</a></nav>
+  <nav><a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener">LinkedIn</a><a href="mailto:rashed154324@gmail.com">Email</a><a href="https://wa.me/8801839697854" rel="noopener">WhatsApp</a><a href="/Rashed-Rahman-Resume.pdf" download="Rashed-Rahman-Resume.pdf">Resume</a><a href="/privacy-policy">Privacy Policy</a></nav>
   <button class="top" id="totop">Back to top ↑</button>
 </div></footer>
 
@@ -387,6 +392,14 @@ if(REVIEWS.length){
  tr.style.setProperty('--dur',Math.max(30,REVIEWS.length*12)+'s');
  document.getElementById('reviews').hidden=false;
 }
+
+const toast=document.getElementById('toast');let tt;
+const show=m=>{toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),3500)};
+document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.addEventListener('click',()=>{
+ const addr=a.getAttribute('href').slice(7).split('?')[0];
+ const done=()=>show('Email address copied: '+addr);
+ try{navigator.clipboard.writeText(addr).then(done,()=>show('Email me at '+addr))}catch(_){show('Email me at '+addr)}
+}));
 const menu=document.getElementById('menu'),links=document.getElementById('links');
 menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
 links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
