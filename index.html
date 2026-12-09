@@ -353,10 +353,10 @@ form.addEventListener('submit',async e=>{e.preventDefault();
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){out.textContent='Check your email address.';return}
  btn.disabled=true;btn.textContent='Sending…';out.textContent='';
  try{
-  const r=await fetch('https://formsubmit.co/ajax/rashed154324@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-   body:JSON.stringify({name:n,email:m,phone:ph||'Not given',message:t,_subject:'New portfolio inquiry from '+n,_replyto:m,_template:'table',_captcha:'false'})});
+  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+   body:JSON.stringify({access_key:'5c883856-353b-47f7-acb4-f6d8ff50e9b1',subject:'New portfolio inquiry from '+n,from_name:'Rashed Rahman website',name:n,email:m,phone:ph||'Not given',message:t,botcheck:false})});
   const d=await r.json().catch(()=>({}));
-  if(!r.ok||String(d.success)!=='true')throw new Error(d.message||'failed');
+  if(!r.ok||d.success!==true)throw new Error(d.message||'failed');
   form.reset();out.textContent='Message sent. I\'ll get back to you soon.';btn.textContent='Sent';
   setTimeout(()=>{btn.disabled=false;btn.textContent='Send Message'},4000);
  }catch(err){
