@@ -301,6 +301,7 @@ input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg)
 textarea{min-height:130px;resize:vertical}
 input:focus,textarea:focus{border-color:var(--g);outline:none}
 .msg{font-size:15px;color:var(--gt);min-height:1.2em}
+button[disabled]{opacity:.7;cursor:wait}
 @media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
 </style>
 <section class="band contact" id="contact"><div class="wrap">
@@ -345,13 +346,24 @@ document.getElementById('totop').addEventListener('click',()=>window.scrollTo({t
 const fill=()=>document.querySelectorAll('.bar s').forEach(s=>s.style.width=s.dataset.w+'%');
 requestAnimationFrame(()=>setTimeout(fill,250));
 const form=document.getElementById('form'),out=document.getElementById('f-out');
-form.addEventListener('submit',e=>{e.preventDefault();
+const btn=form.querySelector('button[type=submit]');
+form.addEventListener('submit',async e=>{e.preventDefault();
  const n=document.getElementById('f-name').value.trim(),m=document.getElementById('f-email').value.trim(),ph=document.getElementById('f-phone').value.trim(),t=document.getElementById('f-msg').value.trim();
  if(!n||!m||!t){out.textContent='Fill in your name, email and message.';return}
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){out.textContent='Check your email address.';return}
- const href='mailto:rashed154324@gmail.com?subject='+encodeURIComponent('Project inquiry from '+n)+'&body='+encodeURIComponent(t+'\n\n'+n+'\n'+m+(ph?'\n'+ph:''));
- const a=document.createElement('a');a.href=href;a.click();
- out.textContent='Your email app should open with the message ready to send. If it doesn\'t, write to rashed154324@gmail.com.';});
+ btn.disabled=true;btn.textContent='Sending…';out.textContent='';
+ try{
+  const r=await fetch('https://formsubmit.co/ajax/rashed154324@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+   body:JSON.stringify({name:n,email:m,phone:ph||'Not given',message:t,_subject:'New portfolio inquiry from '+n,_replyto:m,_template:'table',_captcha:'false'})});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok||String(d.success)!=='true')throw new Error(d.message||'failed');
+  form.reset();out.textContent='Message sent. I\'ll get back to you soon.';btn.textContent='Sent';
+  setTimeout(()=>{btn.disabled=false;btn.textContent='Send Message'},4000);
+ }catch(err){
+  out.textContent='Your message could not be sent. Please email rashed154324@gmail.com or message me on WhatsApp at +880 1839 697854.';
+  btn.disabled=false;btn.textContent='Send Message';
+ }
+});
 }
 </script>
 </body>
