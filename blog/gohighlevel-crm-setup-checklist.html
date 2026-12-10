@@ -115,10 +115,17 @@ p{margin:0}a{color:inherit}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
 .chips button{font:600 14.5px/1 Archivo,sans-serif;color:var(--mut);background:none;border:1.5px solid var(--line);border-radius:999px;min-height:42px;padding:0 16px;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:var(--on)}
+.pc{cursor:pointer}
+.pc h3{transition:color .2s}.pc:hover h3,.pc:focus-visible h3{color:var(--gt)}
+.pc .rd{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--gt);margin-top:6px}
+.pc .rd span{transition:transform .2s}.pc:hover .rd span,.pc:focus-visible .rd span{transform:translateX(4px)}
+.pc.feat .rd.btn{align-self:flex-start;margin-top:14px;color:var(--on)}
+.pc.feat:hover .rd.btn{filter:brightness(1.08)}
+.follow{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;color:var(--mut);font-size:16px}.follow .btn{color:var(--ink)}
 .pc.hide{display:none}
 .feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(24px,4vw,44px);background:linear-gradient(150deg,color-mix(in srgb,var(--g) 16%,var(--bg2)),var(--bg2) 60%)}
-.feat>div{display:flex;flex-direction:column;gap:10px}.feat h3{font-size:clamp(24px,2.8vw,32px)}.feat .tl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.feat .tl li{padding-left:22px;position:relative;color:var(--ink);font-size:15.5px}.feat .tl li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--g)}
+.feat>div{display:flex;flex-direction:column;gap:10px}.feat h3{font-size:clamp(24px,2.8vw,32px)}.feat .tk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.feat .tk li{padding-left:22px;position:relative;color:var(--ink);font-size:15.5px}.feat .tk li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--g)}
 .empty{margin-top:30px;color:var(--mut)}
 @media(max-width:760px){.bhead,.feat{grid-template-columns:1fr}.author{flex-wrap:wrap}.author .btn{margin-left:0}}
 </style>
@@ -206,7 +213,7 @@ p{margin:0}a{color:inherit}
 <p>If you'd like help setting up or fixing a GoHighLevel account, <a href="/#contact">get in touch</a>.</p></div>
 <section class="faqb"><h2>Frequently asked questions</h2><details><summary>How long does a GoHighLevel CRM setup take?</summary><p>A basic account with one pipeline and a contact form can be ready in a few days. A full build with dozens of custom fields, several forms, email templates and automated workflows usually takes a few weeks, because each phase should be checked before the next one starts.</p></details><details><summary>What should I set up first in GoHighLevel?</summary><p>Start with custom fields. Pipelines, forms, email templates and workflows all reference fields, so building them first prevents &#x27;field not found&#x27; errors later.</p></details><details><summary>Can GoHighLevel capture leads from Facebook and Google Ads?</summary><p>Yes. Meta lead ad forms and Google Ads lead forms can be connected so each new lead lands in your GoHighLevel pipeline automatically, ready for follow-up workflows.</p></details><details><summary>Do I need a developer to set up GoHighLevel?</summary><p>No. Most of GoHighLevel is configured in its own interface. You need someone methodical who plans the data structure first and tests every step, more than you need someone who writes code.</p></details><details><summary>Why do GoHighLevel workflows break?</summary><p>The most common cause is a missing dependency: a workflow refers to a custom field, pipeline stage, form or email template that was never created or was named differently. Checking each phase before building workflows avoids this.</p></details></section>
 <aside class="author"><img src="/rashed-rahman.webp" alt="Rashed Rahman" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>Digital Marketer &amp; GoHighLevel CRM Specialist. I help businesses grow their audience and turn it into leads.</p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
-</article></main>
+</article><section class="related"><h2>Keep reading</h2><div class="cards"><a class="pc" href="/blog/dental-practice-google-reviews" data-cat="Dental Marketing"><span class="cat">Dental Marketing</span><h3>How Dentists Can Get More Google Reviews (Without Breaking Google&#x27;s Rules or HIPAA)</h3><p>A practical system for dental practices to earn more Google reviews, stay within Google&#x27;s review policy, and reply to reviews without exposing patient information.</p><span class="m">10 December 2026 · 6 min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a></div></section></main>
 
 <style>
 footer{border-top:1px solid var(--line);padding:30px max(5vw,18px)}
