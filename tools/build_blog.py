@@ -143,10 +143,17 @@ CSS = """<style>
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
 .chips button{font:600 14.5px/1 Archivo,sans-serif;color:var(--mut);background:none;border:1.5px solid var(--line);border-radius:999px;min-height:42px;padding:0 16px;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:var(--on)}
+.pc{cursor:pointer}
+.pc h3{transition:color .2s}.pc:hover h3,.pc:focus-visible h3{color:var(--gt)}
+.pc .rd{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--gt);margin-top:6px}
+.pc .rd span{transition:transform .2s}.pc:hover .rd span,.pc:focus-visible .rd span{transform:translateX(4px)}
+.pc.feat .rd.btn{align-self:flex-start;margin-top:14px;color:var(--on)}
+.pc.feat:hover .rd.btn{filter:brightness(1.08)}
+.follow{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;color:var(--mut);font-size:16px}.follow .btn{color:var(--ink)}
 .pc.hide{display:none}
 .feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(24px,4vw,44px);background:linear-gradient(150deg,color-mix(in srgb,var(--g) 16%,var(--bg2)),var(--bg2) 60%)}
-.feat>div{display:flex;flex-direction:column;gap:10px}.feat h3{font-size:clamp(24px,2.8vw,32px)}.feat .tl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.feat .tl li{padding-left:22px;position:relative;color:var(--ink);font-size:15.5px}.feat .tl li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--g)}
+.feat>div{display:flex;flex-direction:column;gap:10px}.feat h3{font-size:clamp(24px,2.8vw,32px)}.feat .tk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.feat .tk li{padding-left:22px;position:relative;color:var(--ink);font-size:15.5px}.feat .tk li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--g)}
 .empty{margin-top:30px;color:var(--mut)}
 @media(max-width:760px){.bhead,.feat{grid-template-columns:1fr}.author{flex-wrap:wrap}.author .btn{margin-left:0}}
 </style>"""
@@ -157,11 +164,11 @@ def card(p, featured=False):
         tl = "".join(f"<li>{e(t)}</li>" for t in p["tldr"][:3])
         return (f'<a class="pc feat" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}"><div>'
                 f'<span class="cat">Latest · {e(p["category"])}</span><h3>{e(p["title"])}</h3>'
-                f'<p>{e(p["description"])}</p><span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span></div>'
-                f'<ul class="tl">{tl}</ul></a>')
+                f'<p>{e(p["description"])}</p><span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd btn pri">Read the article <span aria-hidden="true">→</span></span></div>'
+                f'<ul class="tk">{tl}</ul></a>')
     return (f'<a class="pc" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}"><span class="cat">{e(p["category"])}</span>'
             f'<h3>{e(p["title"])}</h3><p>{e(p["description"])}</p>'
-            f'<span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span></a>')
+            f'<span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a>')
 
 
 def build_post(p, posts):
@@ -214,7 +221,7 @@ def build_index(posts):
 <p class="lede" style="margin:0">Practical guides on SEO, AI search, paid ads, GoHighLevel and email marketing, written from real campaigns. New posts every weekday.</p></div>
 {('<div class="chips" role="group" aria-label="Filter by topic">' + chips + '</div>') if len(cats) > 1 else ''}
 <div class="cards" style="margin-top:28px">{cards}</div>
-<p style="margin-top:36px;color:var(--mut);font-size:15px">Follow along with the <a href="/blog/rss.xml" style="color:var(--gt);font-weight:600">RSS feed</a>.</p>
+<p class="follow">Get new posts on LinkedIn <a class="btn" href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">Follow me ↗</a></p>
 </main>
 <script>{{const b=document.querySelectorAll('.chips button'),c=document.querySelectorAll('.cards .pc');
 b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-pressed',y===x));const f=x.dataset.f;c.forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f))}}));}}</script>"""
