@@ -21,6 +21,9 @@ SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, te
 - B.Sc. in Statistics, Noakhali Science & Technology University (2019 to 2022)
 - Co-author, "Assessing the impact of climatic factors on dengue fever transmission in Bangladesh", Aerobiologia (Springer Nature, 2024): https://doi.org/10.1007/s10453-024-09814-0
 
+## Latest blog posts
+- [GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through](https://www.rashedrahman.com/blog/gohighlevel-crm-setup-checklist): A practical GoHighLevel setup checklist from a real 58-field CRM build: custom fields, pipelines, forms, lead sources, email templates and the checks to run before workflows.
+
 ## Links
 - [Portfolio](https://www.rashedrahman.com/)
 - [Resume (PDF)](https://www.rashedrahman.com/Rashed-Rahman-Resume.pdf)

@@ -1,0 +1,80 @@
+# Blog guide for www.rashedrahman.com
+
+This file is the rulebook for writing and publishing a blog post. Follow it exactly.
+
+## How the blog works
+
+- Each post is one Markdown file in `_posts/`, named `YYYY-MM-DD-slug.md`.
+- `python3 tools/build_blog.py` turns every post into `blog/<slug>.html` and rebuilds `blog/index.html`, `blog/rss.xml`, `sitemap.xml` and the "Latest blog posts" section of `llms.txt`.
+- Rashed uploads the changed files to GitHub himself; Vercel then publishes them in about 30 seconds.
+- `blog/rss.xml` is read by a social tool that shares each new post to LinkedIn automatically.
+- Never edit files in `blog/` by hand. They are regenerated on every build.
+- Do not change any other file in the repository (index.html, privacy-policy.html, vercel.json and so on).
+
+## Topic schedule (by weekday, Asia/Dhaka time)
+
+| Day | Category (use exactly) | Audience |
+|---|---|---|
+| Monday | `SEO & AI Search` | Small businesses: SEO, local SEO, GEO and AEO (ChatGPT, Gemini, Perplexity, AI Overviews) |
+| Tuesday | `Paid Ads` | Small businesses: Google Ads, Meta Ads, LinkedIn, TikTok and YouTube Ads |
+| Wednesday | `CRM & Automation` | GoHighLevel and CRM buyers: setup, workflows, lead tracking, automation |
+| Thursday | `Dental Marketing` | Dentists and dental practices: patient acquisition, local SEO, ads, reviews |
+| Friday | Rotate: `Email Marketing`, `Social Media`, `Analytics`, `Case Studies` | Businesses hiring a marketer, recruiters and hiring managers |
+
+Pick the category for today's weekday. On Fridays, use the category of the four that was used least recently.
+
+## Choosing the topic
+
+1. List the titles already in `_posts/` and never repeat or closely overlap one.
+2. Use web search to find what people in the audience are actively asking right now (People Also Ask, Reddit and Quora questions, recent platform changes in the last 30 days, Google Search Central and Meta or Google Ads announcements).
+3. Choose one specific, high-intent question that a potential client would search, such as "How much should a dental practice spend on Google Ads?". Prefer long-tail, question-style topics a small site can rank for and AI engines quote.
+4. Check the top results for that query and plan to cover what they miss (the content gap).
+
+## Writing rules
+
+- 1,200 to 1,800 words. Plain, direct British English (optimise, colour), short paragraphs, written in the first person as Rashed.
+- Start with a 2–3 sentence direct answer to the title's question, so AI engines and featured snippets can quote it.
+- Use H2s phrased the way people search, and H3s for steps. Include at least one table or numbered list.
+- Every factual claim about platforms, prices, policies or statistics must come from a source found today. Link the source inline (official docs preferred). If a fact can't be verified, leave it out.
+- Never invent results, clients, quotes, testimonials or statistics. The ONLY personal results you may mention are these, exactly as written:
+  - Grew Dentallab.com's Facebook from under 500 to 14.6K followers and LinkedIn from under 300 to 2,400+ in 2026; one reel passed 2M views.
+  - Built a GoHighLevel CRM from a 141-page setup guide: 58 custom fields across 14 sections, pipeline, forms, email templates, workflows; every website form and lead ad feeds it.
+  - Meta Ads lead generation: 470 leads at $0.70 cost per lead.
+  - Review request email: 811 delivered, 31.3% open rate, 2.5% click rate, 10+ new Google reviews.
+  - Reactivation email to 3,644 inactive clients: 19.3% open rate.
+  - Woodhouse Spa (3 locations, 6 profiles, 30K+ followers): Instagram follows up 1,400% Kingston, 910% St. Pete, 422% Red Bank year over year; Red Bank Instagram views up 160% to 148K and interactions up 908% to 3.6K.
+  - Set up GTM, GA4, Search Console and Bing Webmaster Tools on 5 sites.
+- Mention a personal result only where it genuinely supports the point. Do not force one into every post.
+- No medical or legal advice in dental posts; stick to marketing.
+- End with a short "The bottom line" section and one sentence linking to `/#contact`.
+- Link to one or two earlier posts in `/blog/<slug>` where relevant.
+
+## Front matter template
+
+```
+---
+title: "Question-style or benefit-led title, under 70 characters if possible"
+seo_title: "Optional, max ~60 characters, ends with | Rashed Rahman"
+description: "140–155 characters. States the answer or benefit and includes the main keyword."
+slug: lowercase-words-with-hyphens
+date: YYYY-MM-DDTHH:MM:00+06:00
+category: "One category from the schedule above"
+keywords: [main keyword, 3–5 related keywords]
+tldr:
+  - "Three or four one-sentence key takeaways."
+faq:
+  - q: "A real question people search, related to the post"
+    a: "A 2–3 sentence self-contained answer."
+---
+```
+
+Include 4 or 5 FAQ items. They are rendered on the page and added as FAQPage structured data.
+
+## Publishing steps
+
+1. `pip install --break-system-packages markdown pyyaml` if needed.
+2. Write the post to `_posts/`. Set `date` to the current Asia/Dhaka time (it must not be in the future, or the post will be held back).
+3. Run `python3 tools/build_blog.py`. Fix any error it prints and run it again.
+4. Check that `blog/<slug>.html` exists and that the new post is listed in `blog/rss.xml` and `sitemap.xml`.
+5. Hand over only the changed files: the new `_posts/` file, everything in `blog/`, `sitemap.xml` and `llms.txt`, for Rashed to upload to GitHub.
+6. Report the title, URL (`https://www.rashedrahman.com/blog/<slug>`), category, target query, and sources used.
