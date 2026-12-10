@@ -1,0 +1,56 @@
+/* Shared interactions for www.rashedrahman.com */
+.sprog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--g);z-index:60;pointer-events:none}
+.nav{transition:box-shadow .3s,background .3s}
+.nav.scrolled{box-shadow:0 10px 30px -18px rgba(0,0,0,.55)}
+.nav ul a.active{color:var(--gt);border-bottom-color:var(--g)}
+.menu{position:relative}
+.menu svg path{transition:transform .25s,opacity .2s;transform-origin:center}
+.menu[aria-expanded=true] svg{opacity:0}
+.menu[aria-expanded=true]::before,.menu[aria-expanded=true]::after{content:"";position:absolute;left:12px;right:12px;top:50%;height:2px;border-radius:2px;background:currentColor}
+.menu[aria-expanded=true]::before{transform:rotate(45deg)}.menu[aria-expanded=true]::after{transform:rotate(-45deg)}
+@media(max-width:860px){
+ .nav ul{display:flex!important;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .22s,transform .22s,visibility 0s .22s;box-shadow:0 24px 40px -24px rgba(0,0,0,.6)}
+ .nav ul.open{visibility:visible;opacity:1;transform:none;transition:opacity .22s,transform .22s}
+ .nav ul a{border-bottom:0!important}
+ .nav ul a.active{color:var(--gt)}
+ body.menu-open{overflow:hidden}
+}
+.totop{position:fixed;right:18px;bottom:18px;z-index:55;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s,border-color .2s;box-shadow:0 14px 30px -16px rgba(0,0,0,.6)}
+.totop.on{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{border-color:var(--g);color:var(--gt)}
+.totop svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+/* hover polish */
+.stat{transition:background .25s}
+.stat:hover{background:rgba(7,20,10,.07)}
+.tq{transition:transform .25s,border-color .25s}
+.tq:hover{transform:translateY(-4px);border-color:var(--g)}
+.chips span{transition:border-color .2s,color .2s,background .2s}
+.chips span:hover{border-color:var(--g);color:var(--gt)}
+.certs span{transition:border-color .2s}.certs span:hover{border-color:var(--g)}
+.help div{transition:transform .25s}.help div:hover{transform:translateY(-4px)}
+.case{transition:transform .25s,border-color .25s}
+.case:hover{border-color:color-mix(in srgb,var(--g) 60%,var(--line))}
+.tl>li h3{transition:color .2s}
+.tl>li:hover h3{color:var(--gt)}
+.tl>li:hover::before{background:var(--g)}
+.tl{--fill:0%}
+.tl::after{content:"";position:absolute;left:7px;top:10px;width:2px;height:calc((100% - 20px) * var(--fill) / 100%);background:var(--g);transition:height .15s linear}
+.visual{transition:transform .2s ease-out;will-change:transform}
+.visual .me{transition:transform .2s ease-out}
+.btn{transition:transform .15s,filter .2s,border-color .2s,background .2s}
+.btn:active{transform:scale(.97)}
+/* form feedback */
+.err-msg{font-size:13.5px;font-weight:500;color:#E5736B;min-height:0}
+input.invalid,textarea.invalid{border-color:#E5736B!important}
+input.valid,textarea.valid{border-color:color-mix(in srgb,var(--g) 70%,var(--line))}
+/* responsive refinements */
+@media(max-width:480px){
+ .hero .cta{flex-direction:column}.hero .cta .btn{justify-content:center}
+ .links .btn{flex:1 1 calc(50% - 6px);justify-content:center}
+ .stat b{font-size:28px}.stat span{font-size:14px}
+ .tabs button{padding:0 14px}
+}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.visual,.visual .me{transform:none!important}.tl::after{transition:none}}
+@media (hover:none){.visual{transform:none!important}}
