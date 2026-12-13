@@ -123,7 +123,8 @@ CSS = """<style>
 .tw{overflow-x:auto;margin-top:20px;-webkit-overflow-scrolling:touch}.tw:focus-visible{outline:2px solid var(--g)}
 .prose table{min-width:520px;width:100%;border-collapse:collapse;font-size:15.5px}
 .prose th,.prose td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}.prose th{color:var(--ink)}
-.prose code{font-size:.9em;padding:2px 6px;border-radius:6px;background:var(--bg2)}
+.prose code{font-size:.9em;padding:2px 6px;border-radius:6px;background:var(--bg2);overflow-wrap:anywhere}
+.prose pre{margin:20px 0 0;padding:18px 20px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);overflow-x:auto;font-size:14.5px;line-height:1.6}.prose pre code{padding:0;background:none;overflow-wrap:normal}
 .faqb{margin-top:54px}.faqb h2{font-size:clamp(24px,2.8vw,30px)}
 .faqb details{border-top:1px solid var(--line)}.faqb details:last-child{border-bottom:1px solid var(--line)}
 .faqb summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:600;font-size:17px}
@@ -174,7 +175,7 @@ def card(p, featured=False):
 
 def build_post(p, posts):
     url = f"{SITE}/blog/{p['slug']}"
-    body_html = markdown.markdown(p["body_md"], extensions=["tables", "sane_lists", "attr_list"])
+    body_html = markdown.markdown(p["body_md"], extensions=["tables", "sane_lists", "attr_list", "fenced_code"])
     body_html = re.sub(r'<a href="(https?://(?!www\.rashedrahman\.com)[^"]+)"', r'<a href="\1" rel="noopener" target="_blank"', body_html)
     body_html = body_html.replace("<table>", '<div class="tw" tabindex="0" role="region" aria-label="Table">'+"<table>").replace("</table>", "</table></div>")
     faq = "".join(f"<details><summary>{e(f['q'])}</summary><p>{e(f['a'])}</p></details>" for f in p["faq"])
