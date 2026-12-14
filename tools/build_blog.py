@@ -26,6 +26,7 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://www.rashedrahman.com"
 AUTHOR_ID = SITE + "/#person"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SHELL = open(os.path.join(ROOT, "tools", "shell.html"), encoding="utf-8").read()
 REQUIRED = ["title", "description", "slug", "date", "category", "tldr", "faq"]
 CATEGORIES = ["SEO & AI Search", "Paid Ads", "CRM & Automation", "Email Marketing",
@@ -83,14 +84,15 @@ def fmt_date(d):
     return d.strftime("%-d %B %Y")
 
 
-def page(title, desc, url, body, schema, robots="index, follow, max-image-preview:large", og_type="article"):
+def page(title, desc, url, body, schema, robots="index, follow, max-image-preview:large", og_type="article", og_image=SITE + "/og-image.png"):
     social = (
         f'<meta property="og:type" content="{og_type}">\n'
         f'<meta property="og:site_name" content="Rashed Rahman">\n'
         f'<meta property="og:title" content="{e(title)}">\n'
         f'<meta property="og:description" content="{e(desc)}">\n'
         f'<meta property="og:url" content="{url}">\n'
-        f'<meta property="og:image" content="{SITE}/og-image.png">\n'
+        f'<meta property="og:image" content="{og_image}">\n'
+        f'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
         f'<meta name="twitter:card" content="summary_large_image">\n'
         f'<link rel="alternate" type="application/rss+xml" title="Rashed Rahman blog" href="{SITE}/blog/rss.xml">\n'
         f'<link rel="canonical" href="{url}">'
@@ -157,6 +159,9 @@ CSS = """<style>
 .feat>div{display:flex;flex-direction:column;gap:10px}.feat h3{font-size:clamp(24px,2.8vw,32px)}.feat .tk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .feat .tk li{padding-left:22px;position:relative;color:var(--ink);font-size:15.5px}.feat .tk li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--g)}
 .empty{margin-top:30px;color:var(--mut)}
+.cover{display:block;width:100%;height:auto;aspect-ratio:1200/630;margin-top:30px;border-radius:20px;border:1px solid var(--line);background:#0A1A0E}
+.pc{overflow:hidden}.pc .pi{display:block;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:1200/630;margin:-24px -24px 8px;border-bottom:1px solid var(--line);background:#0A1A0E}
+.feat .fi{display:block;width:100%;height:auto;aspect-ratio:1200/630;border-radius:16px;border:1px solid var(--line);background:#0A1A0E}
 @media(max-width:760px){.bhead,.feat{grid-template-columns:1fr}.author{flex-wrap:wrap}.author .btn{margin-left:0}}
 </style>"""
 
@@ -167,8 +172,8 @@ def card(p, featured=False):
         return (f'<a class="pc feat" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}"><div>'
                 f'<span class="cat">Latest · {e(p["category"])}</span><h3>{e(p["title"])}</h3>'
                 f'<p>{e(p["description"])}</p><span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd btn pri">Read the article <span aria-hidden="true">→</span></span></div>'
-                f'<ul class="tk">{tl}</ul></a>')
-    return (f'<a class="pc" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}"><span class="cat">{e(p["category"])}</span>'
+                f'<img class="fi" src="{p["img"]}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>')
+    return (f'<a class="pc" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}"><img class="pi" src="{p["img"]}" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">{e(p["category"])}</span>'
             f'<h3>{e(p["title"])}</h3><p>{e(p["description"])}</p>'
             f'<span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a>')
 
@@ -189,6 +194,7 @@ def build_post(p, posts):
 <p class="crumbs"><a href="/">Home</a> / <a href="/blog">Blog</a> / {e(p['category'])}</p>
 <h1>{e(p['title'])}</h1>
 <p class="meta"><span class="cat">{e(p['category'])}</span><span>By <a href="/" style="color:inherit">Rashed Rahman</a></span><time datetime="{p['date'].isoformat()}">{fmt_date(p['date'])}</time><span>{p['minutes']} min read</span></p>
+<img class="cover" src="{p['img']}" alt="{e(p.get('image_alt') or p['title'])}" width="1200" height="630" fetchpriority="high">
 <aside class="tldr"><h2>Key takeaways</h2><ul>{tldr}</ul></aside>
 <div class="prose">{body_html}</div>
 <section class="faqb"><h2>Frequently asked questions</h2>{faq}</section>
@@ -199,7 +205,7 @@ def build_post(p, posts):
          "url": url, "mainEntityOfPage": url, "datePublished": p["date"].isoformat(),
          "dateModified": (p.get("updated") or p["date"]).isoformat() if not isinstance(p.get("updated"), str) else p["updated"],
          "author": {"@id": AUTHOR_ID, "@type": "Person", "name": "Rashed Rahman", "url": SITE + "/"},
-         "publisher": {"@id": AUTHOR_ID}, "image": SITE + "/og-image.png", "articleSection": p["category"],
+         "publisher": {"@id": AUTHOR_ID}, "image": {"@type": "ImageObject", "url": p["og"], "width": 1200, "height": 630}, "articleSection": p["category"],
          "keywords": ", ".join(p.get("keywords", [])), "wordCount": p["words"], "inLanguage": "en",
          "isPartOf": {"@id": SITE + "/blog#blog"}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"],
@@ -209,7 +215,7 @@ def build_post(p, posts):
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog"},
             {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]}]}
     title = p.get("seo_title") or f"{p['title']} | Rashed Rahman"
-    return page(title, p["description"], url, body, schema)
+    return page(title, p["description"], url, body, schema, og_image=p["og"])
 
 
 def build_index(posts):
@@ -248,7 +254,7 @@ def build_rss(posts):
         link = f"{SITE}/blog/{p['slug']}"
         items += (f"<item><title>{e(p['title'])}</title><link>{link}</link><guid isPermaLink=\"true\">{link}</guid>"
                   f"<pubDate>{format_datetime(p['date'])}</pubDate><category>{e(p['category'])}</category>"
-                  f"<description>{e(p['description'])}</description></item>\n")
+                  f"<description>{e(p['description'])}</description><enclosure url=\"{p['og']}\" type=\"image/png\" length=\"0\"/></item>\n")
     built = format_datetime(posts[0]["date"]) if posts else format_datetime(dt.datetime.now(dt.timezone.utc))
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
@@ -265,7 +271,7 @@ def build_sitemap(posts):
     urls = [(SITE + "/", today, "monthly", "1.0", SITE + "/rashed-rahman.jpg"),
             (SITE + "/blog", posts[0]["date"].date().isoformat() if posts else today, "daily", "0.8", None),
             (SITE + "/privacy-policy", "2026-12-09", "yearly", "0.3", None)]
-    urls += [(f"{SITE}/blog/{p['slug']}", p["date"].date().isoformat(), "monthly", "0.7", None) for p in posts]
+    urls += [(f"{SITE}/blog/{p['slug']}", p["date"].date().isoformat(), "monthly", "0.7", p["og"]) for p in posts]
     body = ""
     for loc, lm, cf, pr, img in urls:
         im = f"<image:image><image:loc>{img}</image:loc></image:image>" if img else ""
@@ -289,6 +295,15 @@ def update_llms(posts):
 
 def main():
     posts = load_posts()
+    from make_covers import make
+    for p in posts:
+        if p.get("image"):
+            p["img"] = p["image"]
+            p["og"] = p.get("og_image") or (SITE + p["image"] if p["image"].startswith("/") else p["image"])
+        else:
+            make(p, ROOT)
+            p["img"] = f"/blog/img/{p['slug']}.webp"
+            p["og"] = f"{SITE}/blog/img/{p['slug']}.png"
     os.makedirs(os.path.join(ROOT, "blog"), exist_ok=True)
     keep = {p["slug"] + ".html" for p in posts} | {"index.html", "rss.xml"}
     for f in os.listdir(os.path.join(ROOT, "blog")):

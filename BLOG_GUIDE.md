@@ -70,6 +70,10 @@ faq:
 
 Include 4 or 5 FAQ items. They are rendered on the page and added as FAQPage structured data.
 
+## Feature images
+
+Every post gets a feature image automatically: `tools/make_covers.py` draws a branded 1200x630 cover from the title and category and saves it to `blog/img/<slug>.png` (social sharing) and `.webp` (on the site). A trailing "(…)" in the title is left off the cover; set `cover_title:` to choose the cover text yourself. To use your own picture instead, put it in `blog/img/` and add `image: /blog/img/<file>.webp` (and optionally `image_alt:`) to the front matter.
+
 ## Publishing steps
 
 1. `pip install --break-system-packages markdown pyyaml` if needed.
