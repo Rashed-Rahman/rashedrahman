@@ -6,6 +6,17 @@ slug: get-business-in-ai-search
 date: 2026-12-13T21:40:00+06:00
 category: "SEO & AI Search"
 keywords: [generative engine optimisation, GEO for small business, appear in ChatGPT search, AI Overviews SEO, AI search optimisation]
+linkedin: |
+  There's a lot of advice about "optimising for AI search". Google's own guidance is much simpler than most of it.
+
+  What actually helps your business show up in ChatGPT, Perplexity and Google's AI Overviews:
+
+  → Google says there are no extra requirements for AI Overviews or AI Mode. Good SEO and genuinely useful content are what count
+  → ChatGPT search needs OAI-SearchBot allowed in robots.txt; Perplexity needs PerplexityBot. Check your firewall isn't blocking them
+  → Google says you don't need llms.txt files or AI-specific rewrites for its AI features
+  → Answer real questions directly, show first-hand experience, and keep your business details consistent everywhere
+
+  Have you checked whether AI tools mention your business yet?
 tldr:
   - "Google says there are no extra requirements to appear in AI Overviews or AI Mode: good SEO and genuinely useful content are what count."
   - "To appear in ChatGPT search, allow OAI-SearchBot in your robots.txt. For Perplexity, allow PerplexityBot. Check your hosting or firewall isn't blocking them."

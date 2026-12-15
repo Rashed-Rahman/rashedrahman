@@ -6,6 +6,17 @@ slug: rank-in-google-map-pack
 date: 2026-12-14T12:20:00+06:00
 category: "SEO & AI Search"
 keywords: [rank in Google Map Pack, local 3-pack, Google Business Profile ranking, local SEO checklist, Google Maps ranking factors]
+linkedin: |
+  You can't move your business closer to every searcher. That's why the rest of your Google Business Profile matters so much.
+
+  What decides who shows in Google's Map Pack:
+
+  → Google ranks local results on relevance, distance and prominence. Two of those three you can work on
+  → The 2026 Local Search Ranking Factors survey put the primary category first out of 187 factors, with "open at the time of search" jumping to fifth
+  → Review count and rating factor into local ranking, and they decide who gets the click
+  → Keyword-stuffing your business name works until your profile gets suspended
+
+  When did you last check your primary category against your top competitors?
 tldr:
   - "Google ranks local results on relevance, distance and prominence. You can't move closer to every searcher, so relevance and prominence are where your effort goes."
   - "In the 2026 Local Search Ranking Factors survey, the primary Google Business Profile category came first out of 187 factors, and being open at the time of search jumped to fifth."

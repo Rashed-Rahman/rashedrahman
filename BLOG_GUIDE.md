@@ -11,24 +11,29 @@ This file is the rulebook for writing and publishing a blog post. Follow it exac
 - Never edit files in `blog/` by hand. They are regenerated on every build.
 - Do not change any other file in the repository (index.html, privacy-policy.html, vercel.json and so on).
 
+## Topic focus: GoHighLevel only
+
+Every new post is about GoHighLevel (GHL). The audience is business owners, agencies and marketing managers who use GHL or are deciding whether to. Older posts on other topics stay on the blog.
+
 ## Topic schedule (by weekday, Asia/Dhaka time)
 
-| Day | Category (use exactly) | Audience |
+| Day | Category (use exactly) | What it covers |
 |---|---|---|
-| Monday | `SEO & AI Search` | Small businesses: SEO, local SEO, GEO and AEO (ChatGPT, Gemini, Perplexity, AI Overviews) |
-| Tuesday | `Paid Ads` | Small businesses: Google Ads, Meta Ads, LinkedIn, TikTok and YouTube Ads |
-| Wednesday | `CRM & Automation` | GoHighLevel and CRM buyers: setup, workflows, lead tracking, automation |
-| Thursday | `Dental Marketing` | Dentists and dental practices: patient acquisition, local SEO, ads, reviews |
-| Friday | Rotate: `Email Marketing`, `Social Media`, `Analytics`, `Case Studies` | Businesses hiring a marketer, recruiters and hiring managers |
+| Monday | `GHL Setup` | Account and sub-account setup, custom fields, pipelines, forms, calendars, users and permissions, integrations, migrating from other CRMs |
+| Tuesday | `GHL Workflows` | Workflow triggers and actions, automation recipes, if/else logic, lead routing, follow-up sequences, troubleshooting |
+| Wednesday | `GHL Lead Generation` | Funnels and landing pages, Meta and Google lead ad integrations, lead forms, conversation AI, speed to lead, attribution |
+| Thursday | `GHL for Industries` | Using GHL for a specific business type: dental practices and dental labs, med spas, clinics, local services, agencies |
+| Friday | Rotate: `GHL Email & SMS`, `GHL Reporting` | Email deliverability, templates, SMS and A2P 10DLC, WhatsApp; dashboards, attribution reports, pipeline reporting |
 
-Pick the category for today's weekday. On Fridays, use the category of the four that was used least recently.
+Pick the category for today's weekday. On Fridays, use whichever of the two was used least recently.
 
 ## Choosing the topic
 
 1. List the titles already in `_posts/` and never repeat or closely overlap one.
-2. Use web search to find what people in the audience are actively asking right now (People Also Ask, Reddit and Quora questions, recent platform changes in the last 30 days, Google Search Central and Meta or Google Ads announcements).
-3. Choose one specific, high-intent question that a potential client would search, such as "How much should a dental practice spend on Google Ads?". Prefer long-tail, question-style topics a small site can rank for and AI engines quote.
+2. Use web search to find what GHL users are actively asking right now: the HighLevel help centre and changelog (ideas.gohighlevel.com/changelog), the HighLevel community and Facebook groups, Reddit (r/gohighlevel), YouTube questions and People Also Ask. Prefer features or changes from the last 30 days when there is something useful to say.
+3. Choose one specific, high-intent question that a GHL user or buyer would search, such as "How do I stop duplicate contacts in GoHighLevel?" or "GoHighLevel vs HubSpot for a dental practice". Prefer long-tail, question-style topics a small site can rank for and AI engines quote.
 4. Check the top results for that query and plan to cover what they miss (the content gap).
+5. Verify every menu path, feature name and setting against the official HighLevel help centre found today. GHL changes often; if a step can't be confirmed, leave it out or say it may differ in your account.
 
 ## Writing rules
 
@@ -45,7 +50,8 @@ Pick the category for today's weekday. On Fridays, use the category of the four 
   - Woodhouse Spa (3 locations, 6 profiles, 30K+ followers): Instagram follows up 1,400% Kingston, 910% St. Pete, 422% Red Bank year over year; Red Bank Instagram views up 160% to 148K and interactions up 908% to 3.6K.
   - Set up GTM, GA4, Search Console and Bing Webmaster Tools on 5 sites.
 - Mention a personal result only where it genuinely supports the point. Do not force one into every post.
-- No medical or legal advice in dental posts; stick to marketing.
+- No medical or legal advice in industry posts; stick to marketing and CRM.
+- Where it helps, mention that Rashed sets up and fixes GHL accounts, but keep the post useful on its own, not a sales page.
 - End with a short "The bottom line" section and one sentence linking to `/#contact`.
 - Link to one or two earlier posts in `/blog/<slug>` where relevant.
 
@@ -69,6 +75,18 @@ faq:
 ```
 
 Include 4 or 5 FAQ items. They are rendered on the page and added as FAQPage structured data.
+
+## LinkedIn post (required, delivered with every post)
+
+Each post also gets a LinkedIn-ready post: a caption plus a 1080x1350 static image. They are posted by hand, not through the RSS feed.
+
+Front matter fields:
+- `linkedin: |` the caption. Line 1 is a hook that stops the scroll (an assumption-breaking statement or sharp problem, not a summary); a one-line setup; 3–4 takeaways each starting with "→ "; optionally one gotcha from the post; end with a question. 120–220 words, plain text, British English, first person, only real results. No link in the caption: the link goes in the first comment.
+- `static_title:` the headline on the image, ideally under 70 characters.
+- `static_points:` 3–4 short points for the image, each under 60 characters.
+- Optional `linkedin_tags: "#One #Two #Three"` to override the category hashtags.
+
+Generate with `python3 tools/make_linkedin.py <slug> <out_dir>`. It writes `<slug>.png` and `<slug>.txt` (caption, hashtags, and the first-comment text with the link). Don't upload these to the website repo.
 
 ## Feature images
 

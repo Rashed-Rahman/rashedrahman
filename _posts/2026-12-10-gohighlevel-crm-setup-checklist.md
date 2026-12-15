@@ -6,6 +6,17 @@ slug: gohighlevel-crm-setup-checklist
 date: 2026-12-10T16:45:00+06:00
 category: "CRM & Automation"
 keywords: [GoHighLevel setup, GoHighLevel CRM, GHL checklist, CRM setup for small business, lead management]
+linkedin: |
+  Most broken GoHighLevel workflows were never really broken. They were built before the thing they depend on existed.
+
+  I learned this building a 58-field CRM from a 141-page setup guide. The order matters more than any single setting:
+
+  → Custom fields first, then pipeline stages, then forms, then email templates, and only then workflows
+  → Connect every lead source (website forms, Meta lead ads, Google Ads) before you launch a campaign
+  → Verify each phase with screenshots before you build on top of it
+  → Assume nothing is finished until you've checked it yourself
+
+  What's the step you'd tell someone never to skip in a GHL setup?
 tldr:
   - "Build GoHighLevel in dependency order: custom fields, then pipeline stages, then forms, then email templates, and only then workflows."
   - "Connect every lead source (website forms, Meta lead ads, Google Ads) to the CRM before you launch campaigns."

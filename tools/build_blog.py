@@ -4,7 +4,7 @@
 Reads every post in _posts/*.md (YAML front matter + Markdown body) and writes:
   blog/<slug>.html   one page per post
   blog/index.html    the blog listing page
-  blog/rss.xml       RSS feed (used for LinkedIn auto-sharing)
+  blog/rss.xml       RSS feed
   sitemap.xml        all pages, including posts
   llms.txt           refreshes the "Latest blog posts" section
 
@@ -29,7 +29,8 @@ AUTHOR_ID = SITE + "/#person"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SHELL = open(os.path.join(ROOT, "tools", "shell.html"), encoding="utf-8").read()
 REQUIRED = ["title", "description", "slug", "date", "category", "tldr", "faq"]
-CATEGORIES = ["SEO & AI Search", "Paid Ads", "CRM & Automation", "Email Marketing",
+CATEGORIES = ["GHL Setup", "GHL Workflows", "GHL Lead Generation", "GHL for Industries",
+              "GHL Email & SMS", "GHL Reporting", "SEO & AI Search", "Paid Ads", "CRM & Automation", "Email Marketing",
               "Social Media", "Dental Marketing", "Case Studies", "Analytics"]
 
 e = lambda s: html.escape(str(s), quote=True)
@@ -227,7 +228,7 @@ def build_index(posts):
     body = f"""{CSS}
 <main class="bl">
 <div class="bhead"><div><p class="crumbs"><a href="/">Home</a> / Blog</p><h1 style="margin-top:14px">Marketing that turns into leads</h1></div>
-<p class="lede" style="margin:0">Practical guides on SEO, AI search, paid ads, GoHighLevel and email marketing, written from real campaigns. New posts every weekday.</p></div>
+<p class="lede" style="margin:0">Practical GoHighLevel guides: setup, workflows, lead generation, email and SMS, and reporting, written from a real CRM build. New posts every weekday.</p></div>
 {('<div class="chips" role="group" aria-label="Filter by topic">' + chips + '</div>') if len(cats) > 1 else ''}
 <div class="cards" style="margin-top:28px">{cards}</div>
 <p class="follow">Get new posts on LinkedIn <a class="btn" href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">Follow me ↗</a></p>
@@ -236,16 +237,32 @@ def build_index(posts):
 b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-pressed',y===x));const f=x.dataset.f;c.forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f))}}));}}</script>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "Blog", "@id": url + "#blog", "name": "Rashed Rahman's marketing blog", "url": url,
-         "description": "Guides on SEO, AI search, paid ads, GoHighLevel CRM and email marketing.",
+         "description": "Practical GoHighLevel CRM guides: setup, workflows, lead generation, email and SMS, and reporting.",
          "author": {"@id": AUTHOR_ID}, "inLanguage": "en",
          "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f"{SITE}/blog/{p['slug']}",
                        "datePublished": p["date"].isoformat()} for p in posts[:30]]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": url}]}]}
-    return page("Marketing Blog: SEO, AI Search, Ads & CRM | Rashed Rahman",
-                "Practical guides on SEO, AI search, Google and Meta Ads, GoHighLevel CRM and email marketing from digital marketer Rashed Rahman.",
+    return page("GoHighLevel Blog: Setup, Workflows & Automation | Rashed Rahman",
+                "Practical GoHighLevel guides on CRM setup, workflows, lead generation, email and SMS, and reporting from GHL specialist Rashed Rahman.",
                 url, body, schema, og_type="website")
+
+
+TAGS = {"GHL Setup": "#GoHighLevel #CRM #MarketingAutomation", "GHL Workflows": "#GoHighLevel #MarketingAutomation #CRM",
+        "GHL Lead Generation": "#GoHighLevel #LeadGeneration #MarketingAutomation", "GHL for Industries": "#GoHighLevel #CRM #SmallBusiness",
+        "GHL Email & SMS": "#GoHighLevel #EmailMarketing #SMSMarketing", "GHL Reporting": "#GoHighLevel #MarketingAnalytics #CRM",
+        "SEO & AI Search": "#SEO #AISearch #LocalSEO", "Email Marketing": "#EmailMarketing #DigitalMarketing #MarketingAutomation",
+        "Dental Marketing": "#DentalMarketing #GoogleReviews #LocalSEO", "CRM & Automation": "#GoHighLevel #CRM #MarketingAutomation"}
+
+
+def rss_text(p, link):
+    """LinkedIn caption (if the post has one) + link + hashtags. Falls back to the meta description."""
+    cap = (p.get("linkedin") or "").strip()
+    if not cap:
+        return p["description"]
+    tags = p.get("linkedin_tags") or TAGS.get(p["category"], "#GoHighLevel #DigitalMarketing")
+    return f"{cap}\n\nFull guide: {link}\n\n{tags}"
 
 
 def build_rss(posts):
@@ -260,7 +277,7 @@ def build_rss(posts):
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Rashed Rahman: Marketing Blog</title><link>{SITE}/blog</link>
 <atom:link href="{SITE}/blog/rss.xml" rel="self" type="application/rss+xml"/>
-<description>Guides on SEO, AI search, paid ads, GoHighLevel CRM and email marketing.</description>
+<description>Practical GoHighLevel CRM guides: setup, workflows, lead generation, email and SMS, and reporting.</description>
 <language>en</language><lastBuildDate>{built}</lastBuildDate>
 {items}</channel></rss>
 """

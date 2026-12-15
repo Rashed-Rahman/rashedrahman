@@ -6,6 +6,17 @@ slug: dental-practice-google-reviews
 date: 2026-12-10T17:30:00+06:00
 category: "Dental Marketing"
 keywords: [Google reviews for dentists, dental practice reviews, dental local SEO, Google Business Profile dentist, HIPAA review responses]
+linkedin: |
+  Asking for Google reviews is easy. Asking in a way that doesn't break Google's rules or HIPAA is where dental practices get caught out.
+
+  A few things I'd tell any practice:
+
+  → Review count and rating feed into local ranking, so a steady flow matters more than a one-off push
+  → Ask every patient the same way. Discounts, gifts or only asking happy patients can get your profile restricted
+  → Never confirm someone is a patient or mention treatment in a reply. US practices have paid HIPAA settlements for exactly that
+  → One automated email or text after each appointment is the most reliable system. One review email I sent got a 31.3% open rate and 10+ new reviews
+
+  How does your practice ask for reviews today?
 tldr:
   - "Google says review count and rating feed into local ranking, so a steady flow of genuine reviews helps a practice show up in the map results."
   - "Ask every patient the same way. Offering discounts or gifts, or only asking happy patients, breaks Google's rules and can get your profile restricted."
