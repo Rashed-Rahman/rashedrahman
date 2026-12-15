@@ -17,6 +17,12 @@ linkedin: |
   → Assume nothing is finished until you've checked it yourself
 
   What's the step you'd tell someone never to skip in a GHL setup?
+static_title: "Most broken GoHighLevel workflows were built in the wrong order"
+static_points:
+  - "Custom fields, then pipeline stages"
+  - "Forms and email templates next"
+  - "Workflows only once everything they use exists"
+  - "Verify each phase before you build on it"
 tldr:
   - "Build GoHighLevel in dependency order: custom fields, then pipeline stages, then forms, then email templates, and only then workflows."
   - "Connect every lead source (website forms, Meta lead ads, Google Ads) to the CRM before you launch campaigns."
