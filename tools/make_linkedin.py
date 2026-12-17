@@ -91,7 +91,7 @@ def static(p, out):
 
     # Footer
     c.set_source_rgb(*LINE); c.rectangle(x, H - 150, maxw, 2); c.fill()
-    font(c); c.set_font_size(28); c.set_source_rgb(*INK); c.move_to(x, H - 92); c.show_text("Full guide in the comments")
+    font(c); c.set_font_size(28); c.set_source_rgb(*INK); c.move_to(x, H - 92); c.show_text("Read the full guide")
     font(c, False); c.set_font_size(24); c.set_source_rgb(*GT)
     t = "rashedrahman.com/blog"; c.move_to(W - x - c.text_extents(t)[4], H - 92); c.show_text(t)
     s.write_to_png(out)
@@ -100,8 +100,7 @@ def static(p, out):
 def caption(p, slug):
     link = f"{SITE}/blog/{slug}"
     tags = p.get("linkedin_tags") or TAGS.get(p["category"], "#GoHighLevel #CRM #MarketingAutomation")
-    return (p["linkedin"].strip() + f"\n\n{tags}\n\n"
-            f"--- First comment (post right after publishing) ---\n\nFull guide: {link}\n")
+    return (p["linkedin"].strip() + f"\n\n{tags}\n\nFull guide: {link}\n")
 
 
 if __name__ == "__main__":
