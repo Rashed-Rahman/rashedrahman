@@ -1,9 +1,10 @@
 ---
 title: "GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through"
-seo_title: "GoHighLevel CRM Setup Checklist (2026): Build It Right | Rashed Rahman"
-description: "A practical GoHighLevel setup checklist from a real 58-field CRM build: custom fields, pipelines, forms, lead sources, email templates and the checks to run before workflows."
+seo_title: "GoHighLevel CRM Setup Checklist | Rashed Rahman"
+description: "A GoHighLevel CRM setup checklist for fields, pipelines, forms, lead sources, email templates and workflow testing, based on a real 58-field build."
 slug: gohighlevel-crm-setup-checklist
 date: 2026-12-10T16:45:00+06:00
+updated: 2026-12-17T18:23:00+06:00
 category: "CRM & Automation"
 keywords: [GoHighLevel setup, GoHighLevel CRM, GHL checklist, CRM setup for small business, lead management]
 linkedin: |
@@ -129,4 +130,4 @@ Before launch, run a full test from a real lead source all the way through the p
 
 A GoHighLevel CRM is only as good as its foundations. Plan your fields, build in dependency order, connect every lead source, and verify each phase before the next. Do that, and every lead your marketing brings in gets the follow-up it deserves.
 
-If you'd like help setting up or fixing a GoHighLevel account, [get in touch](/#contact).
+If you need a hands-on build or repair, explore my [GoHighLevel CRM setup and automation service](/gohighlevel-expert) or [get in touch](/#contact).
