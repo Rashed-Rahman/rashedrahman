@@ -150,9 +150,10 @@ Every post gets a feature image automatically: `tools/make_covers.py` draws a br
 ## Publishing steps
 
 1. `pip install --break-system-packages markdown pyyaml` if needed.
-2. Write the post to `_posts/`. Set `date` to the current Asia/Dhaka time (it must not be in the future, or the post will be held back).
-3. Run `python3 tools/build_blog.py`. Fix any error it prints and run it again.
-4. Check that `blog/<slug>.html` exists and that the new post is listed in `blog/rss.xml` and `sitemap.xml`.
-5. Commit only the changed website files to GitHub: the new `_posts/` file, everything in `blog/`, `sitemap.xml` and `llms.txt`. Preserve folder paths such as `blog/img/`.
-6. Upload the generated LinkedIn PNG to Buffer and schedule the caption on the connected LinkedIn channel. Include the article URL in the caption; no first comment is needed. Never use RSS auto-sharing or manual LinkedIn publishing as a fallback; if Buffer cannot schedule the post, report the blocker.
-7. Report the title, URL (`https://www.rashedrahman.com/blog/<slug>`), category, target query, sources used, GitHub commit and Buffer schedule status.
+2. Complete and save the keyword comparison, content-gap brief and `seo_research` front-matter record before drafting. Do not draft or publish without real search-volume and KD data from a named provider.
+3. Write the post to `_posts/`. Set `date` to the current Asia/Dhaka time (it must not be in the future, or the post will be held back). Verify the Markdown body exceeds 3,000 words using the builder's word-count method.
+4. Run `python3 tools/build_blog.py`. Fix any error it prints and run it again.
+5. Check that `blog/<slug>.html` exists and that the new post is listed in `blog/index.html`, `blog/rss.xml`, `sitemap.xml` and `llms.txt`. Test the chart/data visual, interactive element, source links, mobile layout, keyboard access and no-JavaScript fallback on the generated HTML page.
+6. Commit only the changed website files to GitHub: the new `_posts/` file, everything in `blog/`, `sitemap.xml` and `llms.txt`. Preserve folder paths such as `blog/img/`.
+7. Upload the generated LinkedIn PNG to Buffer and schedule the caption on the connected LinkedIn channel. Include the article URL in the caption; no first comment is needed. Never use RSS auto-sharing or manual LinkedIn publishing as a fallback; if Buffer cannot schedule the post, report the blocker.
+8. Report the title, URL (`https://www.rashedrahman.com/blog/<slug>`), category, target query, sources used, GitHub commit and Buffer schedule status.
