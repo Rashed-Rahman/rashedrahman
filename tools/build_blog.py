@@ -157,7 +157,7 @@ CSS = """<style>
 .follow{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;color:var(--mut);font-size:16px}.follow .btn{color:var(--ink)}
 .pc.hide{display:none}
 .feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(24px,4vw,44px);background:linear-gradient(150deg,color-mix(in srgb,var(--g) 16%,var(--bg2)),var(--bg2) 60%)}
-.feat>div{display:flex;flex-direction:column;gap:10px}.feat h3{font-size:clamp(24px,2.8vw,32px)}.feat .tk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.feat>div{display:flex;flex-direction:column;gap:10px}.feat h2{font-size:clamp(24px,2.8vw,32px)}.feat .tk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .feat .tk li{padding-left:22px;position:relative;color:var(--ink);font-size:15.5px}.feat .tk li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--g)}
 .empty{margin-top:30px;color:var(--mut)}
 .cover{display:block;width:100%;height:auto;aspect-ratio:1200/630;margin-top:30px;border-radius:20px;border:1px solid var(--line);background:#0A1A0E}
@@ -171,7 +171,7 @@ def card(p, featured=False):
     if featured:
         tl = "".join(f"<li>{e(t)}</li>" for t in p["tldr"][:3])
         return (f'<a class="pc feat" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}"><div>'
-                f'<span class="cat">Latest · {e(p["category"])}</span><h3>{e(p["title"])}</h3>'
+                f'<span class="cat">Latest · {e(p["category"])}</span><h2>{e(p["title"])}</h2>'
                 f'<p>{e(p["description"])}</p><span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd btn pri">Read the article <span aria-hidden="true">→</span></span></div>'
                 f'<img class="fi" src="{p["img"]}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>')
     return (f'<a class="pc" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}"><img class="pi" src="{p["img"]}" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">{e(p["category"])}</span>'
@@ -244,8 +244,8 @@ b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": url}]}]}
-    return page("GoHighLevel Blog: Setup, Workflows & Automation | Rashed Rahman",
-                "Practical GoHighLevel guides on CRM setup, workflows, lead generation, email and SMS, and reporting from GHL specialist Rashed Rahman.",
+    return page("GoHighLevel Blog: Setup & Automation | Rashed Rahman",
+                "Practical GoHighLevel guides on CRM setup, workflows, lead generation, email, SMS and reporting, written by GoHighLevel CRM specialist Rashed Rahman.",
                 url, body, schema, og_type="website")
 
 
