@@ -4,6 +4,7 @@ seo_title: "GoHighLevel for Med Spas: Setup Guide | Rashed Rahman"
 description: "Set up GoHighLevel for a med spa with service calendars, consultation forms, lead pipelines and follow-up workflows that keep bookings organised."
 slug: gohighlevel-for-med-spas
 date: 2026-12-17T13:47:00+06:00
+updated: 2026-12-17T18:23:00+06:00
 category: "GHL for Industries"
 keywords: [GoHighLevel for med spas, med spa CRM setup, GoHighLevel service calendars, med spa consultation booking, med spa lead follow-up]
 linkedin: |
@@ -162,4 +163,4 @@ For a broader foundation, my [GoHighLevel CRM setup checklist](/blog/gohighlevel
 
 GoHighLevel can give a med spa a clearer system for enquiries, consultations, service bookings and marketing follow-up. The strongest setup separates consultation and treatment calendars, assigns real staff and room capacity, keeps forms short, and uses different workflows for online bookings and appointment status changes. Keep clinical records in the right system, test every booking route and measure the full journey from enquiry to attended consultation.
 
-If you want help setting up or fixing a GoHighLevel account for a med spa, [get in touch](/#contact).
+If you want help setting up or fixing the CRM and booking journey, explore my [GoHighLevel CRM setup and automation service](/gohighlevel-expert) or [get in touch](/#contact).
