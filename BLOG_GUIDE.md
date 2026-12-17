@@ -6,8 +6,8 @@ This file is the rulebook for writing and publishing a blog post. Follow it exac
 
 - Each post is one Markdown file in `_posts/`, named `YYYY-MM-DD-slug.md`.
 - `python3 tools/build_blog.py` turns every post into `blog/<slug>.html` and rebuilds `blog/index.html`, `blog/rss.xml`, `sitemap.xml` and the "Latest blog posts" section of `llms.txt`.
-- Rashed uploads the changed files to GitHub himself; Vercel then publishes them in about 30 seconds.
-- `blog/rss.xml` is read by a social tool that shares each new post to LinkedIn automatically.
+- Use the connected GitHub integration to commit changed files to `Rashed-Rahman/rashedrahman` on `main`; Vercel deploys from that branch.
+- `blog/rss.xml` is generated as a website feed only. Do not connect it to any LinkedIn auto-publishing service; Buffer is the sole method for publishing blog posts to LinkedIn.
 - Never edit files in `blog/` by hand. They are regenerated on every build.
 - Do not change any other file in the repository (index.html, privacy-policy.html, vercel.json and so on).
 
@@ -78,7 +78,7 @@ Include 4 or 5 FAQ items. They are rendered on the page and added as FAQPage str
 
 ## LinkedIn post (required, delivered with every post)
 
-Each post also gets a LinkedIn-ready post: a caption plus a 1080x1350 static image. They are posted by hand, not through the RSS feed.
+Each post also gets a LinkedIn-ready post: a caption plus a 1080x1350 static image. Schedule every blog post to the connected LinkedIn profile through Buffer. Buffer is the sole LinkedIn publishing method: do not publish blog posts manually or through an RSS auto-sharing service. Keep the article link out of the caption and put it in the LinkedIn first comment. Space posts on similar topics at least a day apart.
 
 Front matter fields:
 - `linkedin: |` the caption. Line 1 is a hook that stops the scroll (an assumption-breaking statement or sharp problem, not a summary); a one-line setup; 3–4 takeaways each starting with "→ "; optionally one gotcha from the post; end with a question. 120–220 words, plain text, British English, first person, only real results. No link in the caption: the link goes in the first comment.
@@ -86,7 +86,7 @@ Front matter fields:
 - `static_points:` 3–4 short points for the image, each under 60 characters.
 - Optional `linkedin_tags: "#One #Two #Three"` to override the category hashtags.
 
-Generate with `python3 tools/make_linkedin.py <slug> <out_dir>`. It writes `<slug>.png` and `<slug>.txt` (caption, hashtags, and the first-comment text with the link). Don't upload these to the website repo.
+Generate with `python3 tools/make_linkedin.py <slug> <out_dir>`. It writes `<slug>.png` and `<slug>.txt` (caption, hashtags, and the first-comment text with the link). Don't upload these to the website repo; upload the PNG to Buffer as the LinkedIn post image.
 
 ## Feature images
 
@@ -98,5 +98,6 @@ Every post gets a feature image automatically: `tools/make_covers.py` draws a br
 2. Write the post to `_posts/`. Set `date` to the current Asia/Dhaka time (it must not be in the future, or the post will be held back).
 3. Run `python3 tools/build_blog.py`. Fix any error it prints and run it again.
 4. Check that `blog/<slug>.html` exists and that the new post is listed in `blog/rss.xml` and `sitemap.xml`.
-5. Hand over only the changed files: the new `_posts/` file, everything in `blog/`, `sitemap.xml` and `llms.txt`, for Rashed to upload to GitHub.
-6. Report the title, URL (`https://www.rashedrahman.com/blog/<slug>`), category, target query, and sources used.
+5. Commit only the changed website files to GitHub: the new `_posts/` file, everything in `blog/`, `sitemap.xml` and `llms.txt`. Preserve folder paths such as `blog/img/`.
+6. Upload the generated LinkedIn PNG to Buffer and schedule the caption on the connected LinkedIn channel. Put the article URL in the first comment. Never use RSS auto-sharing or manual LinkedIn publishing as a fallback; if Buffer cannot schedule the post, report the blocker.
+7. Report the title, URL (`https://www.rashedrahman.com/blog/<slug>`), category, target query, sources used, GitHub commit and Buffer schedule status.
