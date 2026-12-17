@@ -1,9 +1,10 @@
 ---
 title: "How to Stop a GoHighLevel Workflow When a Lead Replies, Books or Pays"
-seo_title: "Stop a GoHighLevel Workflow When a Lead Replies | Rashed Rahman"
+seo_title: "Stop GoHighLevel Workflow on Reply | Rashed Rahman"
 description: "Three ways to stop GoHighLevel follow-ups once a lead replies, books or pays: Stop on Response, Goal Events and Remove from Workflow, and when to use each."
 slug: stop-gohighlevel-workflow-when-lead-replies
 date: 2026-12-15T14:00:00+06:00
+updated: 2026-12-17T18:23:00+06:00
 category: "GHL Workflows"
 keywords: [GoHighLevel stop on response, GoHighLevel goal event, remove from workflow GoHighLevel, stop workflow when lead replies, GHL follow-up automation]
 linkedin: |
@@ -153,4 +154,4 @@ If your test contact shows "Workflow Completed" after they booked, the stop didn
 
 Every follow-up workflow needs a clear way out. Use Stop on Response for replies, a Goal Event for bookings, payments and team replies, and Remove from Workflow when another workflow should take over. Then test with a real contact and read Enrollment History before you trust it with live leads.
 
-If your GoHighLevel workflows are sending messages they shouldn't, [get in touch](/#contact) and I'll audit them.
+If your GoHighLevel workflows are sending messages they shouldn't, see my [GoHighLevel setup and automation service](/gohighlevel-expert) or [get in touch](/#contact) and I'll review the workflow logic.
