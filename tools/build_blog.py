@@ -288,7 +288,7 @@ def build_sitemap(posts):
     urls = [(SITE + "/", today, "monthly", "1.0", SITE + "/rashed-rahman.jpg"),
             (SITE + "/blog", posts[0]["date"].date().isoformat() if posts else today, "daily", "0.8", None),
             (SITE + "/privacy-policy", "2026-12-09", "yearly", "0.3", None)]
-    urls += [(f"{SITE}/blog/{p['slug']}", p["date"].date().isoformat(), "monthly", "0.7", p["og"]) for p in posts]
+    urls += [(f"{SITE}/blog/{p['slug']}", (p.get("updated") or p["date"]).date().isoformat(), "monthly", "0.7", p["og"]) for p in posts]
     body = ""
     for loc, lm, cf, pr, img in urls:
         im = f"<image:image><image:loc>{img}</image:loc></image:image>" if img else ""
