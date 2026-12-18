@@ -32,29 +32,23 @@ faq:
   - q: "How can I keep a reliable monthly sales history?"
     a: "Keep a dated summary of the totals, record IDs and reporting rules at close. When a deal changes later, record the adjustment alongside the original figure."
 linkedin: |
-  Two sales reports can disagree by $4,000 and both be right.
+  In GoHighLevel, the date field you choose for Won Opportunities determines which deals count towards a monthly total.
 
-  Here’s the example I use to explain why I check the date field before I touch a GoHighLevel workflow.
+  I use Created On to check how many deals created in a particular month the team has since won. I use Status Change with the Won filter to see which deals are currently won and last changed status during that month.
 
-  Imagine you win a $4,000 proposal on 3 December. You sent it in November, when you created the opportunity. Should it appear in your December report?
+  For example, imagine a $4,000 project entered the pipeline on 26 November and the client signed on 3 December. If the team marked it Won that day, it belongs to November’s intake and December’s wins.
 
-  → If you’re reviewing opportunities created in December, leave it out.
-  → If you’re checking which deals moved to Won in December, count it while that remains its latest status change.
-  → If you’re reporting cash collected, check what the customer actually paid.
+  There’s a reason I save a copy of each month-end report. If the team reopens that project in January, the live December total can fall by $4,000. Status Change reflects the latest change, so the saved report helps explain the difference.
 
-  There’s another wrinkle. Reopen that deal in January and a live report for December can change.
-
-  I’ve put together a five-widget dashboard and a small interactive example so you can test the numbers yourself.
+  I’ve included the widget settings and a worked example here.
 
   https://www.rashedrahman.com/blog/gohighlevel-dashboard
-
-  Which date does your team use when someone asks how much you won last month?
-static_title: "Does a November proposal count as a December win?"
+static_title: "How GoHighLevel dates a won deal"
 static_points:
-  - "Created On tracks when the deal entered."
-  - "Status Change tracks its latest move in status."
-  - "A reopened deal can change last month’s total."
-  - "Check payments separately for cash collected."
+  - "Created On groups deals by when they entered."
+  - "Status Change uses the latest status update."
+  - "Filter by Won to count current wins."
+  - "Save month-end totals before deals reopen."
 linkedin_tags: "#GoHighLevel #SalesReporting #CRM"
 ---
 

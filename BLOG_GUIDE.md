@@ -136,12 +136,14 @@ Include 4 or 5 FAQ items. They are rendered on the page and added as FAQPage str
 Each post also gets a LinkedIn-ready post: a caption plus a 1080x1350 static image. Schedule every blog post to the connected LinkedIn profile through Buffer. Buffer is the sole LinkedIn publishing method: do not publish blog posts manually or through an RSS auto-sharing service. Include the article URL naturally in the LinkedIn caption; a first comment is not required. Space posts on similar topics at least a day apart.
 
 Front matter fields:
-- `linkedin: |` the caption. Line 1 is a hook that stops the scroll (an assumption-breaking statement or sharp problem, not a summary); a one-line setup; 3–4 takeaways each starting with "→ "; optionally one gotcha from the post; end with a question. 120–220 words, plain text, British English, first person, only real results. Include the article URL in the caption; do not depend on a first comment.
-- `static_title:` the headline on the image, ideally under 70 characters.
-- `static_points:` 3–4 short points for the image, each under 60 characters.
+- `linkedin: |` Write a short educational note in Rashed’s voice for a colleague who wants to understand the topic. Open with the actual insight, then explain how it works and when it applies. Include a specific example, a practical step or a limitation. Make the lesson useful even if the reader never clicks the link.
+- Use plain British English, short paragraphs and first person where natural. Aim for 120–220 words. Distinguish verified product behaviour, personal recommendations and illustrative examples. Only use documented personal results.
+- Avoid attention-grabbing hooks, manufactured controversy, sales pitches, lead capture, requests for comments or DMs, and closing questions designed to drive engagement. Skip formulaic arrow lists. Finish with a practical takeaway and include the article URL as optional further reading in the caption.
+- `static_title:` Name the concept or comparison directly in under 70 characters where possible.
+- `static_points:` Give 3–4 concise explanatory points under 60 characters each. Use the image as a reference readers can understand on its own.
 - Optional `linkedin_tags: "#One #Two #Three"` to override the category hashtags.
 
-Generate with `python3 tools/make_linkedin.py <slug> <out_dir>`. It writes `<slug>.png` and `<slug>.txt` (caption, hashtags, and the first-comment text with the link). Don't upload these to the website repo; upload the PNG to Buffer as the LinkedIn post image. Include the article URL in the caption; do not configure a first comment.
+Generate with `python3 tools/make_linkedin.py <slug> <out_dir>`. It writes `<slug>.png` and `<slug>.txt` (caption with article link and hashtags). Don't upload these to the website repo; upload the PNG to Buffer as the LinkedIn post image. Include the article URL in the caption; do not configure a first comment.
 
 ## Feature images
 
