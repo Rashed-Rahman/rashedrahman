@@ -14,7 +14,6 @@
 - Woodhouse Spa: 30K+ followers across 6 profiles; Instagram follows up 1,400% (Kingston), 910% (St. Pete) and 422% (Red Bank) year over year
 
 ## Services
-- [GoHighLevel expert service page](https://www.rashedrahman.com/gohighlevel-expert): GoHighLevel CRM setup, account fixes, lead capture, pipelines and workflow automation for US service businesses and B2B teams.
 SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, technical SEO audits, Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads, YouTube Ads, email marketing, marketing automation, GoHighLevel CRM setup, web development, landing page design, conversion rate optimisation, analytics and tracking, content marketing, YouTube channel management, copywriting.
 
 ## Education
@@ -23,16 +22,15 @@ SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, te
 - Co-author, "Assessing the impact of climatic factors on dengue fever transmission in Bangladesh", Aerobiologia (Springer Nature, 2024): https://doi.org/10.1007/s10453-024-09814-0
 
 ## Latest blog posts
-- [How to Set Up GoHighLevel for a Med Spa](https://www.rashedrahman.com/blog/gohighlevel-for-med-spas): Set up GoHighLevel for a med spa with service calendars, consultation forms, lead pipelines and follow-up workflows that keep bookings organised.
 - [How to Stop a GoHighLevel Workflow When a Lead Replies, Books or Pays](https://www.rashedrahman.com/blog/stop-gohighlevel-workflow-when-lead-replies): Three ways to stop GoHighLevel follow-ups once a lead replies, books or pays: Stop on Response, Goal Events and Remove from Workflow, and when to use each.
 - [How Do You Rank in Google's Map Pack? A 2026 Local SEO Checklist](https://www.rashedrahman.com/blog/rank-in-google-map-pack): What decides who shows in Google's local 3-pack in 2026, from category and hours to reviews, and the business-name shortcut that can get you suspended.
 - [How to Get Your Business Mentioned in ChatGPT, Perplexity and Google AI Overviews](https://www.rashedrahman.com/blog/get-business-in-ai-search): What actually gets a small business cited by ChatGPT, Perplexity and Google AI Overviews in 2026, what the platforms say, and the GEO myths to ignore.
 - [What Is a Good Email Open Rate in 2026? (And the Number That Matters More)](https://www.rashedrahman.com/blog/good-email-open-rate): 2026 email open and click rate benchmarks, why Apple Mail inflates opens, and the metrics to judge campaigns by instead, with real campaign numbers.
-- [How Dentists Can Get More Google Reviews (Without Breaking Google's Rules or HIPAA)](https://www.rashedrahman.com/blog/dental-practice-google-reviews): A practical system for dental practices to earn Google reviews within Google's policy and reply without exposing patient information or sensitive details.
-- [GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through](https://www.rashedrahman.com/blog/gohighlevel-crm-setup-checklist): A GoHighLevel CRM setup checklist for fields, pipelines, forms, lead sources, email templates and workflow testing, based on a real 58-field build.
+- [How Dentists Can Get More Google Reviews (Without Breaking Google's Rules or HIPAA)](https://www.rashedrahman.com/blog/dental-practice-google-reviews): A practical system for dental practices to earn more Google reviews, stay within Google's review policy, and reply to reviews without exposing patient information.
+- [GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through](https://www.rashedrahman.com/blog/gohighlevel-crm-setup-checklist): A practical GoHighLevel setup checklist from a real 58-field CRM build: custom fields, pipelines, forms, lead sources, email templates and the checks to run before workflows.
 
 ## Links
-- [GoHighLevel CRM setup and automation](https://www.rashedrahman.com/gohighlevel-expert)
+- [Digital Products](https://www.rashedrahman.com/digital-products): tools I use and recommend (affiliate links): Hostinger, RedotPay
 - [Portfolio](https://www.rashedrahman.com/)
 - [Resume (PDF)](https://www.rashedrahman.com/Rashed-Rahman-Resume.pdf)
 - [LinkedIn](https://www.linkedin.com/in/rashedrahman23/)

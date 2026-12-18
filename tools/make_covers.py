@@ -130,10 +130,10 @@ def m_search(c, cx, cy):
 
 
 def m_ads(c, cx, cy):
-    for r in (150, 105, 60):
-        c.arc(cx, cy, r, 0, 2 * math.pi); stroke(c, 7 if r != 150 else 5, G if r != 150 else LINE)
+    for r in (140, 98, 56):
+        c.arc(cx, cy, r, 0, 2 * math.pi); stroke(c, 7 if r != 140 else 5, G if r != 140 else LINE)
     c.arc(cx, cy, 22, 0, 2 * math.pi); c.set_source_rgb(*G); c.fill()
-    c.move_to(cx + 150, cy - 150); c.line_to(cx + 8, cy - 8); stroke(c, 7)
+    c.move_to(cx + 125, cy - 125); c.line_to(cx + 8, cy - 8); stroke(c, 7)
 
 
 def m_bars(c, cx, cy):
@@ -163,7 +163,26 @@ def m_case(c, cx, cy):
     c.arc(cx + 170, cy - 120, 14, 0, 2 * math.pi); c.set_source_rgb(*G); c.fill()
 
 
-MOTIF = {"CRM & Automation": m_crm, "Dental Marketing": m_dental, "Email Marketing": m_email,
+def m_flow(c, cx, cy):
+    ys = [-150, -50, 50, 150]
+    for i in range(3):
+        c.move_to(cx, cy + ys[i] + 26); c.line_to(cx, cy + ys[i + 1] - 26); stroke(c, 5, LINE)
+    for i, y in enumerate(ys):
+        if i == 2:
+            c.move_to(cx, cy + y - 34); c.line_to(cx + 60, cy + y); c.line_to(cx, cy + y + 34); c.line_to(cx - 60, cy + y); c.close_path()
+            stroke(c, 6, G)
+            c.move_to(cx + 60, cy + y); c.line_to(cx + 130, cy + y); c.line_to(cx + 130, cy + 150); stroke(c, 5, LINE)
+        else:
+            rrect(c, cx - 110, cy + y - 26, 220, 52, 14)
+            if i == 0:
+                c.set_source_rgb(*G); c.fill()
+            else:
+                c.set_source_rgb(*PANEL); c.fill_preserve(); stroke(c, 5, G)
+
+
+MOTIF = {"GHL Setup": m_crm, "GHL Workflows": m_flow, "GHL Lead Generation": m_ads,
+         "GHL for Industries": m_social, "GHL Email & SMS": m_email, "GHL Reporting": m_bars,
+"CRM & Automation": m_crm, "Dental Marketing": m_dental, "Email Marketing": m_email,
          "SEO & AI Search": m_search, "Paid Ads": m_ads, "Analytics": m_bars,
          "Social Media": m_social, "Case Studies": m_case}
 
