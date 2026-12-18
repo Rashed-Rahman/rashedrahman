@@ -8,18 +8,20 @@ updated: 2026-12-18T13:22:03+06:00
 category: "GHL for Industries"
 keywords: [GoHighLevel for med spas, med spa CRM setup, GoHighLevel service calendars, med spa consultation booking, med spa lead follow-up]
 linkedin: |
-  A med spa does not need another generic CRM pipeline. It needs a booking journey that matches how consultations and treatments actually happen.
+  In a med spa, two available practitioners can still mean only one bookable appointment if both need the same room.
 
-  I would build GoHighLevel around three separate jobs: capture the enquiry, organise the appointment, and make the next step obvious for the front desk.
+  When I set up a GoHighLevel Service Calendar, I check which resources each service needs alongside the practitioner’s working hours.
 
-  → Use a pipeline that tracks enquiry, consultation, treatment booking and rebooking separately.
-  → Use Service Calendars for provider availability, treatment rooms and equipment—not one catch-all calendar.
-  → Attach a short booking form to collect service interest and preferred location before the appointment.
-  → Use Customer Booked Appointment for online bookings, then Appointment Status for attended, cancelled and no-show follow-up.
+  Here’s a simple way to test the setup. Suppose Anna and Jo are both free at 9 am and share one consultation room. Book Anna on a test calendar, then refresh the booking page in a second browser.
 
-  One important boundary: keep clinical notes and treatment records in the system designed for them. Use GHL for marketing, lead handling and the booking journey, not as a substitute for clinical software.
+  Jo’s 9 am slot should disappear for consultations that need that room. If Jo also offers a service in a different room, check that it’s still available. That second check tells you whether the calendar is blocking more time than necessary.
 
-  If you run a med spa, where does the process usually break: first response, consultation booking or getting the client back?
+  I also test a booking made by reception. The Customer Booked Appointment trigger covers self-bookings, so I check the Appointment Status workflow separately and confirm that the client receives just one confirmation.
+
+  I’ve covered the calendar settings, forms and follow-up steps here.
+
+  https://www.rashedrahman.com/blog/gohighlevel-for-med-spas
+linkedin_tags: "#GoHighLevel #CRM #SmallBusiness"
 static_title: "Build GoHighLevel Around the Med Spa Booking Journey"
 static_points:
   - "Separate consultation and treatment calendars"
