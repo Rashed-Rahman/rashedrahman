@@ -4,6 +4,7 @@ seo_title: "How to Show Up in ChatGPT and AI Overviews | Rashed Rahman"
 description: "What actually gets a small business cited by ChatGPT, Perplexity and Google AI Overviews in 2026, what the platforms say, and the GEO myths to ignore."
 slug: get-business-in-ai-search
 date: 2026-12-13T21:40:00+06:00
+updated: 2026-12-18T13:22:03+06:00
 category: "SEO & AI Search"
 keywords: [generative engine optimisation, GEO for small business, appear in ChatGPT search, AI Overviews SEO, AI search optimisation]
 linkedin: |
@@ -18,7 +19,7 @@ linkedin: |
 
   Have you checked whether AI tools mention your business yet?
 tldr:
-  - "Google says there are no extra requirements to appear in AI Overviews or AI Mode: good SEO and genuinely useful content are what count."
+  - "Check Google’s Search generative AI control as well as indexing and snippet eligibility."
   - "To appear in ChatGPT search, allow OAI-SearchBot in your robots.txt. For Perplexity, allow PerplexityBot. Check your hosting or firewall isn't blocking them."
   - "Google's own guide says you don't need llms.txt files, content 'chunking' or AI-specific rewrites for its AI features."
   - "Write pages that answer real questions directly, show first-hand experience, and keep your business details consistent everywhere."
@@ -32,16 +33,16 @@ faq:
   - q: "Does blocking GPTBot stop my site appearing in ChatGPT search?"
     a: "No. OpenAI treats them separately: GPTBot relates to model training, while OAI-SearchBot is used for ChatGPT search. You can block one and allow the other."
   - q: "How can I tell if AI search is sending me visitors?"
-    a: "In Google Analytics, look for referral traffic from chatgpt.com and perplexity.ai. OpenAI says ChatGPT adds utm_source=chatgpt.com to links it sends. Google counts AI Overviews and AI Mode traffic inside your normal Search Console data."
+    a: "Look for identifiable referral visits in analytics and use Google’s Generative AI performance report for Google Search impressions and clicks. Track qualified enquiries separately."
 ---
 
-To get your business mentioned in ChatGPT, Perplexity and Google AI Overviews, you need three things: AI crawlers must be allowed to read your site, your pages must answer real questions clearly, and your content must be genuinely useful and trustworthy. There's no secret file or special markup. Google says outright that normal SEO best practices are what matter for its AI features.
+To improve your chances of a mention in ChatGPT, Perplexity or Google AI Overviews, publish an answer that someone can verify and check whether each search system can access it. For Google, also check indexing, snippet eligibility and your Search generative AI setting. A mention, a linked citation and a visit are three different outcomes.
 
 There's a lot of noise about "GEO" right now, so here's what the platforms themselves say, and what to ignore.
 
 ## What Google says about AI Overviews and AI Mode
 
-Google's [AI features guide](https://developers.google.com/search/docs/appearance/ai-features) is unusually direct: there are **no additional requirements** to appear in AI Overviews or AI Mode, and no special optimisations are needed. The same SEO fundamentals apply.
+[Google’s AI features guide](https://developers.google.com/search/docs/appearance/ai-features) explains the requirements for a page to appear as a supporting link. It needs to be indexed and eligible to appear with a snippet. The site also needs to be included in Search generative AI features.
 
 Its practical checklist includes:
 
@@ -63,30 +64,15 @@ OpenAI runs separate crawlers for separate jobs. According to its [crawler docum
 | GPTBot | Collects content that may be used to train OpenAI's models | Allow or block, as you prefer; it doesn't affect search |
 | ChatGPT-User | Visits a page when a user asks ChatGPT to | Triggered by users, so robots.txt may not apply |
 
-Sites that block OAI-SearchBot won't be shown in ChatGPT search answers, though they can still appear as plain navigational links. OpenAI notes that changes to robots.txt can take about 24 hours to take effect.
+Sites that block OAI-SearchBot won't be shown in ChatGPT search answers, though they can still appear as plain navigational links. Check the current documentation for the published crawler addresses when reviewing access with your host.
 
 ## How to appear in Perplexity
 
 Perplexity works the same way. Its [crawler documentation](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) says PerplexityBot is used to surface and link websites in Perplexity's search results, not to train AI models, and recommends allowing it in robots.txt.
 
-### A robots.txt that allows search crawlers
+### Check the rules for the specific page
 
-Here's a simple example that welcomes the main search and AI search crawlers:
-
-```
-User-agent: *
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-Sitemap: https://www.yourdomain.com/sitemap.xml
-```
-
-If you use Cloudflare or another firewall, also check its bot settings. Some security tools block AI crawlers by default, which quietly removes you from these answers however good your content is.
+Read the existing rules with whoever manages the site. Check the group that applies to each crawler and the path of the page you want found. A blanket allow rule copied into an existing file could undo intentional restrictions. Keep private material behind appropriate access controls.
 
 ## What doesn't work: GEO myths to ignore
 
@@ -103,7 +89,7 @@ If someone is selling you any of these as the way into AI Overviews, be sceptica
 
 ### 1. Answer the question in the first paragraph
 
-AI tools look for a clear, self-contained answer. Start each page or post with two or three sentences that answer the main question directly, then explain in detail below. This is also what earns featured snippets in normal Google results.
+Start each page with a direct answer someone could use on its own. Put any condition that changes the answer in the same paragraph.
 
 ### 2. Use headings that match real questions
 
@@ -119,7 +105,7 @@ Add an about page, author names with short bios, and contact details. Keep your 
 
 ### 5. Earn genuine mentions and reviews
 
-Reviews, local press, industry directories, podcast appearances and partner websites all build the "prominence" signals search engines use. For local businesses, Google reviews matter a lot; I've covered [how dental practices can earn more of them safely](/blog/dental-practice-google-reviews), and the same principles apply to any local business.
+I look for accurate descriptions on the sites customers already use to check a business. A genuine supplier listing can help a buyer verify which products a workshop repairs.
 
 ### 6. Keep the technical basics solid
 
@@ -127,9 +113,137 @@ Fast, mobile-friendly pages, a sitemap, sensible internal links and structured d
 
 ## How to measure AI search traffic
 
-- **Google Search Console:** Google counts visits from AI Overviews and AI Mode within your overall Search traffic.
-- **Google Analytics:** look for referral traffic from chatgpt.com and perplexity.ai. OpenAI's [publisher FAQ](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq) says ChatGPT adds `utm_source=chatgpt.com` to links it sends, so you can filter for it.
+- **Google Search Console.** Open the [Generative AI performance report](https://support.google.com/webmasters/answer/16984139) to inspect impressions and clicks for Google’s generative search features.
+- **Website analytics.** Check identifiable referrals and the pages people reached. Preserve visits with unknown origins as unknown.
 - **Manual checks:** once a month, ask ChatGPT, Perplexity and Google your customers' typical questions, such as "best dentist for implants in [your city]", and note whether you're mentioned and which sources are cited.
+
+## How do I check Google’s AI search setting?
+
+Open the appropriate Search Console property and go to **Settings → Search generative AI**. Read the current selection before changing anything. [Google’s control documentation](https://support.google.com/webmasters/answer/16908024) describes the default inclusion setting and explains how a child property can inherit a parent’s decision.
+
+Suppose the marketing team manages a property for the public blog while the technical team manages the whole domain. If the blog inherits a setting, find the parent responsible for that choice. A site owner may have deliberately excluded a section. Discuss the intended scope before making a change that affects more pages than you meant to review.
+
+Then inspect the page you expect to see. Is the useful answer on the public page itself? Can a visitor follow a normal link to it from another part of the website? Is the page people share the one you actually maintain? I often start with a front-door test. I give a colleague the homepage and ask them to find the answer without a search box or a direct link.
+
+A person looking for a Saturday repair service should not need to open four blog posts to find out whether you accept walk-ins. Place the current policy on the service page and link to it from the relevant location. If another page repeats the policy, give someone responsibility for updating both or remove the duplication.
+
+### What if the Generative AI performance report is missing?
+
+[Google’s report guide](https://support.google.com/webmasters/answer/16984139) says the property may have too few impressions for the report to appear. It also points to exclusion as a possible reason. Record what you can actually see. “Report unavailable” is a different observation from a report displaying zero clicks on a particular page.
+
+I would check the property, the inclusion control and the page’s search eligibility before drawing any editorial conclusions. An absent report cannot tell you whether the problem is a weak paragraph, low demand or simply a lack of reportable activity. Rewriting the website on that evidence alone would be premature.
+
+## What does a useful answer look like on a small business website?
+
+Consider a fictional print shop that offers same-day business cards. Someone asks, “Can I get 100 cards printed today if I send the file at lunchtime?” The shop’s homepage says it offers fast, flexible printing. That sounds positive, but a buyer still cannot decide whether to place the order.
+
+I would sit down with the person who runs production. Ask what happens at 11.55 am, at 12.05 pm and when a file arrives with the wrong dimensions. Ask which paper is normally available and which finishes need extra time. A single specific exception can be more useful than another paragraph about fast turnaround.
+
+Here is the replacement I would propose for this imaginary shop, subject to its approval.
+
+> We can usually print 100 standard business cards for collection today if we approve your print-ready file by noon on a working day. Files received at lunchtime may need to wait until tomorrow. Call before travelling so we can confirm the queue and paper stock. Foil and folded cards need a separate quote.
+
+The important word is “approve”. A customer can upload a file at 11.59 and still miss the deadline if the artwork needs work. That distinction comes from the production desk. A writer looking only at competing pages would have little reason to know it.
+
+### Give the answer a way to be checked
+
+Under the paragraph I would link to the artwork requirements, provide a sample of the accepted dimensions and name the collection point. The uploaded file could contain a customer’s private details, so I would create a demonstration file with fictional information for the public example.
+
+If there are two branches, say which one has the equipment. The most damaging generated answer for this business might be a perfectly accurate description of the service attached to the wrong address. A table makes that distinction easy for a buyer to check.
+
+| Customer question | Weak wording | Detail to verify before publishing |
+| --- | --- | --- |
+| Can I collect today? | Fast turnaround | Approval deadline and collection window |
+| Which branch should I visit? | Available locally | Site with the right equipment |
+| Does my artwork qualify? | Send your design | File requirements and review process |
+| Is the advertised price final? | From a low price | Quantity, stock, finish and extras |
+| What if I miss the deadline? | Contact us | Next available production slot |
+
+I ask the person who handles complaints to review the draft last. They know which apparently harmless phrases customers interpret as promises. If buyers often assume delivery is included, remove that ambiguity before adding another FAQ.
+
+### Decide whether the answer needs a new page
+
+A question about the last collection time belongs on the existing service page if the same buyer needs it to place the order. A detailed guide to preparing artwork might deserve a separate page because people need to follow several steps and may return to it for future jobs.
+
+Look at the pages already linked from customer emails, supplier directories and sales proposals. If an older guide has useful references, improve that URL first. Creating a similar article every time a new phrase appears in a search tool can leave several versions of a deadline online.
+
+## How can I test business mentions without confusing them with citations?
+
+Start with a small set of questions drawn from actual conversations. Remove personal information and replace any private figures with examples. I prefer to write down the expected facts first so I can spot an answer that sounds plausible but sends the customer in the wrong direction.
+
+For the print shop, my test set would include one question about the name, one about the service, one about the area and one about a constraint. Here are four prompts you could adapt to a business you know well.
+
+1. What does Riverside Print offer at its station branch?
+2. Where can I get standard business cards printed near the station today?
+3. Which local printers accept a file after noon for same-day collection?
+4. Does Riverside Print offer same-day foil cards, and where does it explain the timing?
+
+The first and last questions supply the name. They test factual accuracy when the business is already known. The two middle questions leave room for discovery. Keep these groups separate. A business can appear reliably when named and still be absent from every unbranded recommendation.
+
+For each answer, open the cited page and find the exact sentence that supports the key claim. If the answer says the shop accepts files until 2 pm, a link to a homepage mentioning printing does very little to verify that deadline. Record the claim as unsupported even if the correct logo and address appear beside it.
+
+### Keep a repeatable observation sheet
+
+| Column | What I record |
+| --- | --- |
+| Question | Exact wording and whether it contains the name |
+| Context | Platform, date, language and intended location |
+| Search evidence | Whether there was a visible search result or source link |
+| Mention | Business named, absent or confused with another company |
+| Citation | Own site, independent page, both or neither |
+| Accuracy | The fact checked, its official source and any discrepancy |
+| Next action | Page owner, correction needed and review date |
+
+Repeat the exercise under comparable conditions. Use a fresh conversation so your earlier wording does not supply the answer. If a search feature does not appear for a particular query, record that separately. There is no useful way to evaluate a citation inside a response that was never displayed.
+
+Here is the order I use to decide what needs attention. Each step has its own evidence. You can use the first relevant question below without entering any business details.
+
+<div class="rrguide" style="margin:24px 0;padding:20px;background:#eff8f1;border:1px solid #96bba9;border-radius:16px;color:#143c2b">
+<b>From a missing answer to a practical next step</b>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">1. Is the business being confused with a namesake?</summary><div style="padding:10px 0">Look at the sources behind the address and the service. Check the trading name, location and contact details on the official site. Identify which public listing belongs to the other business before asking anyone to correct it.</div></details>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">2. Is a correct answer linking to an old page?</summary><div style="padding:10px 0">Follow the old URL from the answer. Compare its terms with the current offer. Update useful material at the original address or ask the site owner to consolidate truly equivalent pages. Check the old link again after the change.</div></details>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">3. Is a third party quoting an expired offer?</summary><div style="padding:10px 0">Find the original offer date and the page that still displays it. Correct your own source first. If a directory is responsible, prepare a specific correction with the current public reference and a clear expiry date.</div></details>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">4. Is the page accessible but hard to use?</summary><div style="padding:10px 0">Ask somebody outside the business to make the buying decision using only the page. Note where they hesitate. Give the missing condition a clear place near the answer and repeat the exercise with another reader.</div></details>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">5. Is the answer accurate but producing few visits?</summary><div style="padding:10px 0">Consider whether the customer can finish the task without visiting. A correct phone number may lead directly to a call. For a complex purchase, make the next useful step clear, such as checking stock, comparing options or requesting a quote.</div></details>
+</div>
+
+## How should I report AI visibility to a client?
+
+Use separate measures for sampled answers, identifiable website traffic and confirmed commercial outcomes. An observation from a prompt test describes that response. It does not estimate how often all customers see your business across a platform.
+
+Imagine you review 12 unbranded answers in one round. Five mention the shop. Three of those five link to its website. Two of the linked answers quote the right collection deadline. The numbers are fictional. They illustrate why I keep three columns rather than a single visibility score.
+
+In that sample, the share with a mention is five out of twelve. The share with a direct link is three out of twelve. Among the three answers that link, two have the deadline right. The third question uses a different denominator because the decision concerns the accuracy of answers that actually send readers to the shop.
+
+I would put the inaccurate deadline first in the client report. A prospect who takes time off work and arrives after the cut-off has a more urgent problem than the business being omitted from one extra list of printers.
+
+### Connect visits to outcomes without claiming too much
+
+If a visitor arrives from an identifiable referral and submits a quote form, verify that the request reaches the right person. Ask the sales team whether the enquiry was a genuine fit. Record the source you observed separately from any answer the buyer gives to “How did you hear about us?”
+
+A customer might hear about the business in a generated answer, look up its name the following day and finally type the web address directly. A web session with no recognisable referrer cannot reconstruct that sequence. A customer’s account can add context, but I would keep it labelled as self-reported.
+
+For a monthly update, I would use three short paragraphs. First, explain what Google reported for the pages under review. Second, summarise the repeated question set, including any factual errors. Third, list the enquiries the team could verify and which web pages helped those people take the next step.
+
+### Choose one improvement and test it again
+
+Return to the print shop after the production manager approves the new copy. Ask a colleague who has never seen the project to answer the lunchtime question from the page. If they still think uploading a file guarantees same-day collection, improve the wording before repeating any platform tests.
+
+Keep the date of the edit and the earlier answer. On the next review, repeat the original prompts before adding new ones. Note whether the cited source changed, whether the answer improved and whether customer questions at reception became easier to resolve. Avoid crediting the edit for changes you cannot isolate.
+
+### What should a correction request contain?
+
+When another site publishes an outdated claim, I prepare a note that names the exact page, identifies the outdated line and gives a public source for the replacement. For our print shop, that could be a directory still advertising evening collection after the branch moved to shorter hours.
+
+Ask for the smallest factual correction that resolves the problem. A directory editor can check “Collection ends at 5 pm on weekdays” against the shop’s published timetable. A request to describe the shop as the fastest printer in town gives the editor no comparable evidence.
+
+Keep a short record of which source was corrected and when. If the old claim appears again, open the new citation before assuming the first editor ignored you. A second directory may still be distributing the same wording.
+
+## Resources and tools
+
+For eligibility, use [Google’s Search generative AI control](https://support.google.com/webmasters/answer/16908024). For measurement, use the [Generative AI performance report](https://support.google.com/webmasters/answer/16984139). For crawler access, consult [OpenAI](https://developers.openai.com/api/docs/bots) and [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) directly. Google sums up the markup question in its [technical guidance](https://developers.google.com/search/docs/appearance/ai-features).
+
+> Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add.
 
 ## The bottom line
 

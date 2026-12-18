@@ -4,7 +4,7 @@ seo_title: "GoHighLevel for Med Spas: Setup Guide | Rashed Rahman"
 description: "Set up GoHighLevel for a med spa with service calendars, consultation forms, lead pipelines and follow-up workflows that keep bookings organised."
 slug: gohighlevel-for-med-spas
 date: 2026-12-17T13:47:00+06:00
-updated: 2026-12-17T18:23:00+06:00
+updated: 2026-12-18T13:22:03+06:00
 category: "GHL for Industries"
 keywords: [GoHighLevel for med spas, med spa CRM setup, GoHighLevel service calendars, med spa consultation booking, med spa lead follow-up]
 linkedin: |
@@ -46,7 +46,7 @@ faq:
 
 GoHighLevel can work well as the marketing and booking CRM for a med spa: it can capture enquiries, organise consultations, manage service calendars and automate follow-up. The important part is to configure it around the difference between a consultation and a treatment, rather than forcing every appointment into one generic calendar. I would keep clinical records in the system designed for them and use GHL to manage the customer journey around those records.
 
-I see the same design mistake in many CRM builds: the software is configured around its default features, not the way the business actually sells and delivers its services. For a med spa, that can mean a consultation blocks a treatment room, a treatment is booked with the wrong provider, or a lead receives a generic sales message after they have already booked.
+I start with a receptionist answering a call. Can they see what the caller booked, which location owns the appointment and whether someone has already replied? Those questions determine the design below.
 
 Here is how I would structure the setup.
 
@@ -151,13 +151,111 @@ Let the calendar track the appointment and the pipeline track the commercial jou
 
 Before connecting ads or replacing a booking link, test with a staff contact. Check that the enquiry creates the right contact, source and service interest; the correct menu appears; staff and room availability are accurate; the form saves; online and manual bookings follow the intended workflows; cancellations and no-shows stop old reminders; and the opportunity reaches the right stage. Repeat the test for each location and service group.
 
-HighLevel's changelog on [blocked calendars and blocked-slot notes](https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services), published on 16 December 2026, is worth checking if your team blocks time for closures or equipment maintenance. It describes calendar-wide blocking and notes on blocked slots in Calendars, Services and Rentals. Review the options in your own account before changing the live schedule.
+HighLevel's changelog on [blocked calendars and blocked-slot notes](https://ideas.gohighlevel.com/announcements/block-whole-calendars-add-a-note-and-use-blocked-slots-in-field-services), is worth checking if your team blocks time for closures or equipment maintenance. It describes calendar-wide blocking and notes on blocked slots in Calendars, Services and Rentals. Review the options in your own account before changing the live schedule.
 
 ## What should a med spa measure in GoHighLevel?
 
 Review results by lead source and location: new enquiries, time to first human response, consultations booked, attendance and no-show rate, treatments booked after consultation, and rebooking tasks completed. Look at the gaps between stages. Many enquiries but few consultations may point to lead quality or follow-up; booked consultations with low attendance may point to reminders or the front-desk handover. Use the CRM to identify where a human follow-up is needed, not to send more generic messages.
 
 For a broader foundation, my [GoHighLevel CRM setup checklist](/blog/gohighlevel-crm-setup-checklist) covers the underlying contact structure, fields, pipeline and forms. This med spa setup builds on that foundation with service-specific booking and appointment logic.
+
+## How do I test room availability when two providers share one room?
+
+Draw the actual morning schedule before you configure the service. I use an example location with two staff members, Anna and Jo, one shared consultation room and a separate reception area. Both team members work from 9 am to noon. The room is unavailable for maintenance between 10 and 10.30 am.
+
+Each booking in this exercise occupies the room for half an hour, including any preparation time the business has decided to allow. Nobody can share the room. The example concerns calendar capacity only. The practice must set the appropriate duration, staffing and preparation requirements for its own services.
+
+| Start time | Anna | Jo | Room | Bookings possible |
+| --- | --- | --- | --- | --- |
+| 9 am | Available | Available | Free | One |
+| 9.30 am | Available | Available | Free | One |
+| 10 am | Available | Available | Maintenance | None |
+| 10.30 am | Available | Available | Free | One |
+| 11 am | Away | Available | Free | One |
+| 11.30 am | Available | Available | Free | One |
+
+There are eleven available staff slots and only five usable room slots. The maximum for this timetable is five consultations. If the public page appears to offer Anna and Jo at the same time, that alone does not prove the calendar is wrong. The important test is whether the second option disappears once someone takes the only room.
+
+### Try to reserve the same resource from two sessions
+
+Use a test calendar with notifications restricted to the team. In one browser session, book Anna at 9 am. Refresh the booking page in a second session and try to book Jo at the same time for a service using the same room. Then check Jo’s availability at 9.30.
+
+If both times disappear, inspect the duration and preparation time before changing room capacity. A booking occupying 45 minutes would legitimately overlap the second slot. Write down the start and end of the occupied interval for each test. This helps distinguish correct protection of the room from an accidental block.
+
+Now create the opposite test. Choose a service that truly needs a different space and an available member of staff. It should remain bookable during the consultation. A resource assigned to every service can remove legitimate capacity as easily as a missing resource can create a collision.
+
+[HighLevel’s resource guide](https://help.gohighlevel.com/support/solutions/articles/155000003505-resources-in-services) describes the distinction between quantity and capacity. I ask the manager to point to each physical resource on a floor plan. Two names for the same room should never become two independent pools of availability.
+
+### Test a change after a booking exists
+
+Move the 9 am appointment to 11.30 in your test environment. Inspect both times again. At the old time, check whether the room and staff member are available to another person. At the new time, check whether the room is protected and whether the confirmation shows the updated details.
+
+The most useful evidence is a short record of what the client would have seen. Keep the booking reference, time of the change, expected time zone, previous time and new time. You should be able to check the result without putting any private client details into a shared project document.
+
+## Which appointment changes need a separate test?
+
+There is a meaningful difference between someone choosing a time online and someone agreeing a new time by phone. An online-only test can give the marketing team confidence while leaving the front desk with a manual gap.
+
+The [Customer Booked Appointment documentation](https://help.gohighlevel.com/support/solutions/articles/155000002675-workflow-trigger-customer-booked-appointment) is explicit about another limit.
+
+> It works only for regular appointments and does not support recurring appointments.
+
+I would run the following checks in order. Expand a case to see the evidence I would ask the receptionist to collect. Each case uses an invented booking and a team-controlled contact address.
+
+<div class="rrguide" style="margin:24px 0;padding:20px;background:#eff8f1;border:1px solid #96bba9;border-radius:16px;color:#143c2b">
+<b>Front desk booking rehearsal</b>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">1. A caller asks reception to make the first booking</summary><div style="padding:10px 0">Have a staff member enter the appointment without using the public link. Confirm which event the account recorded. Look for one confirmation, the right location and a visible next action. If nothing happened, inspect the status route before adding another general reminder.</div></details>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">2. The client moves from Friday to Monday</summary><div style="padding:10px 0">Record both dates. Check the old slot, the new slot and any messages still due. Run the test beyond the original reminder time. Passing this check means the Friday invitation stays silent and Monday’s information is correct.</div></details>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">3. A person cancels without choosing another date</summary><div style="padding:10px 0">Confirm that the original reminders have stopped. Assign one person to decide whether any further contact is appropriate. Keep the cancellation separate from a missed appointment in your report.</div></details>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">4. The person already has a future booking</summary><div style="padding:10px 0">Create two distinct test appointments. Cancel one and verify that the other remains visible with the correct reminders. A contact-wide removal can affect more work than the single booking the caller wanted to change.</div></details>
+<details style="border-bottom:1px solid #94b3a3;padding:10px 0;color:#143c2b"><summary style="cursor:pointer;font-weight:650;color:#123e2b;padding:6px 0">5. A second location receives the enquiry</summary><div style="padding:10px 0">Choose the second site from the actual public page. Follow the address, time zone, phone number, reply destination and assignment through each message. Check that the first location receives no task unless it genuinely provides central reception.</div></details>
+</div>
+
+## What should a med spa confirmation and reminder include?
+
+I draft the shortest message that helps someone take the next step. In a shared household, a phone notification might be visible to another person. Keep the wording neutral and have the practice approve the channel, recipient, wording and timing before activating any message.
+
+### Enquiry acknowledgement
+
+> Thanks for getting in touch with our reception team. We’ve received your request. We’ll contact you to arrange a suitable time. If you already have an appointment, please contact reception before making another booking.
+
+That wording avoids suggesting that a form submission has reserved a slot. If the website already gave someone a confirmed time, remove the invitation to arrange one. Keep a separate version for that route and test it from the website confirmation page onward.
+
+### Confirmed appointment
+
+> Your appointment is confirmed for Tuesday at 2 pm at our Riverside location. If you need to change the time, please contact reception using the details in your booking confirmation.
+
+Riverside and the time are placeholders for this example. Send a test to the receptionist and ask them to find the change instructions on a phone. If the confirmation itself is the only message, include the approved contact route directly so the person can act without searching for another email.
+
+### Change of time
+
+> We’ve moved your appointment to Thursday at 11 am at Riverside. This replaces the Tuesday appointment. Please contact reception if the new details look wrong.
+
+I include the old day because it answers the immediate question, “Do I still have both appointments?” I avoid extra detail about the purpose of the visit. If somebody replies with information the marketing team should not handle, use the practice’s approved private process.
+
+## How do you calculate attendance without counting the same booking twice?
+
+Imagine a weekly report with 30 appointments originally scheduled. Five were moved to a later week and three were cancelled without a replacement. That leaves 22 appointments due to take place this week. Of those, 18 were attended, two were recorded as missed and two are still awaiting a status update.
+
+I would report **18 attended out of 22 due**, or 81.8% so far, with two unresolved. Looking only at the 20 known outcomes gives 90%. Both calculations use the same fictional register. The difference comes from excluding the two unfinished records. I would put the unfinished count beside the rate until reception closes the gap.
+
+A rescheduled appointment belongs in the future week when it becomes due. Preserve a link to the earlier booking in your reconciliation notes so the same person does not look like two new enquiries. If a manager wants to understand workload, count the rescheduling call separately as an administrative task.
+
+### Separate an advertising problem from an availability problem
+
+Suppose a campaign attracts enquiries on Saturday evening but the next public consultation is several weeks away. Before rewriting the campaign, check the first available slot for each location and service. Compare that with what reception can actually offer and with the promise on the landing page.
+
+If reception can see suitable times but the public page cannot, inspect the resource and staff rules. If both calendars agree that the next appointment is weeks away, discuss capacity and advertising expectations with the manager. Spending more to create an even longer queue could make the original problem harder to solve.
+
+### Give the reception lead a daily exception list
+
+At opening, review appointments that were moved overnight and enquiries without an owner. At midday, inspect any booking with more than one confirmation. At close, ask the team to resolve appointments that have passed without an outcome. Keep the list short enough for one person to work through during a normal shift.
+
+I would pilot the process at one location for a complete booking cycle before copying it elsewhere. Keep a note of which settings are common and which belong to the individual site. A location name in the message is easy to change. A shared room or a provider who travels between sites needs a fresh availability test.
+
+## Resources and tools
+
+Keep the [med spa calendar guide](https://help.gohighlevel.com/support/solutions/articles/155000002744-medspa-service-calendar-setup-guide) beside the physical room plan. Use [Appointment Status](https://help.gohighlevel.com/support/solutions/articles/155000002619-workflow-trigger-appointment-status) for the event review and my [workflow exit tests](/blog/stop-gohighlevel-workflow-when-lead-replies) if an old reminder survives a change.
 
 ## The bottom line
 
