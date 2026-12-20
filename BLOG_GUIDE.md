@@ -15,6 +15,8 @@ This file is the rulebook for writing and publishing a blog post. Follow it exac
 
 Every new post is about GoHighLevel (GHL). The audience is business owners, agencies and marketing managers who use GHL or are deciding whether to. Older posts on other topics stay on the blog.
 
+Before planning a new content cycle, read the [GoHighLevel content strategy](CONTENT_STRATEGY.md). Use its audience, positioning, 90-day plan and LinkedIn briefs alongside this guide. The 80/20 split applies to LinkedIn. Integration articles still centre on a GHL use case. The briefs are candidates subject to the keyword research below.
+
 ## Topic schedule (by weekday, Asia/Dhaka time)
 
 | Day | Category (use exactly) | What it covers |
