@@ -89,26 +89,4 @@
     });
     hero.addEventListener('pointerleave', () => { vis.style.transform = ''; if (me) me.style.transform = ''; });
   }
-
-  // Contact form: field-by-field feedback
-  const form = $('#form');
-  if (form) {
-    const rules = {
-      'f-name': v => v.length > 1 || 'Enter your name.',
-      'f-email': v => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v) || 'Enter a valid email address, like name@company.com.',
-      'f-phone': v => !v || /^[+\d][\d\s()-]{6,}$/.test(v) || 'Enter a valid phone number, or leave it blank.',
-      'f-msg': v => v.length > 4 || 'Tell me a little about what you need.'
-    };
-    const checks = {};
-    Object.keys(rules).forEach(id => {
-      const f = document.getElementById(id); if (!f) return;
-      const msg = document.createElement('span'); msg.className = 'err-msg'; msg.id = id + '-err'; msg.setAttribute('aria-live', 'polite');
-      f.insertAdjacentElement('afterend', msg); f.setAttribute('aria-describedby', msg.id);
-      const check = () => { const r = rules[id](f.value.trim()); const ok = r === true; f.classList.toggle('invalid', !ok); f.classList.toggle('valid', ok && !!f.value.trim()); f.setAttribute('aria-invalid', !ok); msg.textContent = ok ? '' : r; return ok; };
-      checks[id] = check;
-      f.addEventListener('blur', () => { if (f.value.trim() || f.dataset.touched) check(); f.dataset.touched = 1; });
-      f.addEventListener('input', () => { if (f.classList.contains('invalid')) check(); });
-    });
-    form.addEventListener('submit', () => { Object.values(checks).forEach(c => c()); const bad = form.querySelector('.invalid'); if (bad) bad.focus(); }, true);
-  }
 })();

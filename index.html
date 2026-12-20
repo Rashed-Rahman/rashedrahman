@@ -418,6 +418,7 @@ button[disabled]{opacity:.7;cursor:wait}
     <p class="addr">Prefer chat? <a href="https://wa.me/8801839697854" rel="noopener">Message me on WhatsApp ↗</a></p>
   </div>
   <form id="form" novalidate>
+    <input type="checkbox" name="botcheck" hidden style="display:none" tabindex="-1" autocomplete="off">
     <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
     <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
     <label><span>Phone number <span style="font-weight:400;color:var(--mut)">(optional)</span></span><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
@@ -474,7 +475,7 @@ document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.addEventListener('c
 const vio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');vio.unobserve(e.target)}}),{threshold:.3});
 document.querySelectorAll('.viz').forEach(v=>vio.observe(v));
 
-document.querySelectorAll('.pl').forEach(c=>c.addEventListener('click',()=>{const m=document.getElementById('f-msg');if(m&&!m.value.trim())m.value='Hi Rashed, I\'m interested in '+c.dataset.svc+'. ';document.getElementById('contact').scrollIntoView({behavior:'smooth'});setTimeout(()=>{(document.getElementById('f-name').value?m:document.getElementById('f-name')).focus({preventScroll:true})},600);
+document.querySelectorAll('.pl').forEach(c=>c.addEventListener('click',()=>{const m=document.getElementById('f-msg');if(m&&!m.value.trim())m.value='Hi Rashed, I\'m interested in '+c.dataset.svc+'. ';if(m)m.dispatchEvent(new Event('input'));document.getElementById('contact').scrollIntoView({behavior:'smooth'});setTimeout(()=>{(document.getElementById('f-name').value?m:document.getElementById('f-name')).focus({preventScroll:true})},600);
  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'service_card_click',service_name:c.dataset.svc});}));
 const menu=document.getElementById('menu'),links=document.getElementById('links');
 menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
@@ -484,14 +485,48 @@ const fill=()=>document.querySelectorAll('.bar s').forEach(s=>s.style.width=s.da
 requestAnimationFrame(()=>setTimeout(fill,250));
 const form=document.getElementById('form'),out=document.getElementById('f-out');
 const btn=form.querySelector('button[type=submit]');
-form.addEventListener('submit',async e=>{e.preventDefault();
- const n=document.getElementById('f-name').value.trim(),m=document.getElementById('f-email').value.trim(),ph=document.getElementById('f-phone').value.trim(),t=document.getElementById('f-msg').value.trim();
- if(!n||!m||!t){out.textContent='Please fix the highlighted fields.';return}
- if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){out.textContent='Please fix the highlighted fields.';return}
+const rules={
+ name:v=>Array.from(v).length>=2||'Enter at least 2 characters for your name.',
+ email:v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)&&form.elements.email.validity.valid||'Enter a valid email address, like name@company.com.',
+ phone:v=>!v||(/^\+?[\d(][\d ()-]*$/.test(v)&&/^\d{7,15}$/.test(v.replace(/\D/g,'')))||'Enter 7 to 15 digits, or leave the phone number blank.',
+ message:v=>Array.from(v).length>=5||'Please write at least 5 characters.'
+};
+const fields=Object.keys(rules).map(key=>form.elements.namedItem(key));
+const validate=field=>{
+ const result=rules[field.name](field.value.trim()),ok=result===true;
+ field.classList.toggle('invalid',!ok);
+ field.classList.toggle('valid',ok&&!!field.value.trim());
+ field.setAttribute('aria-invalid',String(!ok));
+ document.getElementById(field.id+'-err').textContent=ok?'':result;
+ return ok;
+};
+fields.forEach(field=>{
+ const label=document.createElement('span');
+ label.id=field.id+'-err';label.className='err-msg';label.setAttribute('aria-live','polite');
+ field.after(label);field.setAttribute('aria-describedby',label.id);
+ field.addEventListener('blur',()=>{if(field.value.trim()||field.classList.contains('invalid'))validate(field)});
+ field.addEventListener('input',()=>{
+  if(field.hasAttribute('aria-invalid'))validate(field);
+  if(!form.querySelector('.invalid'))out.textContent='';
+ });
+});
+form.addEventListener('reset',()=>{
+ fields.forEach(field=>{
+  field.classList.remove('valid','invalid');field.removeAttribute('aria-invalid');
+  document.getElementById(field.id+'-err').textContent='';
+ });
+ out.textContent='';
+});
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(btn.disabled||form.elements.botcheck.checked)return;
+ const invalid=fields.filter(field=>!validate(field));
+ if(invalid.length){out.textContent='Please fix the highlighted fields.';invalid[0].focus();return}
+ const [n,m,ph,t]=fields.map(field=>field.value.trim());
  btn.disabled=true;btn.textContent='Sending…';out.textContent='';
  try{
   const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-   body:JSON.stringify({access_key:'5c883856-353b-47f7-acb4-f6d8ff50e9b1',subject:'New portfolio inquiry from '+n,from_name:'Rashed Rahman website',name:n,email:m,phone:ph||'Not given',message:t,botcheck:false})});
+   body:JSON.stringify({access_key:'5c883856-353b-47f7-acb4-f6d8ff50e9b1',subject:'New portfolio inquiry from '+n,from_name:'Rashed Rahman website',name:n,email:m,phone:ph||'Not given',message:t,botcheck:form.elements.botcheck.checked})});
   const d=await r.json().catch(()=>({}));
   if(!r.ok||d.success!==true)throw new Error(d.message||'failed');
   form.reset();out.textContent='Message sent. I\'ll get back to you soon.';btn.textContent='Sent';
@@ -507,6 +542,6 @@ form.addEventListener('submit',async e=>{e.preventDefault();
 });
 }
 </script>
-<script src="/site.js" defer></script>
+<script src="/site.js?v=20261220" defer></script>
 </body>
 </html>
