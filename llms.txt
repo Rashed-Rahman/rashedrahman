@@ -22,6 +22,7 @@ SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, te
 - Co-author, "Assessing the impact of climatic factors on dengue fever transmission in Bangladesh", Aerobiologia (Springer Nature, 2024): https://doi.org/10.1007/s10453-024-09814-0
 
 ## Latest blog posts
+- [How I Host My Portfolio on Vercel for Free With My Own Domain](https://www.rashedrahman.com/blog/free-portfolio-hosting-vercel): Set up free portfolio hosting on Vercel with your own domain. Compare renewal costs, connect GitHub, configure DNS and test your site on mobile.
 - [How to Build a GoHighLevel Dashboard That Explains Your Wins](https://www.rashedrahman.com/blog/gohighlevel-dashboard): Build a GoHighLevel dashboard with five sales widgets. Test your date filters, check won deal values and explain why two reports show different totals.
 - [How to Set Up GoHighLevel for a Med Spa](https://www.rashedrahman.com/blog/gohighlevel-for-med-spas): Set up GoHighLevel for a med spa with service calendars, consultation forms, lead pipelines and follow-up workflows that keep bookings organised.
 - [How to Stop a GoHighLevel Workflow When a Lead Replies, Books or Pays](https://www.rashedrahman.com/blog/stop-gohighlevel-workflow-when-lead-replies): Three ways to stop GoHighLevel follow-ups once a lead replies, books or pays: Stop on Response, Goal Events and Remove from Workflow, and when to use each.
