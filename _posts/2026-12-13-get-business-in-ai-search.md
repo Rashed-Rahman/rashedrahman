@@ -4,7 +4,7 @@ seo_title: "How to Show Up in ChatGPT and AI Overviews | Rashed Rahman"
 description: "What actually gets a small business cited by ChatGPT, Perplexity and Google AI Overviews in 2026, what the platforms say, and the GEO myths to ignore."
 slug: get-business-in-ai-search
 date: 2026-12-13T21:40:00+06:00
-updated: 2026-12-18T13:22:03+06:00
+updated: 2026-12-21T13:45:00+06:00
 category: "SEO & AI Search"
 keywords: [generative engine optimisation, GEO for small business, appear in ChatGPT search, AI Overviews SEO, AI search optimisation]
 linkedin: |
@@ -24,6 +24,8 @@ tldr:
   - "Google's own guide says you don't need llms.txt files, content 'chunking' or AI-specific rewrites for its AI features."
   - "Write pages that answer real questions directly, show first-hand experience, and keep your business details consistent everywhere."
 faq:
+  - q: How do I get my business mentioned in ChatGPT, Perplexity and Google AI Overviews?
+    a: 'Make sure each system can reach your pages: allow OAI-SearchBot for ChatGPT search and PerplexityBot for Perplexity, and check Google indexing, snippet eligibility and your Search generative AI setting. Then publish clear, verifiable answers to the questions customers ask.'
   - q: "What is generative engine optimisation (GEO)?"
     a: "GEO is the practice of making your content easy for AI search tools such as ChatGPT, Perplexity and Google AI Overviews to find, understand and cite. In practice it builds on normal SEO: crawlable pages, clear answers and trustworthy, original content."
   - q: "How do I get my website to appear in ChatGPT?"
@@ -36,11 +38,19 @@ faq:
     a: "Look for identifiable referral visits in analytics and use Google’s Generative AI performance report for Google Search impressions and clicks. Track qualified enquiries separately."
 ---
 
-To improve your chances of a mention in ChatGPT, Perplexity or Google AI Overviews, publish an answer that someone can verify and check whether each search system can access it. For Google, also check indexing, snippet eligibility and your Search generative AI setting. A mention, a linked citation and a visit are three different outcomes.
+**To improve your chances of a mention in ChatGPT, Perplexity or Google AI Overviews, publish an answer that someone can verify and check whether each search system can access it.** For Google, also check indexing, snippet eligibility and your Search generative AI setting. A mention, a linked citation and a visit are three different outcomes.
 
 There's a lot of noise about "GEO" right now, so here's what the platforms themselves say, and what to ignore.
 
-## What Google says about AI Overviews and AI Mode
+## At a glance
+
+| AI search tool | Crawler or setting to check | What the platform documents |
+|---|---|---|
+| Google AI Overviews and AI Mode | Googlebot, indexing, snippet eligibility, Search generative AI setting | No extra requirements beyond normal SEO |
+| ChatGPT search | OAI-SearchBot | Must be allowed to appear in search answers |
+| Perplexity | PerplexityBot | Used to surface and link websites in results |
+
+## How do you appear in Google AI Overviews and AI Mode?
 
 [Google’s AI features guide](https://developers.google.com/search/docs/appearance/ai-features) explains the requirements for a page to appear as a supporting link. It needs to be indexed and eligible to appear with a snippet. The site also needs to be included in Search generative AI features.
 
@@ -54,7 +64,7 @@ Google's separate [guide to generative AI search](https://developers.google.com/
 
 One useful detail: AI Overviews and AI Mode may run several related searches behind the scenes (Google calls this "query fan-out") to build an answer. That means a page covering a topic thoroughly, including the follow-up questions, has more chances to be pulled in.
 
-## How to appear in ChatGPT search
+## How do you appear in ChatGPT search?
 
 OpenAI runs separate crawlers for separate jobs. According to its [crawler documentation](https://developers.openai.com/api/docs/bots):
 
@@ -66,7 +76,7 @@ OpenAI runs separate crawlers for separate jobs. According to its [crawler docum
 
 Sites that block OAI-SearchBot won't be shown in ChatGPT search answers, though they can still appear as plain navigational links. Check the current documentation for the published crawler addresses when reviewing access with your host.
 
-## How to appear in Perplexity
+## How do you appear in Perplexity?
 
 Perplexity works the same way. Its [crawler documentation](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) says PerplexityBot is used to surface and link websites in Perplexity's search results, not to train AI models, and recommends allowing it in robots.txt.
 
@@ -74,7 +84,7 @@ Perplexity works the same way. Its [crawler documentation](https://docs.perplexi
 
 Read the existing rules with whoever manages the site. Check the group that applies to each crawler and the path of the page you want found. A blanket allow rule copied into an existing file could undo intentional restrictions. Keep private material behind appropriate access controls.
 
-## What doesn't work: GEO myths to ignore
+## Which GEO tactics don't work?
 
 Google's AI optimisation guide now includes a section busting popular myths. According to coverage by [Search Engine Land](https://searchengineland.com/google-says-llms-txt-files-wont-harm-or-help-your-search-rankings-480264) and [Search Engine Journal](https://www.searchenginejournal.com/what-googles-new-ai-guide-actually-debunks-and-what-it-doesnt/575497/), you don't need:
 
@@ -85,7 +95,7 @@ Google's AI optimisation guide now includes a section busting popular myths. Acc
 
 If someone is selling you any of these as the way into AI Overviews, be sceptical.
 
-## What does work: six things to do
+## What helps a business get cited by AI search?
 
 ### 1. Answer the question in the first paragraph
 
@@ -111,7 +121,7 @@ I look for accurate descriptions on the sites customers already use to check a b
 
 Fast, mobile-friendly pages, a sitemap, sensible internal links and structured data that matches what's on the page. None of this is new, and that's the point: AI search is built on the same foundations.
 
-## How to measure AI search traffic
+## How do you measure traffic from AI search?
 
 - **Google Search Console.** Open the [Generative AI performance report](https://support.google.com/webmasters/answer/16984139) to inspect impressions and clicks for Google’s generative search features.
 - **Website analytics.** Check identifiable referrals and the pages people reached. Preserve visits with unknown origins as unknown.

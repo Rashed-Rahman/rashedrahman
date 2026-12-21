@@ -63,6 +63,14 @@ def load_posts():
         if d.tzinfo is None:
             d = d.replace(tzinfo=dt.timezone(dt.timedelta(hours=6)))
         meta["date"] = d
+        u = meta.get("updated")
+        if isinstance(u, str):
+            u = dt.datetime.fromisoformat(u)
+        if isinstance(u, dt.date) and not isinstance(u, dt.datetime):
+            u = dt.datetime(u.year, u.month, u.day, 9, 0)
+        if isinstance(u, dt.datetime) and u.tzinfo is None:
+            u = u.replace(tzinfo=dt.timezone(dt.timedelta(hours=6)))
+        meta["updated"] = u if isinstance(u, dt.datetime) and u > d else None
         meta["body_md"] = m.group(2).strip()
         meta["file"] = name
         words = len(re.findall(r"\w+", meta["body_md"]))
@@ -135,7 +143,7 @@ CSS = """<style>
 .faqb details[open] summary::after{content:"\\2212"}.faqb details p{color:var(--mut);padding:0 0 20px}
 .author{margin-top:54px;display:flex;gap:18px;align-items:center;padding:22px;border-radius:20px;background:var(--bg2);border:1px solid var(--line)}
 .author img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;background:var(--g);flex:none}
-.author b{display:block;font-size:17px}.author p{color:var(--mut);font-size:15px;margin-top:4px}
+.author b{display:block;font-size:17px}.author p{color:var(--mut);font-size:15px;margin-top:4px}.author p a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
 .author .btn{margin-left:auto;flex:none}
 .related{margin-top:64px}.related h2{font-size:24px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:22px}
@@ -194,18 +202,21 @@ def build_post(p, posts):
 <main class="bl"><article class="post">
 <p class="crumbs"><a href="/">Home</a> / <a href="/blog">Blog</a> / {e(p['category'])}</p>
 <h1>{e(p['title'])}</h1>
-<p class="meta"><span class="cat">{e(p['category'])}</span><span>By <a href="/" style="color:inherit">Rashed Rahman</a></span><time datetime="{p['date'].isoformat()}">{fmt_date(p['date'])}</time><span>{p['minutes']} min read</span></p>
+<p class="meta"><span class="cat">{e(p['category'])}</span><span>By <a href="/" style="color:inherit">Rashed Rahman</a></span><time datetime="{p['date'].isoformat()}">{fmt_date(p['date'])}</time>{(f'<span>Updated <time datetime="{p["updated"].isoformat()}">{fmt_date(p["updated"])}</time></span>') if p.get("updated") else ''}<span>{p['minutes']} min read</span></p>
 <img class="cover" src="{p['img']}" alt="{e(p.get('image_alt') or p['title'])}" width="1200" height="630" fetchpriority="high">
 <aside class="tldr"><h2>Key takeaways</h2><ul>{tldr}</ul></aside>
 <div class="prose">{body_html}</div>
 <section class="faqb"><h2>Frequently asked questions</h2>{faq}</section>
-<aside class="author"><img src="/rashed-rahman.webp" alt="Rashed Rahman" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>Digital Marketer &amp; GoHighLevel CRM Specialist. I help businesses grow their audience and turn it into leads.</p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
+<aside class="author"><img src="/rashed-rahman.webp" alt="Rashed Rahman" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel CRM specialist and Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
 </article>{rel_html}</main>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "BlogPosting", "@id": url + "#post", "headline": p["title"], "description": p["description"],
          "url": url, "mainEntityOfPage": url, "datePublished": p["date"].isoformat(),
-         "dateModified": (p.get("updated") or p["date"]).isoformat() if not isinstance(p.get("updated"), str) else p["updated"],
-         "author": {"@id": AUTHOR_ID, "@type": "Person", "name": "Rashed Rahman", "url": SITE + "/"},
+         "dateModified": (p.get("updated") or p["date"]).isoformat(),
+         "author": {"@id": AUTHOR_ID, "@type": "Person", "name": "Rashed Rahman", "url": SITE + "/",
+                    "jobTitle": "GoHighLevel CRM Specialist", "image": SITE + "/rashed-rahman.jpg",
+                    "sameAs": ["https://www.linkedin.com/in/rashedrahman23/", "https://www.facebook.com/rashedrahman.digitalmarketer",
+                               "https://www.instagram.com/meet.rashedrahman", "https://www.fiverr.com/digitalbee01"]},
          "publisher": {"@id": AUTHOR_ID}, "image": {"@type": "ImageObject", "url": p["og"], "width": 1200, "height": 630}, "articleSection": p["category"],
          "keywords": ", ".join(p.get("keywords", [])), "wordCount": p["words"], "inLanguage": "en",
          "isPartOf": {"@id": SITE + "/blog#blog"}},
@@ -289,7 +300,7 @@ def build_sitemap(posts):
             (SITE + "/blog", posts[0]["date"].date().isoformat() if posts else today, "daily", "0.8", None),
             (SITE + "/privacy-policy", "2026-12-09", "yearly", "0.3", None),
             (SITE + "/digital-products", "2026-12-17", "monthly", "0.5", None)]
-    urls += [(f"{SITE}/blog/{p['slug']}", p["date"].date().isoformat(), "monthly", "0.7", p["og"]) for p in posts]
+    urls += [(f"{SITE}/blog/{p['slug']}", (p.get("updated") or p["date"]).date().isoformat(), "monthly", "0.7", p["og"]) for p in posts]
     body = ""
     for loc, lm, cf, pr, img in urls:
         im = f"<image:image><image:loc>{img}</image:loc></image:image>" if img else ""
