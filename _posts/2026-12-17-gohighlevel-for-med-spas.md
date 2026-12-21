@@ -4,7 +4,7 @@ seo_title: "GoHighLevel for Med Spas: Setup Guide | Rashed Rahman"
 description: "Set up GoHighLevel for a med spa with service calendars, consultation forms, lead pipelines and follow-up workflows that keep bookings organised."
 slug: gohighlevel-for-med-spas
 date: 2026-12-17T13:47:00+06:00
-updated: 2026-12-18T13:22:03+06:00
+updated: 2026-12-21T13:45:00+06:00
 category: "GHL for Industries"
 keywords: [GoHighLevel for med spas, med spa CRM setup, GoHighLevel service calendars, med spa consultation booking, med spa lead follow-up]
 linkedin: |
@@ -34,6 +34,8 @@ tldr:
   - "Use a short booking form to capture service interest, preferred location and contact details without collecting unnecessary clinical information."
   - "Use Customer Booked Appointment for self-bookings and Appointment Status for confirmed, cancelled, showed and no-show follow-up."
 faq:
+  - q: How do you set up GoHighLevel for a med spa?
+    a: Build a pipeline for the commercial journey, separate Service Calendars for consultations and treatments with the right staff, rooms and equipment, a short booking form, and focused confirmation and reminder workflows. Test the full journey before sending traffic, and keep clinical records in the clinical system.
   - q: "Can GoHighLevel be used as a CRM for a med spa?"
     a: "Yes. GoHighLevel can manage enquiries, contact records, sales pipelines, consultation booking, reminders and marketing follow-up for a med spa. I would keep clinical charts and treatment records in the dedicated clinical system rather than treating a marketing CRM as a clinical record."
   - q: "Does GoHighLevel have a service calendar for med spas?"
@@ -46,11 +48,22 @@ faq:
     a: "Keep the marketing CRM limited to the information needed to manage enquiries and bookings, such as contact details, service interest and appointment status. Store clinical history, assessments and treatment notes in the system intended for clinical records, and confirm your own data-handling requirements with the appropriate professional."
 ---
 
-GoHighLevel can work well as the marketing and booking CRM for a med spa: it can capture enquiries, organise consultations, manage service calendars and automate follow-up. The important part is to configure it around the difference between a consultation and a treatment, rather than forcing every appointment into one generic calendar. I would keep clinical records in the system designed for them and use GHL to manage the customer journey around those records.
+**GoHighLevel can work well as the marketing and booking CRM for a med spa: it can capture enquiries, organise consultations, manage service calendars and automate follow-up.** The important part is to configure it around the difference between a consultation and a treatment, rather than forcing every appointment into one generic calendar. I would keep clinical records in the system designed for them and use GHL to manage the customer journey around those records.
 
 I start with a receptionist answering a call. Can they see what the caller booked, which location owns the appointment and whether someone has already replied? Those questions determine the design below.
 
 Here is how I would structure the setup.
+
+## At a glance
+
+| Step | What to build in GoHighLevel | Why it matters |
+|---|---|---|
+| 1 | A pipeline for the real sales journey | Shows the commercial status of each enquiry |
+| 2 | Service Calendars for consultations and treatments | Matches providers, durations, rooms and equipment |
+| 3 | A short booking form | Captures service interest without clinical detail |
+| 4 | Confirmation and reminder workflows | Prevents message collisions |
+| 5 | Pipeline stages linked to bookings | Keeps the calendar and pipeline in step |
+| 6 | An end-to-end test | Catches errors before ads send traffic |
 
 ## What should GoHighLevel handle for a med spa?
 

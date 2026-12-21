@@ -49,8 +49,11 @@ Before choosing the topic, prepare a comparison table with at least these column
 ## Writing rules
 
 - **At least 3,000 words of substantive article body for every post** (no upper limit). The build script counts the Markdown body, excluding YAML front matter; target at least 3,200 words before final editing so the published body remains above 3,000. FAQs stored in front matter do not count. Never pad, repeat points or add generic filler to reach the minimum. Plain, direct British English (optimise, colour), short paragraphs, written in the first person as Rashed.
-- Start with a 2–3 sentence direct answer to the title's question, so AI engines and featured snippets can quote it.
-- Use H2s phrased the way people search, and H3s for steps. Include at least one table or numbered list.
+- Search and AI-answer format (every post):
+  - Open with a **bold first sentence** that answers the title's question on its own, followed by one or two supporting sentences. Keep the bold sentence under about 40 words and avoid bold inside it.
+  - If the post has no summary table in its first screen, add an `## At a glance` table straight after the intro (steps, options or benchmarks).
+  - Phrase H2s as the questions people search ("How do you…?", "What is…?"), except "Resources and tools" and "The bottom line". The first sentence under each H2 answers that question and makes sense on its own: name the product or topic instead of "it" or "this". H3s are for steps.
+  - Every post links to at least one related post with descriptive anchor text.
 - Every factual claim about platforms, prices, policies or statistics must come from a source found today. Link the source inline (official docs preferred). If a fact can't be verified, leave it out.
 - Never invent results, clients, quotes, testimonials or statistics. The ONLY personal results you may mention are these, exactly as written:
   - Grew Dentallab.com's Facebook from under 500 to 14.6K followers and LinkedIn from under 300 to 2,400+ in 2026; one reel passed 2M views.
@@ -98,7 +101,7 @@ Every article must be a genuinely useful, research-led resource—not a 3,000-wo
 - Keep the reader's safety and privacy in mind. For regulated industries, discuss marketing/CRM operations only; do not give medical or legal advice or encourage storing sensitive clinical, financial or personal data in GHL unless the relevant compliance and platform capabilities are verified.
 
 ### Structure and final quality gate
-- Use a strong title that matches the selected query and accurately reflects the scope. Add a short executive summary/key takeaways, a practical main guide, data/visual sections, implementation checklist, troubleshooting, resources, 4–5 useful FAQs and the bottom line.
+- Use a strong title that matches the selected query and accurately reflects the scope. Add a short executive summary/key takeaways, a practical main guide, data/visual sections, implementation checklist, troubleshooting, resources, 5–7 useful FAQs and the bottom line.
 - Before publishing, verify the body is above 3,000 words using the builder's counting method; check all factual claims and links; verify the chart's source/data; test every interactive control; inspect mobile layout and keyboard access; and remove repetition, unsupported claims and filler.
 - If the topic cannot support 3,000 useful words, credible data/quote, a meaningful visual and a functional interactive element without padding or invention, choose a stronger keyword/topic instead of lowering the standard.
 
@@ -111,6 +114,7 @@ seo_title: "Optional, max ~60 characters, ends with | Rashed Rahman"
 description: "140–155 characters. States the answer or benefit and includes the main keyword."
 slug: lowercase-words-with-hyphens
 date: YYYY-MM-DDTHH:MM:00+06:00
+updated: YYYY-MM-DDTHH:MM:00+06:00   # optional; set it when you revise a post. Shows "Updated" on the page and sets dateModified and the sitemap date
 category: "One category from the schedule above"
 keywords: [primary keyword, 3–8 related keywords]
 seo_research:
@@ -131,7 +135,7 @@ faq:
 ---
 ```
 
-Include 4 or 5 FAQ items. They are rendered on the page and added as FAQPage structured data.
+Include 5 to 7 FAQ items, and make the first one the title question (or its closest searched wording) with a self-contained answer. They are rendered on the page and added as FAQPage structured data.
 
 ## LinkedIn post (required, delivered with every post)
 

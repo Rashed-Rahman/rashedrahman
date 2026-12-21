@@ -5,6 +5,7 @@ cover_title: How I Host My Portfolio for $0 on Vercel
 description: Set up free portfolio hosting on Vercel with your own domain. Compare renewal costs, connect GitHub, configure DNS and test your site on mobile.
 slug: free-portfolio-hosting-vercel
 date: '2026-12-20T13:38:00+06:00'
+updated: 2026-12-21T13:45:00+06:00
 category: Case Studies
 keywords:
 - free portfolio hosting
@@ -54,6 +55,8 @@ tldr:
 - Compare the first year and two renewals before buying a domain.
 - Test the free deployment address first and check whether your project qualifies for Hobby.
 faq:
+- q: Can I host a portfolio on Vercel for free with my own domain?
+  a: Yes, if the project is eligible for Vercel's free Hobby plan, such as a personal portfolio. Hosting costs nothing; you pay only to register and renew the domain, then point its DNS records to Vercel.
 - q: Can I start without buying a domain?
   a: Yes. Share the production address ending in vercel.app with a reviewer. Once you choose a name, add it to the same project and update the link on your CV.
 - q: Do I need to move my domain to Vercel?
@@ -65,7 +68,7 @@ faq:
 - q: What if I decide to start freelancing later?
   a: Review the purpose of the site before adding service prices, quote requests or monetised links. If you move to a host that supports commercial use, you can keep the same domain and point it to the new site.
 ---
-I pay $0 for hosting [www.rashedrahman.com](https://www.rashedrahman.com/) on Vercel. You can use your own domain with [Vercel’s free Hobby plan](https://vercel.com/docs/plans/hobby) for an eligible personal portfolio, while paying separately to register and renew the name.
+**You can host a personal portfolio for free with your own domain on [Vercel’s Hobby plan](https://vercel.com/docs/plans/hobby), if the project is eligible, and pay only to register and renew the domain name.** I pay $0 for hosting [www.rashedrahman.com](https://www.rashedrahman.com/) on Vercel. You can use your own domain with [Vercel’s free Hobby plan](https://vercel.com/docs/plans/hobby) for an eligible personal portfolio, while paying separately to register and renew the name.
 
 If the thought of another monthly bill has kept you from building a portfolio, I’d start with one page. Pick a piece of work you’re proud of, explain your part in it and share a link someone can open on their phone.
 
@@ -305,6 +308,8 @@ For a final review, send the URL to someone outside your profession. Ask them to
 ## Resources and tools
 
 I would keep [GitHub’s file instructions](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository), the [Vercel domain guide](https://vercel.com/docs/domains/set-up-custom-domain) and the [Hobby plan limits](https://vercel.com/docs/plans/hobby) handy during setup.
+
+Once the portfolio is live, my guide to [getting a business mentioned in ChatGPT, Perplexity and Google AI Overviews](/blog/get-business-in-ai-search) covers the checks that help people and AI search tools find it.
 
 ## The bottom line
 

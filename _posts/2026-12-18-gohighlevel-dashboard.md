@@ -4,6 +4,7 @@ seo_title: "GoHighLevel Dashboard Setup for Sales | Rashed Rahman"
 description: "Build a GoHighLevel dashboard with five sales widgets. Test your date filters, check won deal values and explain why two reports show different totals."
 slug: gohighlevel-dashboard
 date: 2026-12-18T12:24:00+06:00
+updated: 2026-12-21T13:45:00+06:00
 category: "GHL Reporting"
 keywords: [gohighlevel dashboard, ghl dashboard, gohighlevel reporting, ghl reporting, gohighlevel custom dashboard, gohighlevel dashboard widgets]
 seo_research:
@@ -21,6 +22,8 @@ tldr:
   - "Use Created On to follow a group of new opportunities and Status Change to inspect recent wins."
   - "A reopened deal can change a past total. Keep a dated record of the figures you shared."
 faq:
+  - q: How do you build a sales dashboard in GoHighLevel?
+    a: Open Dashboard in the sub-account, create a blank dashboard and add five opportunity widgets for one pipeline. Use Created On for new business and Status Change for recent wins, then check one deal that crossed a month boundary appears where you expect.
   - q: "Where do I create a custom dashboard in GoHighLevel?"
     a: "Open Dashboard in the sub-account and use Dashboard Selection, then + Add Dashboard. Start with a blank dashboard and check visibility before inviting colleagues."
   - q: "Why does a won deal disappear when I change the date range?"
@@ -52,7 +55,7 @@ static_points:
 linkedin_tags: "#GoHighLevel #SalesReporting #CRM"
 ---
 
-To build a GoHighLevel dashboard for sales, open **Dashboard** in your sub-account, create a blank dashboard and add five opportunity widgets for one pipeline. Use **Created On** to measure new business entering the pipeline and **Status Change** to check which deals most recently moved to Won during the period. Then pick a deal that crossed a month boundary and prove it appears in the right place.
+**To build a GoHighLevel dashboard for sales, open Dashboard in your sub-account, create a blank dashboard and add five opportunity widgets for one pipeline.** Use **Created On** to measure new business entering the pipeline and **Status Change** to check which deals most recently moved to Won during the period. Then pick a deal that crossed a month boundary and prove it appears in the right place.
 
 Suppose a customer accepts a $4,000 proposal on 3 December. You created the opportunity on 26 November. The sales manager includes it in December’s wins. The person running your December lead campaign leaves it out of their figures. I would keep both reports.
 

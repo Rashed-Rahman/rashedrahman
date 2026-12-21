@@ -4,7 +4,7 @@ seo_title: "How to Rank in the Google Map Pack (2026) | Rashed Rahman"
 description: "What decides who shows in Google's local 3-pack in 2026, from category and hours to reviews, and the business-name shortcut that can get you suspended."
 slug: rank-in-google-map-pack
 date: 2026-12-14T12:20:00+06:00
-updated: 2026-12-18T13:22:03+06:00
+updated: 2026-12-21T13:45:00+06:00
 category: "SEO & AI Search"
 keywords: [rank in Google Map Pack, local 3-pack, Google Business Profile ranking, local SEO checklist, Google Maps ranking factors]
 linkedin: |
@@ -24,6 +24,8 @@ tldr:
   - "Reviews matter for both ranking and clicks: Google says review count and rating factor into local ranking."
   - "Don't stuff keywords into your business name. It ranks, but Google's guidelines forbid it and it can get your profile suspended."
 faq:
+  - q: How do you rank in Google's Map Pack?
+    a: Choose the most accurate specific primary category, keep hours and special hours correct, complete every section of your Google Business Profile, earn genuine reviews, and make your website and listings match the profile. Google ranks local results on relevance, distance and prominence.
   - q: "What is the Google Map Pack?"
     a: "The Map Pack, or local 3-pack, is the block of three businesses shown with a map at the top of Google results for local searches such as 'dentist near me'. It shows each business's name, rating, reviews, distance and hours, and it is driven mainly by Google Business Profile signals."
   - q: "How long does it take to rank in the Map Pack?"
@@ -36,11 +38,11 @@ faq:
     a: "Because distance is one of Google's three local ranking factors. Rankings change depending on where the searcher is, so check your position from several points around your area, not one search from your office."
 ---
 
-To rank in Google's Map Pack, pick the right primary category, keep your Google Business Profile complete and accurate (especially your hours), earn a steady flow of genuine reviews, and make sure your website and listings back up what your profile says. Google ranks local results on relevance, distance and prominence. You can't change how far you are from each searcher, so the work goes into the other two.
+**To rank in Google's Map Pack, pick the right primary category, keep your Google Business Profile complete and accurate (especially your hours), earn a steady flow of genuine reviews, and make sure your website and listings back up what your profile says.** Google ranks local results on relevance, distance and prominence. You can't change how far you are from each searcher, so the work goes into the other two.
 
 Below is what Google says, what the latest expert survey found, and the checklist I'd work through for any local business.
 
-## How Google decides who appears in the Map Pack
+## How does Google decide who appears in the Map Pack?
 
 Google's help page on [improving your local ranking](https://support.google.com/business/answer/7091?hl=en) names three factors:
 
@@ -52,7 +54,7 @@ Google's help page on [improving your local ranking](https://support.google.com/
 
 Google says prominence draws on information from across the web, such as links, articles and directories, and that review count and score both factor into local ranking. It also says your position in normal web results counts, so standard SEO applies to local search too.
 
-## What the 2026 ranking factors survey found
+## What are the top Map Pack ranking factors in 2026?
 
 Whitespark's [Local Search Ranking Factors](https://whitespark.ca/local-search-ranking-factors/) is the long-running survey of local SEO specialists. The 2026 edition asked 47 experts to score 187 factors. These were the top ten for the Map Pack:
 
@@ -71,7 +73,7 @@ The fifth and seventh entries deserve care. Only show hours when the business ge
 
 This is expert opinion, not Google's code, but it matches what Google itself says about relevance and prominence.
 
-## The checklist: what to fix first
+## What should you fix first to rank in the Map Pack?
 
 ### 1. Get your primary category exactly right
 
@@ -121,7 +123,7 @@ Because distance matters, there isn't one "ranking". You might be first for sear
 
 Track calls, direction requests and website visits from your profile alongside form submissions. Keep each action separate so you can tell where customers stopped.
 
-## The shortcut that can get you suspended
+## Can keywords in your business name get your profile suspended?
 
 Keywords in the business name ranked third in the survey. That's why you'll see listings like "Smith Dental – Best Dentist Downtown Emergency Implants". It works, until it doesn't.
 
@@ -135,7 +137,7 @@ Other rules worth knowing:
 - **No keywords in the address.** Google says address lines shouldn't include URLs or keywords.
 - **Businesses that show their address** should have permanent signage with the business name at that address.
 
-## What doesn't move the Map Pack much
+## What doesn't move the Map Pack much?
 
 You can skip or spend less time on:
 

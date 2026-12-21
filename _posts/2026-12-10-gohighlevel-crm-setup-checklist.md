@@ -4,7 +4,7 @@ seo_title: "GoHighLevel CRM Setup Checklist | Rashed Rahman"
 description: "A GoHighLevel CRM setup checklist for fields, pipelines, forms, lead sources, email templates and workflow testing, based on a real 58-field build."
 slug: gohighlevel-crm-setup-checklist
 date: 2026-12-10T16:45:00+06:00
-updated: 2026-12-18T13:22:03+06:00
+updated: 2026-12-21T13:45:00+06:00
 category: "CRM & Automation"
 keywords: [GoHighLevel setup, GoHighLevel CRM, GHL checklist, CRM setup for small business, lead management]
 linkedin: |
@@ -29,6 +29,8 @@ tldr:
   - "Connect every lead source (website forms, Meta lead ads, Google Ads) to the CRM before you launch campaigns."
   - "Verify each phase with screenshots before building on it. Check dependencies before diagnosing a failed workflow."
 faq:
+  - q: What is the correct order to set up a GoHighLevel CRM?
+    a: Audit the account, create custom fields, build pipeline stages, create forms, connect lead sources, write email templates and set user roles. Verify each of those, then build workflows one at a time and test a full enquiry before launch.
   - q: "How long does a GoHighLevel CRM setup take?"
     a: "Estimate the work by counting distinct forms, mappings and handovers. Time the first complete route, then plan separate tests for every remaining source and exception."
   - q: "What should I set up first in GoHighLevel?"
@@ -41,7 +43,7 @@ faq:
     a: "One cause is a missing dependency: a workflow refers to a custom field, pipeline stage, form or email template that was never created or was named differently. Checking each phase before building workflows avoids this."
 ---
 
-Start your GoHighLevel CRM setup by deciding what you need to know about a person and what you need to know about each sale. Then build the fields, pipeline, forms and messages in that order, and follow a test enquiry all the way to its owner before switching on automation.
+**Set up GoHighLevel in dependency order: custom fields, pipeline stages, forms, lead sources and email templates first, and workflows last.** Start by deciding what you need to know about a person and what you need to know about each sale. Then build the fields, pipeline, forms and messages in that order, and follow a test enquiry all the way to its owner before switching on automation.
 
 One of my builds gives a sense of scale.
 
@@ -49,7 +51,22 @@ One of my builds gives a sense of scale.
 
 Those are figures from my own project. A two-person business could have a perfectly good reason to start with five fields. In this guide I’ll use a small design studio so you can work out which details earn their place in your own account.
 
-## Why build order matters in GoHighLevel
+## At a glance
+
+| Step | What you build | Why it comes here |
+|---|---|---|
+| 1 | Account audit | You need to know what already exists |
+| 2 | Custom fields | Forms, templates and workflows all use them |
+| 3 | Pipeline stages | Workflows move opportunities between stages |
+| 4 | Forms | Forms write answers into custom fields |
+| 5 | Lead sources | Every lead must reach the CRM before campaigns run |
+| 6 | Email templates | Workflows send them |
+| 7 | User roles and permissions | Ownership and notifications depend on them |
+| 8 | Verification checkpoint | Confirms every dependency exists |
+| 9 | Workflows | Built last, one at a time |
+| 10 | Launch and monitoring | Catches mapping errors with live data |
+
+## Why does build order matter in GoHighLevel?
 
 Almost everything in GoHighLevel depends on something else. A workflow updates a custom field. A form writes to fields. An email template pulls in field values. A pipeline stage triggers a workflow.
 
@@ -57,7 +74,7 @@ Before configuring a workflow, I write down the exact field, stage and message e
 
 > Build what other things depend on first, and check it before moving on.
 
-## The GoHighLevel setup checklist
+## How do you set up GoHighLevel step by step?
 
 ### 1. Audit the account before you touch anything
 
@@ -251,7 +268,7 @@ For a larger account, repeat the exercise for each source that creates a differe
 
 Use the [custom field reference](https://help.gohighlevel.com/support/solutions/articles/155000008031-how-to-use-custom-fields) while planning the objects and the [opportunity action guide](https://help.gohighlevel.com/support/solutions/articles/155000004752-workflow-action-create-opportunity) while checking the first sale. Once the team trusts those records, my [GoHighLevel dashboard walkthrough](/blog/gohighlevel-dashboard) shows how to check their dates and values.
 
-## Common GoHighLevel setup mistakes
+## What are the most common GoHighLevel setup mistakes?
 
 - **Building workflows first.** It's the exciting part, but without fields and stages in place it fails.
 - **Inconsistent field names.** "Practice Name" in one place and "Clinic name" in another creates duplicate fields.
