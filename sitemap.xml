@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://www.rashedrahman.com/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>1.0</priority><image:image><image:loc>https://www.rashedrahman.com/rashed-rahman.jpg</image:loc></image:image></url>
-  <url><loc>https://www.rashedrahman.com/blog</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.rashedrahman.com/blog</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.rashedrahman.com/privacy-policy</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://www.rashedrahman.com/digital-products</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.rashedrahman.com/blog/gohighlevel-lead-nurturing-workflow</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://www.rashedrahman.com/blog/img/gohighlevel-lead-nurturing-workflow.png</image:loc></image:image></url>
   <url><loc>https://www.rashedrahman.com/blog/ghl-experts-in-bangladesh</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://www.rashedrahman.com/blog/img/ghl-experts-in-bangladesh.png</image:loc></image:image></url>
   <url><loc>https://www.rashedrahman.com/blog/free-portfolio-hosting-vercel</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://www.rashedrahman.com/blog/img/free-portfolio-hosting-vercel.png</image:loc></image:image></url>
   <url><loc>https://www.rashedrahman.com/blog/gohighlevel-dashboard</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://www.rashedrahman.com/blog/img/gohighlevel-dashboard.png</image:loc></image:image></url>
