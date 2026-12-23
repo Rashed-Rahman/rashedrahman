@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MQ9LXHWQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoHighLevel Missed Call Text Back Setup | Rashed Rahman</title>
+<meta name="description" content="Set up GoHighLevel missed call text back: the built-in setting, a Call Details workflow, message templates, SMS costs, tests and fixes when it won&#x27;t send.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0A1A0E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rashed Rahman">
+<meta property="og:title" content="GoHighLevel Missed Call Text Back Setup | Rashed Rahman">
+<meta property="og:description" content="Set up GoHighLevel missed call text back: the built-in setting, a Call Details workflow, message templates, SMS costs, tests and fixes when it won&#x27;t send.">
+<meta property="og:url" content="https://www.rashedrahman.com/blog/gohighlevel-missed-call-text-back">
+<meta property="og:image" content="https://www.rashedrahman.com/blog/img/gohighlevel-missed-call-text-back.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Rashed Rahman blog" href="https://www.rashedrahman.com/blog/rss.xml">
+<link rel="canonical" href="https://www.rashedrahman.com/blog/gohighlevel-missed-call-text-back">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;font-style:normal;font-weight:400 800;font-stretch:100% 125%;font-display:swap;src:url(/fonts/archivo-var.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Newsreader;font-style:italic;font-weight:400 500;font-display:swap;src:url(/fonts/newsreader-italic-var.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* VOICE: confident, measured, results before adjectives
+   IDEA: the logo's own artwork — a forest-green field crossed by soft light beams, with the folded R as the signature
+   PICTURE: a "before / after" growth panel in the hero, bars drawn to scale, the R mark glowing behind it
+   COLOUR and TYPE: forest #0A1A0E field, brand green #61C558, pale leaf ink; Archivo wide for headlines, Archivo normal for body
+   LAYOUT: one long single page, 1200px column, full-width bands alternating field and deeper field */
+:root{color-scheme:light dark;
+--bg:light-dark(#F1F5EF,#0A1A0E);--bg2:light-dark(#FFFFFF,#0E2213);--ink:light-dark(#0B1A0E,#EEF5EC);
+--mut:light-dark(#4B5F4E,#9FB7A2);--line:light-dark(#D6E0D3,#1E3823);--g:#61C558;--gt:light-dark(#2B7F27,#7BD873);--on:#07140A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-stretch:118%;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);letter-spacing:-.01em}
+h3{font-size:20px;line-height:1.2}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
+.lede{color:var(--mut);max-width:60ch;margin-top:14px;font-size:17.5px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.btn.pri{background:var(--g);border-color:var(--g);color:var(--on)}
+.btn:hover{border-color:var(--g)}.btn.pri:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid var(--g);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.rashedrahman.com/blog/gohighlevel-missed-call-text-back#post", "headline": "GoHighLevel Missed Call Text Back: Setup, Workflow and Fixes", "description": "Set up GoHighLevel missed call text back: the built-in setting, a Call Details workflow, message templates, SMS costs, tests and fixes when it won't send.", "url": "https://www.rashedrahman.com/blog/gohighlevel-missed-call-text-back", "mainEntityOfPage": "https://www.rashedrahman.com/blog/gohighlevel-missed-call-text-back", "datePublished": "2026-12-23T14:55:00+06:00", "dateModified": "2026-12-23T14:55:00+06:00", "author": {"@id": "https://www.rashedrahman.com/#person", "@type": "Person", "name": "Rashed Rahman", "url": "https://www.rashedrahman.com/about", "jobTitle": "GoHighLevel CRM Specialist", "image": "https://www.rashedrahman.com/rashed-rahman-digital-marketer.jpg", "sameAs": ["https://www.linkedin.com/in/rashedrahman23/", "https://www.facebook.com/rashedrahman.digitalmarketer", "https://www.instagram.com/meet.rashedrahman", "https://www.fiverr.com/digitalbee01", "https://medium.com/@rashed154324", "https://www.producthunt.com/@meet_rasherahman", "https://about.me/meet.rashedrahman", "https://www.reddit.com/user/rashedrahman23"]}, "publisher": {"@id": "https://www.rashedrahman.com/#person"}, "image": {"@type": "ImageObject", "url": "https://www.rashedrahman.com/blog/img/gohighlevel-missed-call-text-back.png", "width": 1200, "height": 630}, "articleSection": "GHL Lead Generation", "keywords": "gohighlevel missed call text back, missed call text back gohighlevel, gohighlevel missed call text back pricing, gohighlevel call details trigger, gohighlevel call connect, missed call whatsapp back", "wordCount": 6206, "inLanguage": "en", "isPartOf": {"@id": "https://www.rashedrahman.com/blog#blog"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I set up missed call text back in GoHighLevel?", "acceptedAnswer": {"@type": "Answer", "text": "Open Settings in the sub-account, then Phone System, Voice, Voicemail & Missed Call Text Back, and click Missed Call Text Back. Tick Enable Missed Call Text Back, click Customize, write the message, send a test to your own phone and save. Set the incoming call timeout to 10 to 20 seconds."}}, {"@type": "Question", "name": "Why is my GoHighLevel missed call text back not sending?", "acceptedAnswer": {"@type": "Answer", "text": "The usual causes are a forwarded call answered by a mobile voicemail and logged as connected, no number in the sub-account registered for SMS, the contact being on Do Not Disturb, or the feature switched off after a workflow was built. Turn on Call Connect, check A2P 10DLC or toll-free verification, and read the failure reason in the contact's conversation."}}, {"@type": "Question", "name": "Does GoHighLevel send a text for every missed call?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The built-in setting sends a text for each missed call, even when the same person rings several times in a few minutes. To send one text per caller, turn the setting off and use a Call Details workflow with a wait step or tags."}}, {"@type": "Question", "name": "Which number does missed call text back send from?", "acceptedAnswer": {"@type": "Answer", "text": "HighLevel uses the number the person called if it can send SMS. If not, it tries a number that has messaged the contact successfully before, then your default outbound number, then any other eligible number in the sub-account. That is why number pools and tracking numbers sometimes reply from a different number."}}, {"@type": "Question", "name": "How much does missed call text back cost in GoHighLevel?", "acceptedAnswer": {"@type": "Answer", "text": "There is no separate fee for the feature. Each text is billed as normal SMS usage: HighLevel's US phone system lists $0.00747 per outbound segment, plus carrier fees, and US local numbers need A2P 10DLC registration, which has one-time and monthly campaign fees."}}, {"@type": "Question", "name": "Can GoHighLevel send a WhatsApp message instead of SMS after a missed call?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with the separate Missed Call WhatsApp Back setting in the same part of Settings. The contact must be reachable on WhatsApp and you need consent to message them there. The SMS feature itself can't send WhatsApp messages."}}, {"@type": "Question", "name": "Does missed call text back work after hours?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The built-in setting sends at any time, which is one of its main uses. If you want different wording at night, such as your opening hours or a booking link, use a workflow with an If/Else branch on the time of day."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.rashedrahman.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.rashedrahman.com/blog"}, {"@type": "ListItem", "position": 3, "name": "GoHighLevel Missed Call Text Back: Setup, Workflow and Fixes", "item": "https://www.rashedrahman.com/blog/gohighlevel-missed-call-text-back"}]}]}</script>
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:24px;min-height:70px;padding:0 max(5vw,18px);max-width:calc(1200px + 2*max(5vw,18px))}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:17px;letter-spacing:-.01em}
+.brand{line-height:0}.brand svg{height:40px;width:auto;flex:none}
+.nav ul{display:flex;align-items:center;gap:26px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{text-decoration:none;color:var(--ink);font-weight:600;font-size:16px;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+.nav ul a:hover{color:var(--gt);border-bottom-color:var(--g)}
+.menu{display:none;margin-left:auto;width:44px;height:44px;border-radius:10px;border:1.5px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+@media(max-width:860px){.nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,18px) 16px}
+.nav ul.open{display:flex}.nav ul a{display:block;padding:12px 0;font-size:18px;border:0}.menu{display:block}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/" aria-label="Rashed Rahman, home"><svg viewBox="203.7 343.0 392.5 114.1" aria-hidden="true"><use href="/logo.svg#logo"/></svg></a>
+  <button class="menu" aria-label="Open menu" aria-expanded="false" id="menu"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 6h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <ul id="links"><li><a href="/about">About</a></li><li><a href="/#experience">Experience</a></li><li><a href="/#work">Work</a></li><li><a href="/blog">Blog</a></li><li><a href="/digital-products">Digital Products</a></li><li><a href="/#contact">Get in touch ↗</a></li></ul>
+</div></header>
+
+<style>
+.bl{max-width:1200px;margin:0 auto;padding:clamp(40px,6vw,88px) max(5vw,18px) clamp(56px,7vw,100px)}
+.crumbs{font-size:14px;color:var(--mut)}.crumbs a{color:var(--mut);text-decoration:none}.crumbs a:hover{color:var(--gt)}
+.post{max-width:740px;margin:0 auto}
+.post h1{font-size:clamp(32px,4.4vw,50px);margin-top:18px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;color:var(--mut);font-size:15px}
+.meta .cat{color:var(--gt);font-weight:600}
+.tldr{margin-top:30px;padding:22px 24px;border-radius:18px;background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--g)}
+.tldr h2{font-size:17px;margin:0;font-stretch:100%}.tldr ul{margin:10px 0 0;padding-left:20px}.tldr li{color:var(--ink);margin-top:6px}
+.prose{margin-top:34px;font-size:17.5px;line-height:1.75}
+.prose h2{font-size:clamp(24px,2.8vw,30px);margin:46px 0 0}
+.prose h3{font-size:20px;margin:30px 0 0;font-stretch:105%}
+.prose p,.prose ul,.prose ol{margin:16px 0 0;color:color-mix(in srgb,var(--ink) 86%,var(--mut))}
+.prose li{margin-top:8px}.prose strong{color:var(--ink)}
+.prose a{color:var(--gt);font-weight:600}
+.prose blockquote{margin:24px 0 0;padding:4px 0 4px 20px;border-left:3px solid var(--g);color:var(--ink);font-family:Newsreader,Georgia,serif;font-style:italic;font-size:20px}
+.tw{overflow-x:auto;margin-top:20px;-webkit-overflow-scrolling:touch}.tw:focus-visible{outline:2px solid var(--g)}
+.prose table{min-width:520px;width:100%;border-collapse:collapse;font-size:15.5px}
+.prose th,.prose td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}.prose th{color:var(--ink)}
+.prose code{font-size:.9em;padding:2px 6px;border-radius:6px;background:var(--bg2);overflow-wrap:anywhere}
+.prose pre{margin:20px 0 0;padding:18px 20px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);overflow-x:auto;font-size:14.5px;line-height:1.6}.prose pre code{padding:0;background:none;overflow-wrap:normal}
+.faqb{margin-top:54px}.faqb h2{font-size:clamp(24px,2.8vw,30px)}
+.faqb details{border-top:1px solid var(--line)}.faqb details:last-child{border-bottom:1px solid var(--line)}
+.faqb summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:600;font-size:17px}
+.faqb summary::-webkit-details-marker{display:none}.faqb summary::after{content:"+";font-size:24px;color:var(--gt);line-height:1}
+.faqb details[open] summary::after{content:"\2212"}.faqb details p{color:var(--mut);padding:0 0 20px}
+.author{margin-top:54px;display:flex;gap:18px;align-items:center;padding:22px;border-radius:20px;background:var(--bg2);border:1px solid var(--line)}
+.author img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;background:var(--g);flex:none}
+.author b{display:block;font-size:17px}.author p{color:var(--mut);font-size:15px;margin-top:4px}.author p a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
+.author .btn{margin-left:auto;flex:none}
+.related{margin-top:64px}.related h2{font-size:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:22px}
+.pc{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:20px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .25s,border-color .25s}
+.pc:hover,.pc:focus-visible{transform:translateY(-4px);border-color:var(--g)}
+.pc .cat{font-size:13px;font-weight:600;color:var(--gt)}.pc h3{font-size:19px;line-height:1.3}
+.pc p{color:var(--mut);font-size:15px}.pc .m{margin-top:auto;padding-top:8px;font-size:13.5px;color:var(--mut)}
+.bhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.bhead h1{font-size:clamp(38px,5vw,58px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.chips button{font:600 14.5px/1 Archivo,sans-serif;color:var(--mut);background:none;border:1.5px solid var(--line);border-radius:999px;min-height:42px;padding:0 16px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:var(--on)}
+.pc{cursor:pointer}
+.pc h3{transition:color .2s}.pc:hover h3,.pc:focus-visible h3{color:var(--gt)}
+.pc .rd{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--gt);margin-top:6px}
+.pc .rd span{transition:transform .2s}.pc:hover .rd span,.pc:focus-visible .rd span{transform:translateX(4px)}
+.pc.feat .rd.btn{align-self:flex-start;margin-top:14px;color:var(--on)}
+.pc.feat:hover .rd.btn{filter:brightness(1.08)}
+.follow{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;color:var(--mut);font-size:16px}.follow .btn{color:var(--ink)}
+.pc.hide{display:none}
+.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(24px,4vw,44px);background:linear-gradient(150deg,color-mix(in srgb,var(--g) 16%,var(--bg2)),var(--bg2) 60%)}
+.feat>div{display:flex;flex-direction:column;gap:10px}.feat h3{font-size:clamp(24px,2.8vw,32px)}.feat .tk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.feat .tk li{padding-left:22px;position:relative;color:var(--ink);font-size:15.5px}.feat .tk li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--g)}
+.empty{margin-top:30px;color:var(--mut)}
+.cover{display:block;width:100%;height:auto;aspect-ratio:1200/630;margin-top:30px;border-radius:20px;border:1px solid var(--line);background:#0A1A0E}
+.pc{overflow:hidden}.pc .pi{display:block;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:1200/630;margin:-24px -24px 8px;border-bottom:1px solid var(--line);background:#0A1A0E}
+.feat .fi{display:block;width:100%;height:auto;aspect-ratio:1200/630;border-radius:16px;border:1px solid var(--line);background:#0A1A0E}
+@media(max-width:760px){.bhead,.feat{grid-template-columns:1fr}.author{flex-wrap:wrap}.author .btn{margin-left:0}}
+</style>
+<main class="bl"><article class="post">
+<p class="crumbs"><a href="/">Home</a> / <a href="/blog">Blog</a> / GHL Lead Generation</p>
+<h1>GoHighLevel Missed Call Text Back: Setup, Workflow and Fixes</h1>
+<p class="meta"><span class="cat">GHL Lead Generation</span><span>By <a href="/" style="color:inherit">Rashed Rahman</a></span><time datetime="2026-12-23T14:55:00+06:00">23 December 2026</time><span>29 min read</span></p>
+<img class="cover" src="/blog/img/gohighlevel-missed-call-text-back.webp" alt="GoHighLevel Missed Call Text Back: Setup, Workflow and Fixes" width="1200" height="630" fetchpriority="high">
+<aside class="tldr"><h2>Key takeaways</h2><ul><li>Turn on missed call text back in Settings, Phone System, Voice, Voicemail &amp; Missed Call Text Back, then set a 10 to 20 second incoming call timeout and send yourself a test.</li><li>If calls forward to a mobile, turn on Call Connect so a voicemail pickup isn&#x27;t logged as an answered call.</li><li>Use the built-in setting for a simple reply; switch to a Call Details workflow when you need one text per caller, after-hours wording, tasks or owner alerts. Never run both.</li><li>Keep the message to one 160-character SMS segment with no emoji or curly quotes, and make sure a number in the sub-account is registered for SMS.</li></ul></aside>
+<div class="prose"><p><strong>To set up missed call text back in GoHighLevel, open Settings, Phone System, Voice, Voicemail &amp; Missed Call Text Back, tick Enable Missed Call Text Back, write your message and set a 10 to 20 second ring timeout.</strong> That covers the basic reply. Most setups that fail do so because a forwarded call was logged as answered, no number could send SMS, or both the setting and a workflow were switched on.</p>
+<p>This guide is for business owners and agencies who run GoHighLevel (GHL) on a HighLevel phone number and want every missed caller to get a useful text. By the end you'll know which of HighLevel's three missed-call options to use, how to build each one, what to write, what it costs per message, and how to test and fix it before a real customer rings.</p>
+<h2>At a glance</h2>
+<div class="tw" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Where you set it</th>
+<th>Best for</th>
+<th>Main limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Built-in Missed Call Text Back</td>
+<td>Settings › Phone System › Voice › Voicemail &amp; Missed Call Text Back</td>
+<td>One simple SMS reply, set up in minutes</td>
+<td>Texts on every missed call; one message for day and night</td>
+</tr>
+<tr>
+<td>Call Details workflow</td>
+<td>Automation › Workflows, trigger Call Details</td>
+<td>One text per caller, after-hours wording, tasks, owner alerts, pipeline updates</td>
+<td>Takes longer to build and test; you must turn the built-in setting off</td>
+</tr>
+<tr>
+<td>Missed Call WhatsApp Back</td>
+<td>Same settings page, WhatsApp toggle</td>
+<td>Markets where customers use WhatsApp more than SMS</td>
+<td>Contact must be on WhatsApp; you need WhatsApp consent</td>
+</tr>
+<tr>
+<td>Prerequisites for any SMS option</td>
+<td>Phone System numbers and Trust Center</td>
+<td>Making texts deliver</td>
+<td>Local numbers need A2P 10DLC; toll-free numbers need verification</td>
+</tr>
+</tbody>
+</table></div>
+<h2>What is missed call text back in GoHighLevel?</h2>
+<p><strong>Missed call text back in GoHighLevel is a phone system feature that automatically sends an SMS to anyone whose inbound call to your HighLevel number goes unanswered.</strong> HighLevel's <a href="https://help.gohighlevel.com/support/solutions/articles/48001239140-where-and-how-to-configure-the-missed-call-text-back-feature" rel="noopener" target="_blank">setup article</a> describes it as a way to acknowledge every inbound call, including after hours.</p>
+<p>It works only on calls that reach a HighLevel number, whether that number rings in the HighLevel app, on a desk phone or forwards to someone's mobile. It doesn't see calls to a personal mobile or to a separate phone system that HighLevel isn't connected to. Some teams use third-party apps and webhooks to catch those calls, but that's a different build with its own limits.</p>
+<p>A call counts as missed when nobody answers before the incoming call timeout ends. Answered calls never trigger a text. The feature respects Do Not Disturb, and every message counts towards your phone messaging usage, according to the same article.</p>
+<p>The point of the feature is simple. Someone who rang you wanted something now. A text within seconds tells them the call was noticed and gives them an easy way to carry on without ringing again.</p>
+<h2>Why should you text a missed caller instead of calling back?</h2>
+<p><strong>Texting a missed caller works better than relying on a callback because most people no longer answer calls from numbers they don't recognise.</strong> A callback from a business number the person hasn't saved often goes unanswered, while a text sits in their messages until they're ready.</p>
+<p>Pew Research Center put it bluntly in 2020: "Americans just aren't picking up the phone much anymore." Its <a href="https://www.pewresearch.org/short-reads/2020/12/14/most-americans-dont-answer-cellphone-calls-from-unknown-numbers/" rel="noopener" target="_blank">survey of 10,211 US adults</a>, run from 13 to 19 July 2020, asked what people generally do when an unknown number calls their mobile.</p>
+<figure style="margin:28px 0;padding:20px;border:1px solid #abc7ba;border-radius:18px;background:#f0faf4;color:#113929">
+<figcaption><strong style="color:#113929">What do US adults do when an unknown number calls their mobile?</strong><br>Share of US adults, July 2020 (n = 10,211)</figcaption>
+<div style="margin:20px 0 7px">Generally answer · <b>19%</b></div>
+<div style="background:#d8e7df;border-radius:6px"><div style="background:#116445;width:19%;height:22px;border-radius:6px"></div></div>
+<div style="margin:16px 0 7px">Don't answer, but check voicemail · <b>67%</b></div>
+<div style="background:#d8e7df;border-radius:6px"><div style="background:#99501b;width:67%;height:22px;border-radius:6px"></div></div>
+<div style="margin:16px 0 7px">Don't answer, and generally ignore voicemail · <b>14%</b></div>
+<div style="background:#d8e7df;border-radius:6px"><div style="background:#7a3412;width:14%;height:22px;border-radius:6px"></div></div>
+<div style="display:flex;justify-content:space-between;font-size:14px;margin:6px 0 18px"><span>0%</span><span>Share of US adults</span><span>100%</span></div>
+<small>Source: Colleen McClain, <a style="color:#115439;text-decoration:underline" href="https://www.pewresearch.org/short-reads/2020/12/14/most-americans-dont-answer-cellphone-calls-from-unknown-numbers/">"Most Americans don't answer cellphone calls from unknown numbers"</a>, Pew Research Center, 14 December 2020. Web survey of the American Trends Panel, 13 to 19 July 2020, weighted to represent US adults.</small>
+</figure>
+
+<p>Only 19% said they generally answer. Two-thirds don't answer but check voicemail, and 14% ignore both. The same survey found that 91% think people often or sometimes pretend to be someone else to steal personal information, which helps explain the caution.</p>
+<p>Read these numbers for what they are. The survey is from 2020, from the US, and it measured what people say they do with unknown numbers, not how they treat a business they just rang. Someone who called you a minute ago may well answer your callback. The useful point is narrower: a callback alone is a weak follow-up, and a text gives the caller a second, low-effort way to reach you. I keep the callback in the plan too. The text just makes sure the first reply doesn't depend on someone picking up.</p>
+<p>Speed matters for the same reason it does with web forms. I covered the research on lead response times in my guide to <a href="/blog/gohighlevel-lead-nurturing-workflow">GoHighLevel lead nurturing workflows</a>. A missed call is a lead with an even shorter fuse, because the caller can simply ring the next business on the list.</p>
+<h2>What do you need before turning on missed call text back?</h2>
+<p><strong>Before turning on missed call text back, you need a HighLevel phone number that can receive calls, at least one number registered to send SMS, and accurate call status tracking.</strong> Skipping any of these is the main reason the feature looks switched on but never sends.</p>
+<p>Work through this list first:</p>
+<ul>
+<li><strong>A HighLevel number for inbound calls.</strong> The number customers ring must be on HighLevel's phone system (LC Phone or a connected Twilio account), so HighLevel can see the call and its outcome.</li>
+<li><strong>A number that can send SMS.</strong> HighLevel's article says local numbers need <a href="https://help.gohighlevel.com/support/solutions/articles/155000005200" rel="noopener" target="_blank">A2P 10DLC registration</a> and toll-free numbers need toll-free verification. If no eligible number exists, the failed attempt shows in the contact's conversation with a reason.</li>
+<li><strong>Call Connect, if calls forward to a mobile or another phone.</strong> <a href="https://help.gohighlevel.com/support/solutions/articles/48001181825-using-call-connect-to-ensure-accurate-call-status-tracking" rel="noopener" target="_blank">Call Connect</a> plays a whisper message to whoever picks up and asks them to press a key before the caller is connected. Without it, a mobile's voicemail can pick up and the call can be recorded as answered.</li>
+<li><strong>A default outbound number.</strong> HighLevel uses it as one of the fallbacks when the dialled number can't send SMS.</li>
+<li><strong>A clear owner for replies.</strong> Decide who reads and answers the replies in Conversations, and when.</li>
+</ul>
+<p>Call Connect deserves the most attention. HighLevel's <a href="https://help.gohighlevel.com/support/solutions/articles/48001229976-phone-number-settings-explained" rel="noopener" target="_blank">phone number settings guide</a> lists missed-call text back as one of the reasons to turn it on. The logic is simple: a voicemail box can't press a key, so with Call Connect on, a call that ends in voicemail stays unanswered and the text goes out. The <a href="https://help.gohighlevel.com/support/solutions/articles/48001212511" rel="noopener" target="_blank">Call Details trigger article</a> makes the same point from the other side: a call marked completed doesn't necessarily mean a human connected.</p>
+<h2>How do you set up missed call text back in GoHighLevel?</h2>
+<p><strong>To set up missed call text back in GoHighLevel, enable it in the sub-account's phone system settings, customise the message, set the ring timeout and send a test.</strong> The steps below follow HighLevel's <a href="https://help.gohighlevel.com/support/solutions/articles/48001239140-where-and-how-to-configure-the-missed-call-text-back-feature" rel="noopener" target="_blank">current help article</a>, last updated in September 2026. Older blog posts send you to Business Profile or Phone Numbers; the setting has moved.</p>
+<h3>Step 1: Open the voice settings</h3>
+<p>In the sub-account, click <strong>Settings</strong> at the bottom of the left menu. Choose <strong>Phone System</strong>, then <strong>Voice</strong> in the top navigation. Open <strong>Voicemail &amp; Missed Call Text Back</strong>, and click <strong>Missed Call Text Back</strong> in the side panel.</p>
+<h3>Step 2: Set the incoming call timeout</h3>
+<p>In the voicemail settings in the same area, use the slider to set how long the phone rings before the call counts as missed. HighLevel recommends 10 to 20 seconds.</p>
+<p>This one slider controls when your text goes out. A long timeout delays the text and gives a forwarded mobile's voicemail more time to pick up first. A short one can cut off a colleague who was about to answer. I start at 15 seconds for a small team and adjust after a week of real calls.</p>
+<p>You can also upload your own voicemail greeting as an MP3 or WAV file here. It replaces the carrier's generic greeting, which is worth doing anyway. If your greeting says "we'll text you in a moment", the caller isn't surprised when the message arrives.</p>
+<h3>Step 3: Enable and customise the message</h3>
+<p>Tick <strong>Enable Missed Call Text Back</strong>, then click <strong>Customize</strong>. Type your message in the <strong>Enter message</strong> field. You can insert custom values with the tag icon, but HighLevel notes that contact fields such as the first name only fill in if the system already recognises the caller from a previous interaction. For a first-time caller, the name comes out blank. Write a message that reads well with no name in it, or leave the name out.</p>
+<h3>Step 4: Send a test and save</h3>
+<p>Use the test field under the editor to send the message to your own mobile. Check how it looks, how long it is and which number it comes from. Then click <strong>Save</strong>.</p>
+<h3>Step 5: Ring the number for real</h3>
+<p>The test message checks the wording, not the call flow. Ring the business number from a phone that isn't in the CRM, let it ring out, and confirm the text arrives. Then open the contact in Conversations and check that the call and the text are both logged. I cover a full test plan further down.</p>
+<h2>Which number does GoHighLevel send the text from?</h2>
+<p><strong>GoHighLevel sends the missed call text from the number the person dialled if that number can send SMS, and otherwise falls back through a fixed order of eligible numbers.</strong> HighLevel added this fallback recently, so that a text that would have failed goes out from another number instead.</p>
+<p>The order, from HighLevel's <a href="https://help.gohighlevel.com/support/solutions/articles/48001239140-where-and-how-to-configure-the-missed-call-text-back-feature" rel="noopener" target="_blank">setup article</a>:</p>
+<ol>
+<li>The number the customer called, if it can send SMS.</li>
+<li>A number that has previously messaged this contact successfully.</li>
+<li>Your default outbound number.</li>
+<li>Any other eligible messaging number in the sub-account.</li>
+</ol>
+<p>You don't switch this on; it applies automatically. It does mean the reply can come from a different number than the one the caller rang. HighLevel says this happens most often with number pools, call tracking numbers and toll-free numbers that haven't been verified.</p>
+<p>That has two practical effects. First, say who you are in the opening words of the text, because the caller may not recognise the number. Second, if you use tracking numbers for ads, check your reporting. The call belongs to the tracking number, but the conversation may continue on your main number. That's fine, as long as you attribute the lead by the call, not by the number that sent the text.</p>
+<h2>Should you use the built-in setting or a workflow?</h2>
+<p><strong>Use the built-in setting when one standard reply is enough, and use a Call Details workflow when you need control over repeat callers, timing, tasks or routing.</strong> Don't run both: if the setting and a workflow both react to the same missed call, the caller gets two texts.</p>
+<p>HighLevel's article says the built-in feature sends a text for every missed call, even when someone rings several times in a short window. To limit that, it suggests customising the missed-call workflow recipe, for example with a wait of about 20 minutes or with tags such as "1st call" and "2nd call". Several agency help desks describe the same recipe as "Auto Missed Call Text Back" and add the same warning: switch the built-in setting off when you move to the workflow.</p>
+<div class="tw" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Need</th>
+<th>Built-in setting</th>
+<th>Call Details workflow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Send one standard SMS after a missed call</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Send only one text when the same person rings three times</td>
+<td>No, it texts every time</td>
+<td>Yes, with a wait step, tags or re-entry rules</td>
+</tr>
+<tr>
+<td>Different message at night or at weekends</td>
+<td>No, one message</td>
+<td>Yes, with an if/else branch on time</td>
+</tr>
+<tr>
+<td>Create a callback task or alert the owner</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Create or move an opportunity in a pipeline</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Treat voicemail differently from no-answer</td>
+<td>No</td>
+<td>Yes, filter by call status</td>
+</tr>
+<tr>
+<td>Limit to one number, such as the sales line</td>
+<td>Applies to the sub-account's numbers</td>
+<td>Yes, In Phone Number filter</td>
+</tr>
+<tr>
+<td>Limit to a campaign's tracking pool</td>
+<td>No</td>
+<td>Yes, In Number Pool filter</td>
+</tr>
+<tr>
+<td>Setup time</td>
+<td>Minutes</td>
+<td>An hour or two, including tests</td>
+</tr>
+</tbody>
+</table></div>
+<p>My rule of thumb: a solo trade or a one-location clinic can start with the built-in setting the same day. Anyone with staff answering calls, ads running to tracking numbers, or a pipeline they report on should build the workflow, because the task and the alert matter as much as the text.</p>
+<h2>How do you build a missed call text back workflow in GoHighLevel?</h2>
+<p><strong>To build a missed call text back workflow, create a workflow with the Call Details trigger, filter for incoming calls with a missed status, send the SMS, then add a task, an owner alert and a pipeline update.</strong> Turn off the built-in setting before you publish, so callers don't get two texts.</p>
+<p>The <a href="https://help.gohighlevel.com/support/solutions/articles/48001212511" rel="noopener" target="_blank">Call Details trigger</a> enrols a contact when a call log matches every filter you set. Its filters are Call Direction, Call Status, In Number Pool, Custom Disposition and In Phone Number. You can select several call statuses in one filter. HighLevel's own missed-call example uses Direction set to Incoming and Status set to busy or no-answer.</p>
+<p>Here is the workflow I'd build for a local service business.</p>
+<h3>Step 1: Create the workflow and trigger</h3>
+<p>Go to <strong>Automation › Workflows</strong>, create a workflow from scratch (or from the missed-call recipe) and name it clearly, for example "Missed call – text back". Add the <strong>Call Details</strong> trigger. Set <strong>Call Direction</strong> to Incoming and <strong>Call Status</strong> to no-answer, busy and voicemail. Add <strong>In Phone Number</strong> if only some of your numbers should trigger it.</p>
+<p>Include voicemail only if you want callers who left a message to get the same text. Some businesses prefer a different reply for them: "Thanks for your message, we'll call you back today."</p>
+<h3>Step 2: Stop duplicate texts from repeat callers</h3>
+<p>A contact can't re-enter a workflow while still active in it, and whether they can re-enter after finishing depends on the <strong>Allow Re-entry</strong> setting. Use that to your advantage. Put a <strong>Wait</strong> of about 20 minutes near the end of the workflow, after the SMS. While the contact is waiting, a second missed call can't start a second run, so they get one text, not three. Leave Allow Re-entry on, so the same person still gets a text if they ring again tomorrow.</p>
+<p>If you want to see repeat callers, add a tag on each run ("missed call 1", then an if/else that checks for it and adds "missed call 2"), as HighLevel's article suggests.</p>
+<h3>Step 3: Branch on business hours</h3>
+<p>Add an <strong>If/Else</strong> step that checks the time. HighLevel's <a href="https://help.gohighlevel.com/support/solutions/articles/155000003975" rel="noopener" target="_blank">If/Else upgrade notes</a> describe a Date - Time condition with Current Hour and Time of the Day options; add a day-of-week check too if you close at weekends. In hours, send a message promising a call back shortly. Out of hours, send your opening times and a booking link. Keep both messages to one SMS segment (see the calculator below).</p>
+<h3>Step 4: Send the SMS</h3>
+<p>Add a <strong>Send SMS</strong> action with the message for each branch. Start with who you are, because the text may come from a different number than the one they dialled.</p>
+<h3>Step 5: Give a person the next step</h3>
+<p>Add an <strong>internal notification</strong> to the owner or the team's channel with the caller's number and the time. In hours, add a <strong>task</strong> to call back within your target time. Without this step, the text goes out and nobody follows up.</p>
+<h3>Step 6: Update the pipeline</h3>
+<p>If the caller isn't in your pipeline yet, <strong>create an opportunity</strong> in your first stage, with the lead source set to "Phone – missed call". If they're an existing opportunity, leave the stage alone and just add a note. This makes missed calls visible in reporting.</p>
+<h3>Step 7: Stop the follow-up when they reply</h3>
+<p>If you add more messages after the first text, turn on <strong>Stop on Response</strong> so the sequence ends when they reply. I explain the options for ending a workflow in <a href="/blog/stop-gohighlevel-workflow-when-lead-replies">how to stop a GoHighLevel workflow when a lead replies, books or pays</a>. For most businesses, one text plus a callback task is enough; a missed caller wanted a conversation, not a sequence.</p>
+<h3>Workflow map</h3>
+<div class="tw" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Action</th>
+<th>Setting to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trigger</td>
+<td>Call Details</td>
+<td>Incoming; no-answer, busy, voicemail; In Phone Number if needed</td>
+</tr>
+<tr>
+<td>1</td>
+<td>If/Else on time (Date - Time condition)</td>
+<td>Your opening hours, days and timezone</td>
+</tr>
+<tr>
+<td>2a</td>
+<td>Send SMS (in hours)</td>
+<td>One segment; business name first</td>
+</tr>
+<tr>
+<td>2b</td>
+<td>Send SMS (out of hours)</td>
+<td>Opening times and booking link</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Internal notification</td>
+<td>Right person, with caller number</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Create task (in hours)</td>
+<td>Due within your callback target</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Create or update opportunity</td>
+<td>Lead source "Phone – missed call"</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Wait 20 minutes</td>
+<td>Blocks duplicate runs while active</td>
+</tr>
+<tr>
+<td>Settings</td>
+<td>Allow Re-entry on; built-in setting off</td>
+<td>No double texts</td>
+</tr>
+</tbody>
+</table></div>
+<p>Before you publish, remember that drafts don't process live calls. The workflow only runs once it's published.</p>
+<h2>What should a missed call text back message say?</h2>
+<p><strong>A missed call text back message should say who you are, acknowledge the missed call and give one easy next step, in under 160 characters.</strong> It doesn't need to sell. The caller already wants to talk to you.</p>
+<p>Templates I use as a starting point. Replace the business name and link with your own, and keep them free of emoji and curly quotes so each stays in one SMS segment.</p>
+<div class="tw" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Template</th>
+<th>Characters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>In hours</td>
+<td>Hi, it's Northside Plumbing. Sorry we missed your call. We'll ring you back shortly, or reply here with what you need.</td>
+<td>118</td>
+</tr>
+<tr>
+<td>Out of hours</td>
+<td>Hi, it's Northside Plumbing. We're closed now and open 8am-6pm Mon-Sat. Reply with what you need and we'll call you first thing.</td>
+<td>128</td>
+</tr>
+<tr>
+<td>Booking-led (clinic, salon)</td>
+<td>Hi, it's Bright Smile Dental. Sorry we missed you! Reply here, or book a time online: brightsmile.example/book</td>
+<td>110</td>
+</tr>
+<tr>
+<td>Voicemail left</td>
+<td>Hi, it's Northside Plumbing. Thanks for your message. We'll call you back today. Reply here if it's easier to text.</td>
+<td>115</td>
+</tr>
+<tr>
+<td>WhatsApp (HighLevel's prefilled text)</td>
+<td>Hi this is {{location.name}}, I saw that we just missed your call. How can I help?</td>
+<td>varies by name</td>
+</tr>
+</tbody>
+</table></div>
+<p>A few rules that save problems:</p>
+<ul>
+<li><strong>Name the business first.</strong> The reply may come from a fallback number, and people ignore texts from strangers.</li>
+<li><strong>Ask for a reply, not another call.</strong> The point is to move the conversation to text.</li>
+<li><strong>Don't promise what you can't keep.</strong> "We'll call you in five minutes" at 11 pm creates a complaint.</li>
+<li><strong>Avoid contact names on the built-in setting.</strong> First-time callers aren't in the CRM yet, so the name field comes out blank.</li>
+<li><strong>Keep any link short and on your own domain.</strong> Long tracking links push the message into two segments and look less trustworthy.</li>
+</ul>
+<h2>How much does missed call text back cost in GoHighLevel?</h2>
+<p><strong>Missed call text back has no separate fee in GoHighLevel; each text is billed as ordinary SMS usage on your phone system.</strong> HighLevel's <a href="https://help.gohighlevel.com/support/solutions/articles/48001223556" rel="noopener" target="_blank">phone system pricing guide</a>, updated in October 2026, lists US SMS at $0.00747 per segment for both outbound and inbound messages. That's a 10% discount on a $0.0083 list price. Carrier fees are charged on top, per segment; the same page lists AT&amp;T's outbound SMS fee at $0.0035, for example.</p>
+<p>Other costs to plan for in the US:</p>
+<ul>
+<li><strong>The phone number.</strong> HighLevel lists US local numbers at $1.15 a month and toll-free numbers at $2.15 a month.</li>
+<li><strong>A2P 10DLC registration</strong> for local numbers. HighLevel's <a href="https://help.gohighlevel.com/support/solutions/articles/155000005200" rel="noopener" target="_blank">A2P fees article</a> lists a one-time bundle of $22.50 for sole proprietor and low-volume standard brands, or $64.00 for high-volume standard, plus monthly campaign fees such as $10.00 for a standard campaign and $2.00 for a sole proprietor starter campaign.</li>
+<li><strong>Replies.</strong> Inbound texts are billed per segment too, at the same rate.</li>
+</ul>
+<p>The part most people miss is segments. An SMS segment holds up to 160 characters when every character is in the GSM-7 set. Twilio's <a href="https://twilio.com/docs/glossary/what-sms-character-limit" rel="noopener" target="_blank">character limit documentation</a> explains that a message using even one character outside GSM-7, such as an emoji or a curly quotation mark from a text editor, switches to UCS-2 encoding, which cuts a segment to 70 characters. Longer messages split into parts of 153 GSM-7 characters or 67 UCS-2 characters, and each part is billed.</p>
+<p>So a 140-character text with one emoji is billed as three segments, not one. Paste your message into the checker below to see its segments and an estimated monthly cost.</p>
+<div id="mctb-calc" style="padding:clamp(15px,4vw,28px);border-radius:18px;background:#103c30;color:white;margin:24px 0">
+<div style="font-size:14px;letter-spacing:.08em">SMS SEGMENT AND COST CHECKER</div>
+<fieldset hidden style="border:0;padding:0;margin:14px 0;min-width:0">
+<legend style="padding:0;margin-bottom:8px">Check your missed call text before you save it</legend>
+<label style="display:block;margin-bottom:12px">Your message
+<textarea name="msg" rows="4" style="display:block;width:100%;margin-top:6px;font:inherit;padding:10px;border-radius:8px;border:0;box-sizing:border-box">Hi, it's Northside Plumbing. Sorry we missed your call. We'll ring you back shortly, or reply here with what you need.</textarea></label>
+<div style="display:flex;flex-wrap:wrap;gap:12px 18px">
+<label style="display:flex;flex-direction:column;gap:4px">Missed calls a month<input type="number" name="calls" min="0" step="1" value="100" style="font:inherit;padding:7px;border-radius:8px;border:0;width:9em"></label>
+<label style="display:flex;flex-direction:column;gap:4px">SMS price per segment (USD)<input type="number" name="rate" min="0" step="0.00001" value="0.00747" style="font:inherit;padding:7px;border-radius:8px;border:0;width:9em"></label>
+<label style="display:flex;flex-direction:column;gap:4px">Carrier fee per segment (USD)<input type="number" name="fee" min="0" step="0.0001" value="0.0035" style="font:inherit;padding:7px;border-radius:8px;border:0;width:9em"></label>
+</div>
+</fieldset>
+<div role="status" aria-live="polite" style="border-radius:12px;padding:16px;background:#e6f8e8;color:#103c30"><ul style="margin:0;padding-left:20px">
+<li>Characters: 118</li>
+<li>Encoding: GSM-7 (160 characters per single segment)</li>
+<li>Segments per text: 1</li>
+<li>Estimated monthly cost for 100 texts: $1.10 (100 segments)</li>
+</ul></div>
+<noscript><p>With JavaScript off, this shows the result for the in-hours template above: 118 characters, GSM-7, 1 segment, about $1.10 for 100 texts a month at $0.00747 plus a $0.0035 carrier fee per segment.</p></noscript>
+<small style="display:block;margin-top:12px;color:#d6efe0">Assumptions: default rates are HighLevel's listed US SMS price and its AT&amp;T outbound carrier fee example; other carriers differ. Custom values such as a contact name are counted as typed, not as they will appear. Excludes replies, number rental and A2P fees. An estimate, not a quote.</small>
+</div>
+<script>
+(function(){
+var root=document.getElementById('mctb-calc');if(!root)return;
+var fs=root.querySelector('fieldset'),out=root.querySelector('ul');
+var basic="@£$¥èéùìòÇ\nØø\rÅåΔ_ΦΓΛΩΠΨΣΘΞÆæßÉ !\"#¤%&'()*+,-./0123456789:;<=>?¡ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÑÜ§¿abcdefghijklmnopqrstuvwxyzäöñüà";
+var ext="^{}\\[~]|€\f";
+function money(n){return '$'+(Math.round(n*100)/100).toFixed(2);}
+function render(){
+ var msg=fs.querySelector('[name=msg]').value;
+ var chars=Array.from(msg);var gsm=true,units=0,bad=[];
+ chars.forEach(function(c){if(basic.indexOf(c)>-1){units+=1;}else if(ext.indexOf(c)>-1){units+=2;}else{gsm=false;if(bad.indexOf(c)<0&&bad.length<6)bad.push(c);}});
+ var len,single,multi;
+ if(gsm){len=units;single=160;multi=153;}else{len=0;chars.forEach(function(c){len+=c.codePointAt(0)>0xFFFF?2:1;});single=70;multi=67;}
+ var segs=len===0?0:(len<=single?1:Math.ceil(len/multi));
+ var calls=Math.max(0,+fs.querySelector('[name=calls]').value||0),rate=Math.max(0,+fs.querySelector('[name=rate]').value||0),fee=Math.max(0,+fs.querySelector('[name=fee]').value||0);
+ var total=calls*segs*(rate+fee);
+ var items=['Characters: '+chars.length,
+  'Encoding: '+(gsm?'GSM-7 ('+single+' characters per single segment)':'UCS-2 ('+single+' characters per single segment), caused by: '+bad.map(function(c){return c===' '?'space':'"'+c+'"';}).join(' ')),
+  'Segments per text: '+segs,
+  'Estimated monthly cost for '+calls+' texts: '+money(total)+' ('+(calls*segs)+' segments)'];
+ if(!gsm)items.push('Tip: swap curly quotes for straight ones and remove emoji to get back to GSM-7.');
+ else if(segs>1)items.push('Tip: cut to 160 characters or fewer to send one segment.');
+ out.innerHTML='';items.forEach(function(t){var li=document.createElement('li');li.textContent=t;out.appendChild(li);});
+}
+fs.addEventListener('input',render);fs.hidden=false;render();
+})();
+</script>
+
+<p>At these rates, the texts themselves cost very little even for a busy business. The real costs are the registration fees and, more importantly, the staff time to answer the replies. Budget for that before you switch it on.</p>
+<h2>How do you test missed call text back before going live?</h2>
+<p><strong>Test missed call text back by ringing your own business number from a phone that isn't in the CRM and checking each outcome in Conversations.</strong> A test message from the settings page only checks the wording; it doesn't prove that a real missed call triggers it.</p>
+<p>Use a spare mobile or a colleague's phone, and run each case:</p>
+<div class="tw" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>How to run it</th>
+<th>What should happen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New caller, no answer</td>
+<td>Ring from a number not in the CRM; let it ring out</td>
+<td>Contact created, call logged, one text arrives</td>
+</tr>
+<tr>
+<td>Forwarded call, mobile voicemail</td>
+<td>Let the forwarded mobile go to its voicemail</td>
+<td>Text still arrives (needs Call Connect)</td>
+</tr>
+<tr>
+<td>Answered call</td>
+<td>Pick up and press the key if Call Connect asks</td>
+<td>No text</td>
+</tr>
+<tr>
+<td>Repeat caller</td>
+<td>Ring three times in two minutes</td>
+<td>Built-in: three texts. Workflow: one text</td>
+</tr>
+<tr>
+<td>After hours</td>
+<td>Ring outside opening hours (or change the hours for the test)</td>
+<td>Out-of-hours message, no callback task</td>
+</tr>
+<tr>
+<td>Caller replies</td>
+<td>Reply to the text</td>
+<td>Reply lands in Conversations; owner notified</td>
+</tr>
+<tr>
+<td>DND contact</td>
+<td>Ring from a contact with SMS Do Not Disturb on</td>
+<td>No text</td>
+</tr>
+<tr>
+<td>Tracking number</td>
+<td>Ring a number from a pool or campaign</td>
+<td>Text arrives; note which number sent it</td>
+</tr>
+</tbody>
+</table></div>
+<p>After each test, open the contact and check the conversation. If a text failed, HighLevel logs the reason there. For a workflow, also check <strong>Enrollment History</strong> and <strong>Execution Logs</strong>; HighLevel's trigger article lists both among its troubleshooting checks.</p>
+<p>Delete or tag your test contacts afterwards so they don't sit in your pipeline reports.</p>
+<h2>Why is GoHighLevel missed call text back not working?</h2>
+<p><strong>GoHighLevel missed call text back usually fails because the call was logged as answered, no number could send SMS, or the setup changed and nobody retested it.</strong> Most fixes take minutes once you know where to look.</p>
+<div class="tw" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No text when the call goes to a mobile's voicemail</td>
+<td>The voicemail answered and the call was logged as connected</td>
+<td>Turn on Call Connect on that number</td>
+</tr>
+<tr>
+<td>No text at all, failure shown in the conversation</td>
+<td>No SMS-eligible number in the sub-account</td>
+<td>Finish A2P 10DLC or toll-free verification; set a default number</td>
+</tr>
+<tr>
+<td>No text and nothing in the conversation</td>
+<td>Feature disabled, or workflow still in draft</td>
+<td>Check the setting is ticked and saved; publish the workflow</td>
+</tr>
+<tr>
+<td>Two texts for one missed call</td>
+<td>Built-in setting and a workflow both on</td>
+<td>Turn the built-in setting off</td>
+</tr>
+<tr>
+<td>Three texts when someone rings three times</td>
+<td>Built-in setting texts every missed call</td>
+<td>Move to a workflow with a wait step</td>
+</tr>
+<tr>
+<td>Text arrives late</td>
+<td>Incoming call timeout set high</td>
+<td>Lower it towards 10 to 20 seconds</td>
+</tr>
+<tr>
+<td>Colleagues miss calls they would have answered</td>
+<td>Timeout too short</td>
+<td>Raise it a few seconds and retest</td>
+</tr>
+<tr>
+<td>Text comes from a different number</td>
+<td>HighLevel's fallback number selection</td>
+<td>Expected; name the business in the first words</td>
+</tr>
+<tr>
+<td>Name shows blank in the text</td>
+<td>Caller wasn't a known contact</td>
+<td>Remove the name field from the message</td>
+</tr>
+<tr>
+<td>Workflow doesn't trigger</td>
+<td>A filter doesn't match the call, or the contact is still active</td>
+<td>Remove filters one at a time; check Allow Re-entry</td>
+</tr>
+<tr>
+<td>One contact never gets texts</td>
+<td>Contact on Do Not Disturb</td>
+<td>Expected; DND is respected</td>
+</tr>
+</tbody>
+</table></div>
+<p>If you've checked all of these, ring the number again from a fresh phone and read the call record. The call status in the log tells you whether HighLevel saw a missed call at all. If it says completed for a call nobody answered, it's Call Connect. If it says no-answer and still nothing was sent, it's the number or the workflow.</p>
+<h2>What mistakes should you avoid with missed call text back?</h2>
+<p><strong>The most common missed call text back mistakes are running two systems at once, skipping Call Connect, and sending a text with no one ready to answer the reply.</strong> Each one is easy to avoid if you know about it.</p>
+<ul>
+<li><strong>Leaving the built-in setting on after building a workflow.</strong> Callers get two texts and it looks automated in the wrong way.</li>
+<li><strong>Assuming forwarding just works.</strong> A personal mobile's voicemail is the classic cause of silent failures. Turn on Call Connect and test it.</li>
+<li><strong>Writing for a known contact.</strong> "Hi {{contact.first_name}}" turns into "Hi ," for a new caller.</li>
+<li><strong>Long, link-heavy messages.</strong> Two or three segments per text triples the cost and buries the useful part.</li>
+<li><strong>No owner for replies.</strong> A text that invites a reply and then gets silence is worse than no text.</li>
+<li><strong>Ignoring tracking numbers in reports.</strong> The reply may come from your main number, so attribute by the call.</li>
+<li><strong>Sending marketing in a service reply.</strong> A missed caller asked for help. Keep offers for a separate, consented campaign.</li>
+<li><strong>Never retesting.</strong> Number changes, new forwarding rules or a new phone app can quietly break the flow. Retest after any phone change.</li>
+</ul>
+<h2>How do you measure whether missed call text back is working?</h2>
+<p><strong>Measure missed call text back by comparing missed calls with replies, booked appointments and callbacks over the same period.</strong> The number of texts sent tells you the feature runs; it doesn't tell you it helps.</p>
+<p>Track these each week:</p>
+<ul>
+<li><strong>Missed calls</strong> by number, from the call log.</li>
+<li><strong>Texts sent</strong> and <strong>failed</strong>, from Conversations.</li>
+<li><strong>Replies</strong> to missed-call texts, as a share of texts sent.</li>
+<li><strong>Callbacks completed</strong> within your target time, from tasks.</li>
+<li><strong>Opportunities and bookings</strong> with the lead source "Phone – missed call".</li>
+</ul>
+<p>If replies are low, test a shorter message that asks a direct question. If replies are high but bookings are low, the problem is the follow-up, not the text. A simple pipeline report helps here; my guide to <a href="/blog/gohighlevel-dashboard">building a GoHighLevel dashboard</a> shows how to set up opportunity widgets that make these numbers easy to read.</p>
+<p>Compare equal periods, and don't read much into one week. Call volumes swing with seasons and ad spend.</p>
+<h2>A rollout plan for the first two weeks</h2>
+<p><strong>Roll out missed call text back in three stages: prepare the numbers, launch the simple version, then upgrade to a workflow once you've seen real calls.</strong></p>
+<div class="tw" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>Task</th>
+<th>Done when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Day 1</td>
+<td>Check A2P 10DLC or toll-free verification and the default number</td>
+<td>At least one number can send SMS</td>
+</tr>
+<tr>
+<td>Day 1</td>
+<td>Turn on Call Connect for any number that forwards to a mobile</td>
+<td>Whisper prompt heard on a test call</td>
+</tr>
+<tr>
+<td>Day 1</td>
+<td>Set the timeout to 15 seconds and upload your greeting</td>
+<td>Test call rings out at about 15 seconds</td>
+</tr>
+<tr>
+<td>Day 2</td>
+<td>Enable the built-in setting with the in-hours template</td>
+<td>Test missed call gets one text</td>
+</tr>
+<tr>
+<td>Day 2</td>
+<td>Run the eight tests in the test table</td>
+<td>All pass, or fixes noted</td>
+</tr>
+<tr>
+<td>Days 3–9</td>
+<td>Watch missed calls, replies and failures daily</td>
+<td>Any failures explained</td>
+</tr>
+<tr>
+<td>Day 10</td>
+<td>Build the Call Details workflow with hours branch, task and alert</td>
+<td>Workflow published, built-in setting off</td>
+</tr>
+<tr>
+<td>Day 10</td>
+<td>Rerun the test table</td>
+<td>All pass with the workflow</td>
+</tr>
+<tr>
+<td>Day 14</td>
+<td>Review replies and bookings against missed calls</td>
+<td>Next change decided and written down</td>
+</tr>
+</tbody>
+</table></div>
+<p>If you're setting up a new sub-account, add this to your build list. My <a href="/blog/gohighlevel-crm-setup-checklist">GoHighLevel CRM setup checklist</a> covers the rest of the account, from custom fields to pipelines.</p>
+<h2>Resources and tools</h2>
+<ul>
+<li><a href="https://help.gohighlevel.com/support/solutions/articles/48001239140-where-and-how-to-configure-the-missed-call-text-back-feature" rel="noopener" target="_blank">HighLevel: Where and how to configure the Missed Call Text Back feature</a> (updated September 2026)</li>
+<li><a href="https://help.gohighlevel.com/support/solutions/articles/48001212511" rel="noopener" target="_blank">HighLevel: Workflow trigger, Call Details</a> and <a href="https://help.gohighlevel.com/support/solutions/articles/155000003975" rel="noopener" target="_blank">If/Else action upgrades</a></li>
+<li><a href="https://help.gohighlevel.com/support/solutions/articles/48001181825-using-call-connect-to-ensure-accurate-call-status-tracking" rel="noopener" target="_blank">HighLevel: Using Call Connect for accurate call status tracking</a> and <a href="https://help.gohighlevel.com/support/solutions/articles/48001229976-phone-number-settings-explained" rel="noopener" target="_blank">phone number settings explained</a></li>
+<li><a href="https://help.gohighlevel.com/support/solutions/articles/155000002417-missed-call-whatsapp-back-overview-setup" rel="noopener" target="_blank">HighLevel: Missed Call WhatsApp Back, overview and setup</a></li>
+<li><a href="https://help.gohighlevel.com/support/solutions/articles/48001223556" rel="noopener" target="_blank">HighLevel: Phone system pricing and billing guide</a> and <a href="https://help.gohighlevel.com/support/solutions/articles/155000005200" rel="noopener" target="_blank">A2P 10DLC messaging fees</a></li>
+<li><a href="https://twilio.com/docs/glossary/what-sms-character-limit" rel="noopener" target="_blank">Twilio: SMS character limits and segments</a> and <a href="https://developers.telnyx.com/docs/messaging/messages/message-encoding" rel="noopener" target="_blank">Telnyx: message encoding</a></li>
+<li><a href="https://www.pewresearch.org/short-reads/2020/12/14/most-americans-dont-answer-cellphone-calls-from-unknown-numbers/" rel="noopener" target="_blank">Pew Research Center: Most Americans don't answer cellphone calls from unknown numbers</a> (2020)</li>
+<li>Related guides: <a href="/blog/gohighlevel-lead-nurturing-workflow">GoHighLevel lead nurturing workflows</a>, <a href="/blog/stop-gohighlevel-workflow-when-lead-replies">stopping a workflow when a lead replies</a>, <a href="/blog/gohighlevel-for-med-spas">GoHighLevel for med spas</a></li>
+</ul>
+<h2>The bottom line</h2>
+<p>Missed call text back is one of the quickest wins in GoHighLevel, but only if the call is recognised as missed and a number can actually send the text. Get a number registered for SMS, turn on Call Connect where calls forward to mobiles, set a 10 to 20 second timeout and write a short message that names the business. Start with the built-in setting, then move to a Call Details workflow when you need one text per caller, after-hours wording and a callback task.</p>
+<p>If you'd like help setting up or fixing missed call text back in your GoHighLevel account, <a href="/#contact">get in touch</a>.</p></div>
+<section class="faqb"><h2>Frequently asked questions</h2><details><summary>How do I set up missed call text back in GoHighLevel?</summary><p>Open Settings in the sub-account, then Phone System, Voice, Voicemail &amp; Missed Call Text Back, and click Missed Call Text Back. Tick Enable Missed Call Text Back, click Customize, write the message, send a test to your own phone and save. Set the incoming call timeout to 10 to 20 seconds.</p></details><details><summary>Why is my GoHighLevel missed call text back not sending?</summary><p>The usual causes are a forwarded call answered by a mobile voicemail and logged as connected, no number in the sub-account registered for SMS, the contact being on Do Not Disturb, or the feature switched off after a workflow was built. Turn on Call Connect, check A2P 10DLC or toll-free verification, and read the failure reason in the contact&#x27;s conversation.</p></details><details><summary>Does GoHighLevel send a text for every missed call?</summary><p>Yes. The built-in setting sends a text for each missed call, even when the same person rings several times in a few minutes. To send one text per caller, turn the setting off and use a Call Details workflow with a wait step or tags.</p></details><details><summary>Which number does missed call text back send from?</summary><p>HighLevel uses the number the person called if it can send SMS. If not, it tries a number that has messaged the contact successfully before, then your default outbound number, then any other eligible number in the sub-account. That is why number pools and tracking numbers sometimes reply from a different number.</p></details><details><summary>How much does missed call text back cost in GoHighLevel?</summary><p>There is no separate fee for the feature. Each text is billed as normal SMS usage: HighLevel&#x27;s US phone system lists $0.00747 per outbound segment, plus carrier fees, and US local numbers need A2P 10DLC registration, which has one-time and monthly campaign fees.</p></details><details><summary>Can GoHighLevel send a WhatsApp message instead of SMS after a missed call?</summary><p>Yes, with the separate Missed Call WhatsApp Back setting in the same part of Settings. The contact must be reachable on WhatsApp and you need consent to message them there. The SMS feature itself can&#x27;t send WhatsApp messages.</p></details><details><summary>Does missed call text back work after hours?</summary><p>Yes. The built-in setting sends at any time, which is one of its main uses. If you want different wording at night, such as your opening hours or a booking link, use a workflow with an If/Else branch on the time of day.</p></details></section>
+<aside class="author"><img src="/rashed-rahman-digital-marketer.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel CRM specialist and Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
+</article><section class="related"><h2>Keep reading</h2><div class="cards"><a class="pc" href="/blog/gohighlevel-lead-nurturing-workflow" data-cat="GHL Workflows"><img class="pi" src="/blog/img/gohighlevel-lead-nurturing-workflow.webp" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">GHL Workflows</span><h3>GoHighLevel Lead Nurturing Workflows for Local Businesses: Build and Test Guide</h3><p>Build GoHighLevel lead nurturing workflows for a local business: speed to lead, a not-booked sequence, reply routing and opt-outs, with settings and tests.</p><span class="m">22 December 2026 · 23 min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a><a class="pc" href="/blog/ghl-experts-in-bangladesh" data-cat="GHL Setup"><img class="pi" src="/blog/img/ghl-experts-in-bangladesh.webp" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">GHL Setup</span><h3>Top 10 GHL Experts in Bangladesh for CRM and Automation</h3><p>Compare 10 GHL experts in Bangladesh by project fit, public work and specialism. Use a practical scorecard to choose a GoHighLevel partner for your team.</p><span class="m">21 December 2026 · 21 min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a><a class="pc" href="/blog/free-portfolio-hosting-vercel" data-cat="Case Studies"><img class="pi" src="/blog/img/free-portfolio-hosting-vercel.webp" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">Case Studies</span><h3>How I Host My Portfolio on Vercel for Free With My Own Domain</h3><p>Set up free portfolio hosting on Vercel with your own domain. Compare renewal costs, connect GitHub, configure DNS and test your site on mobile.</p><span class="m">20 December 2026 · 20 min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a></div></section></main>
+
+<footer class="ft"><div class="wrap">
+  <div class="ft-grid">
+    <div class="ft-brand"><a class="logo" href="/" aria-label="Rashed Rahman, home"><svg viewBox="203.7 343.0 392.5 114.1" aria-hidden="true"><use href="/logo.svg#logo"/></svg></a>
+      <p>Digital Marketer &amp; GoHighLevel CRM Specialist helping businesses grow their audience and turn it into leads.</p>
+      <div class="ft-soc" role="group" aria-label="Social profiles and contact"><a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn" data-soc="LinkedIn">in</a><a href="https://www.facebook.com/rashedrahman.digitalmarketer" rel="me noopener" target="_blank" aria-label="Facebook" title="Facebook" data-soc="Facebook">f</a><a href="https://www.instagram.com/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="Instagram" title="Instagram" data-soc="Instagram">ig</a><a href="https://www.fiverr.com/digitalbee01" rel="me noopener" target="_blank" aria-label="Fiverr" title="Fiverr" data-soc="Fiverr">fi</a><a href="https://www.producthunt.com/@meet_rasherahman" rel="me noopener" target="_blank" aria-label="Product Hunt" title="Product Hunt" data-soc="Product Hunt">ph</a><a href="https://about.me/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="about.me" title="about.me" data-soc="about.me">am</a><a href="https://www.reddit.com/user/rashedrahman23" rel="me noopener" target="_blank" aria-label="Reddit" title="Reddit" data-soc="Reddit">r/</a><a href="https://wa.me/8801839697854" rel="noopener" target="_blank" aria-label="WhatsApp" title="WhatsApp" data-soc="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.7A8 8 0 1 1 21 12z"/></svg></a><a href="mailto:rashed154324@gmail.com" aria-label="Email" title="Email" data-soc="Email"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div>
+      <div class="ft-ai" role="group" aria-labelledby="ft-ai-l"><span id="ft-ai-l">Ask AI about me</span><a href="https://chatgpt.com/?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="ChatGPT" aria-label="Ask ChatGPT about Rashed Rahman (opens in a new tab)">ChatGPT</a><a href="https://claude.ai/new?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Claude" aria-label="Ask Claude about Rashed Rahman (opens in a new tab)">Claude</a><a href="https://www.perplexity.ai/search?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Perplexity" aria-label="Ask Perplexity about Rashed Rahman (opens in a new tab)">Perplexity</a><a href="https://www.google.com/search?udm=50&amp;q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Google AI" aria-label="Ask Google AI about Rashed Rahman (opens in a new tab)">Google AI</a></div></div>
+    <nav aria-label="Footer pages"><h2>Pages</h2><ul>
+      <li><a href="/">Home</a></li><li><a href="/#services">Services</a></li><li><a href="/#work">Work</a></li><li><a href="/#experience">Experience</a></li><li><a href="/about">About</a></li><li><a href="/blog">Blog</a></li><li><a href="/digital-products">Digital Products</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul></nav>
+    <div><h2>Contact</h2><ul>
+      <li><a href="mailto:rashed154324@gmail.com">Email</a></li>
+      <li><a href="https://wa.me/8801839697854" rel="noopener" target="_blank">WhatsApp</a></li>
+      <li><a href="/Rashed-Rahman-Resume.pdf" download="Rashed-Rahman-Resume.pdf">Download resume</a></li>
+      <li><a href="/#contact">Project inquiry form</a></li></ul></div>
+  </div>
+  <div class="ft-bar"><span>© 2026 Rashed Rahman. Based in Dhaka, Bangladesh. Bengali &amp; English.</span><a href="#top" id="totop-link">Back to top ↑</a></div>
+</div></footer>
+<script>document.querySelectorAll(".ft-soc a,.ft-ai a").forEach(function(a){a.addEventListener("click",function(){window.dataLayer=window.dataLayer||[];window.dataLayer.push(a.dataset.ai?{event:"ask_ai_click",ai_tool:a.dataset.ai}:{event:"social_click",social_network:a.dataset.soc});});});</script>
+<script>
+{const menu=document.getElementById('menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});}
+</script>
+<script src="/site.js" defer></script>
+</body>
+</html>
