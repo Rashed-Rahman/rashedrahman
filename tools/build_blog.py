@@ -93,7 +93,7 @@ def fmt_date(d):
     return d.strftime("%-d %B %Y")
 
 
-def page(title, desc, url, body, schema, robots="index, follow, max-image-preview:large", og_type="article", og_image=SITE + "/og-image.png"):
+def page(title, desc, url, body, schema, robots="index, follow, max-image-preview:large", og_type="article", og_image=SITE + "/rashed-rahman-digital-marketer-og.png"):
     social = (
         f'<meta property="og:type" content="{og_type}">\n'
         f'<meta property="og:site_name" content="Rashed Rahman">\n'
@@ -207,17 +207,17 @@ def build_post(p, posts):
 <aside class="tldr"><h2>Key takeaways</h2><ul>{tldr}</ul></aside>
 <div class="prose">{body_html}</div>
 <section class="faqb"><h2>Frequently asked questions</h2>{faq}</section>
-<aside class="author"><img src="/rashed-rahman.webp" alt="Rashed Rahman" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel CRM specialist and Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
+<aside class="author"><img src="/rashed-rahman-digital-marketer.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel CRM specialist and Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
 </article>{rel_html}</main>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "BlogPosting", "@id": url + "#post", "headline": p["title"], "description": p["description"],
          "url": url, "mainEntityOfPage": url, "datePublished": p["date"].isoformat(),
          "dateModified": (p.get("updated") or p["date"]).isoformat(),
-         "author": {"@id": AUTHOR_ID, "@type": "Person", "name": "Rashed Rahman", "url": SITE + "/",
-                    "jobTitle": "GoHighLevel CRM Specialist", "image": SITE + "/rashed-rahman.jpg",
+         "author": {"@id": AUTHOR_ID, "@type": "Person", "name": "Rashed Rahman", "url": SITE + "/about",
+                    "jobTitle": "GoHighLevel CRM Specialist", "image": SITE + "/rashed-rahman-digital-marketer.jpg",
                     "sameAs": ["https://www.linkedin.com/in/rashedrahman23/", "https://www.facebook.com/rashedrahman.digitalmarketer",
                                "https://www.instagram.com/meet.rashedrahman", "https://www.fiverr.com/digitalbee01",
-                               "https://www.producthunt.com/@meet_rasherahman", "https://about.me/meet.rashedrahman", "https://www.reddit.com/user/rashedrahman23"]},
+                               "https://medium.com/@rashed154324", "https://www.producthunt.com/@meet_rasherahman", "https://about.me/meet.rashedrahman", "https://www.reddit.com/user/rashedrahman23"]},
          "publisher": {"@id": AUTHOR_ID}, "image": {"@type": "ImageObject", "url": p["og"], "width": 1200, "height": 630}, "articleSection": p["category"],
          "keywords": ", ".join(p.get("keywords", [])), "wordCount": p["words"], "inLanguage": "en",
          "isPartOf": {"@id": SITE + "/blog#blog"}},
@@ -297,8 +297,10 @@ def build_rss(posts):
 
 def build_sitemap(posts):
     today = dt.date.today().isoformat()
-    urls = [(SITE + "/", today, "monthly", "1.0", SITE + "/rashed-rahman.jpg"),
+    urls = [(SITE + "/", today, "monthly", "1.0", SITE + "/rashed-rahman-digital-marketer.jpg"),
             (SITE + "/blog", posts[0]["date"].date().isoformat() if posts else today, "daily", "0.8", None),
+            (SITE + "/about", "2026-12-23", "monthly", "0.9", SITE + "/rashed-rahman-digital-marketer.jpg"),
+            (SITE + "/gohighlevel-expert", "2026-12-21", "monthly", "0.8", None),
             (SITE + "/privacy-policy", "2026-12-09", "yearly", "0.3", None),
             (SITE + "/digital-products", "2026-12-17", "monthly", "0.5", None)]
     urls += [(f"{SITE}/blog/{p['slug']}", (p.get("updated") or p["date"]).date().isoformat(), "monthly", "0.7", p["og"]) for p in posts]
