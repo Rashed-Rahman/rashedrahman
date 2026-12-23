@@ -63,13 +63,13 @@ Here is how I would structure the setup.
 | 5 | Pipeline stages linked to bookings | Keeps the calendar and pipeline in step |
 | 6 | An end-to-end test | Catches errors before ads send traffic |
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-med-spa-setup-steps.webp" alt="Six steps to set up GoHighLevel for a med spa, from pipeline to end-to-end test" title="Setting up GoHighLevel for a med spa" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Test the whole journey before ads send traffic.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/gohighlevel-med-spa-setup-steps-mobile.webp" width="800" height="1028"><img src="/blog/img/inline/gohighlevel-med-spa-setup-steps.webp" alt="Six steps to set up GoHighLevel for a med spa, from pipeline to end-to-end test" title="Setting up GoHighLevel for a med spa" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Test the whole journey before ads send traffic.</figcaption></figure>
 
 ## What should GoHighLevel handle for a med spa?
 
 Use GHL for website, social and advertising enquiries; contact details and lead source; consultation booking; reminders; front-desk tasks; and marketing follow-up. Keep medical history, clinical assessments and treatment notes in the dedicated system your practice uses for clinical records. The marketing team needs to know that a consultation was booked or a follow-up is due, not copy the clinical file into a marketing workflow.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-med-spa-crm-vs-clinical-system.webp" alt="Comparison of what a med spa keeps in GoHighLevel versus its clinical system" title="What belongs in GoHighLevel and what doesn't" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Marketing needs to know a consultation was booked, not the clinical file.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/gohighlevel-med-spa-crm-vs-clinical-system-mobile.webp" width="800" height="920"><img src="/blog/img/inline/gohighlevel-med-spa-crm-vs-clinical-system.webp" alt="Comparison of what a med spa keeps in GoHighLevel versus its clinical system" title="What belongs in GoHighLevel and what doesn't" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Marketing needs to know a consultation was booked, not the clinical file.</figcaption></figure>
 
 ## 1. Build a pipeline around the med spa's real sales journey
 
@@ -270,7 +270,7 @@ At opening, review appointments that were moved overnight and enquiries without 
 
 I would pilot the process at one location for a complete booking cycle before copying it elsewhere. Keep a note of which settings are common and which belong to the individual site. A location name in the message is easy to change. A shared room or a provider who travels between sites needs a fresh availability test.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-med-spa-key-takeaways.webp" alt="Four key takeaways for setting up GoHighLevel for a med spa" title="GoHighLevel for med spas, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Keep clinical records in the clinical system.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/gohighlevel-med-spa-key-takeaways-mobile.webp" width="800" height="846"><img src="/blog/img/inline/gohighlevel-med-spa-key-takeaways.webp" alt="Four key takeaways for setting up GoHighLevel for a med spa" title="GoHighLevel for med spas, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Keep clinical records in the clinical system.</figcaption></figure>
 
 ## Resources and tools
 

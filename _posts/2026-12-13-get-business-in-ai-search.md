@@ -48,7 +48,7 @@ There's a lot of noise about "GEO" right now, so here's what the platforms thems
 | ChatGPT search | OAI-SearchBot | Must be allowed to appear in search answers |
 | Perplexity | PerplexityBot | Used to surface and link websites in results |
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/ai-search-crawlers-to-allow.webp" alt="Crawlers and settings to check for Google AI Overviews, ChatGPT search and Perplexity" title="What to check for each AI search tool" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Each AI search tool documents its own crawler or setting. Check all three.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/ai-search-crawlers-to-allow-mobile.webp" width="800" height="1130"><img src="/blog/img/inline/ai-search-crawlers-to-allow.webp" alt="Crawlers and settings to check for Google AI Overviews, ChatGPT search and Perplexity" title="What to check for each AI search tool" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Each AI search tool documents its own crawler or setting. Check all three.</figcaption></figure>
 
 ## How do you appear in Google AI Overviews and AI Mode?
 
@@ -84,7 +84,7 @@ Perplexity works the same way. Its [crawler documentation](https://docs.perplexi
 
 Read the existing rules with whoever manages the site. Check the group that applies to each crawler and the path of the page you want found. A blanket allow rule copied into an existing file could undo intentional restrictions. Keep private material behind appropriate access controls.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/geo-tactics-that-dont-work.webp" alt="Comparison of GEO tactics that don't work and what helps a business get cited by AI search" title="GEO tactics Google says you don't need" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Based on Google's AI optimisation guide and the six practices in this article.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/geo-tactics-that-dont-work-mobile.webp" width="800" height="1088"><img src="/blog/img/inline/geo-tactics-that-dont-work.webp" alt="Comparison of GEO tactics that don't work and what helps a business get cited by AI search" title="GEO tactics Google says you don't need" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Based on Google's AI optimisation guide and the six practices in this article.</figcaption></figure>
 
 ## Which GEO tactics don't work?
 
@@ -251,7 +251,7 @@ Ask for the smallest factual correction that resolves the problem. A directory e
 
 Keep a short record of which source was corrected and when. If the old claim appears again, open the new citation before assuming the first editor ignored you. A second directory may still be distributing the same wording.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/ai-search-visibility-key-takeaways.webp" alt="Four key takeaways for getting a business mentioned in ChatGPT, Perplexity and Google AI Overviews" title="Getting mentioned in AI search, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Crawl access first, then clear and trustworthy answers.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/ai-search-visibility-key-takeaways-mobile.webp" width="800" height="846"><img src="/blog/img/inline/ai-search-visibility-key-takeaways.webp" alt="Four key takeaways for getting a business mentioned in ChatGPT, Perplexity and Google AI Overviews" title="Getting mentioned in AI search, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Crawl access first, then clear and trustworthy answers.</figcaption></figure>
 
 ## Resources and tools
 

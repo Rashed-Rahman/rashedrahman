@@ -52,7 +52,7 @@ Google's help page on [improving your local ranking](https://support.google.com/
 
 Google says prominence draws on information from across the web, such as links, articles and directories, and that review count and score both factor into local ranking. It also says your position in normal web results counts, so standard SEO applies to local search too.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/google-map-pack-ranking-factors.webp" alt="Google's three local ranking factors, relevance, distance and prominence, and which you can change" title="How Google ranks local results" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">You can't move closer to every searcher, so relevance and prominence are where effort goes.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/google-map-pack-ranking-factors-mobile.webp" width="800" height="1014"><img src="/blog/img/inline/google-map-pack-ranking-factors.webp" alt="Google's three local ranking factors, relevance, distance and prominence, and which you can change" title="How Google ranks local results" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">You can't move closer to every searcher, so relevance and prominence are where effort goes.</figcaption></figure>
 
 ## What are the top Map Pack ranking factors in 2026?
 
@@ -123,7 +123,7 @@ Because distance matters, there isn't one "ranking". You might be first for sear
 
 Track calls, direction requests and website visits from your profile alongside form submissions. Keep each action separate so you can tell where customers stopped.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/google-map-pack-fixes-in-order.webp" alt="Seven fixes in order for ranking in the Google Map Pack, from primary category to rank tracking" title="What to fix first to rank in the Map Pack" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Start with the primary category, which ranked first of 187 factors in the 2026 survey.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/google-map-pack-fixes-in-order-mobile.webp" width="800" height="1050"><img src="/blog/img/inline/google-map-pack-fixes-in-order.webp" alt="Seven fixes in order for ranking in the Google Map Pack, from primary category to rank tracking" title="What to fix first to rank in the Map Pack" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Start with the primary category, which ranked first of 187 factors in the 2026 survey.</figcaption></figure>
 
 ## Can keywords in your business name get your profile suspended?
 
@@ -251,7 +251,7 @@ Review the wording on the service page. If a location is served only on particul
 
 At the next review, compare suitable enquiries against the same location samples. If visibility is steady but fewer people are calling for work the team cannot accept, the revised page may be doing its job. That is a more useful outcome for the mechanic than a wider patch of strong rankings that consumes hours of unpaid travel.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/google-map-pack-key-takeaways.webp" alt="Four key takeaways for ranking in Google's local Map Pack" title="Ranking in the Map Pack, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Focus on what you can change, and stay within Google's guidelines.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/google-map-pack-key-takeaways-mobile.webp" width="800" height="892"><img src="/blog/img/inline/google-map-pack-key-takeaways.webp" alt="Four key takeaways for ranking in Google's local Map Pack" title="Ranking in the Map Pack, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Focus on what you can change, and stay within Google's guidelines.</figcaption></figure>
 
 ## Resources and tools
 

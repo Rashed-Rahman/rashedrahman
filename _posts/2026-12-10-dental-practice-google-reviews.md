@@ -58,7 +58,7 @@ You can't change how far a patient lives from your practice. You can influence r
 
 Reviews also do the selling. A potential patient comparing three practices in the map will read what other patients say before they call.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/dental-google-review-request-process.webp" alt="Five-step process for dental practices to request Google reviews, from completing the Google Business Profile to monthly tracking" title="A five-step review request process for dental practices" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">The five steps in order. Each one depends on the one before it.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/dental-google-review-request-process-mobile.webp" width="800" height="914"><img src="/blog/img/inline/dental-google-review-request-process.webp" alt="Five-step process for dental practices to request Google reviews, from completing the Google Business Profile to monthly tracking" title="A five-step review request process for dental practices" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">The five steps in order. Each one depends on the one before it.</figcaption></figure>
 
 ## Step 1: Get your Google Business Profile right first
 
@@ -166,7 +166,7 @@ Place the public link and the approved private contact route where either is eas
 
 Include the practice-approved sender identification, destination and any required preference information. If the message becomes difficult to read, ask the practice manager whether a card would serve people better. A text is one possible channel and should never become the default simply because a tool makes it easy to automate.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/dental-google-review-rules-allowed-vs-not.webp" alt="Comparison of allowed and prohibited ways for a dental practice to ask for Google reviews" title="Dental review requests that keep you within the rules" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Google's review policies and HIPAA both shape what a practice can say and offer.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/dental-google-review-rules-allowed-vs-not-mobile.webp" width="800" height="1052"><img src="/blog/img/inline/dental-google-review-rules-allowed-vs-not.webp" alt="Comparison of allowed and prohibited ways for a dental practice to ask for Google reviews" title="Dental review requests that keep you within the rules" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Google's review policies and HIPAA both shape what a practice can say and offer.</figcaption></figure>
 
 ## How do I spot review gating in an existing form?
 
@@ -251,7 +251,7 @@ If the old card sends people to a different practice, withdraw it from use and t
 
 When the correct link is ready, ask a second colleague to test it without access to the management account. Their job is to describe which practice they believe they are reviewing. If the answer is ambiguous, fix the location information before printing another batch.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/dental-google-reviews-key-takeaways.webp" alt="Four key takeaways on getting Google reviews for a dental practice" title="Google reviews for dentists, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">The rules that matter most when a dental practice asks for reviews.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/dental-google-reviews-key-takeaways-mobile.webp" width="800" height="892"><img src="/blog/img/inline/dental-google-reviews-key-takeaways.webp" alt="Four key takeaways on getting Google reviews for a dental practice" title="Google reviews for dentists, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">The rules that matter most when a dental practice asks for reviews.</figcaption></figure>
 
 ## Resources and tools
 

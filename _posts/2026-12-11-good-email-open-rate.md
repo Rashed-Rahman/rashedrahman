@@ -55,7 +55,7 @@ Two things stand out. First, the spread is wide: Bloomreach found industry media
 
 So don't chase a single "good" number. Compare yourself with your own industry and, more usefully, with your own past campaigns.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/email-open-rate-benchmarks-by-source.webp" alt="Email open and click rate benchmarks from MailerLite, Bloomreach and ActiveCampaign" title="Email open rate benchmarks by source" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Figures as published by each provider. Methods and periods differ, so compare with care.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/email-open-rate-benchmarks-by-source-mobile.webp" width="800" height="1254"><img src="/blog/img/inline/email-open-rate-benchmarks-by-source.webp" alt="Email open and click rate benchmarks from MailerLite, Bloomreach and ActiveCampaign" title="Email open rate benchmarks by source" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Figures as published by each provider. Methods and periods differ, so compare with care.</figcaption></figure>
 
 ## Why are email open rates unreliable?
 
@@ -87,7 +87,7 @@ Bookings, orders, form submissions, reviews or replies: whatever the email was m
 
 These tell you whether you're sending the right message to the right people, and they protect your ability to reach the inbox at all.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/email-metrics-to-judge-campaigns.webp" alt="Four email metrics to judge campaigns by instead of open rate" title="Email metrics to judge a campaign by" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Open rates are inflated by Apple Mail Privacy Protection. These four tell you more.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/email-metrics-to-judge-campaigns-mobile.webp" width="800" height="754"><img src="/blog/img/inline/email-metrics-to-judge-campaigns.webp" alt="Four email metrics to judge campaigns by instead of open rate" title="Email metrics to judge a campaign by" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Open rates are inflated by Apple Mail Privacy Protection. These four tell you more.</figcaption></figure>
 
 ## How do real campaigns compare with the benchmarks?
 
@@ -262,7 +262,7 @@ If the answer lands in an unmonitored mailbox, the campaign can appear quiet whi
 
 For the final report, record whether a reply arrived in time to affect the decision. A confirmation received after production has been assigned still deserves a response, but it could no longer help the studio plan that month’s work. Set the reporting deadline to match the business decision and keep late responses visible in a separate note.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/email-open-rate-key-takeaways.webp" alt="Four key takeaways about email open rates and better metrics in 2026" title="Email open rates in 2026, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Use your own comparable campaigns to set a working target.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/email-open-rate-key-takeaways-mobile.webp" width="800" height="892"><img src="/blog/img/inline/email-open-rate-key-takeaways.webp" alt="Four key takeaways about email open rates and better metrics in 2026" title="Email open rates in 2026, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Use your own comparable campaigns to set a working target.</figcaption></figure>
 
 ## Resources and tools
 

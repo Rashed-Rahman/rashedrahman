@@ -90,7 +90,7 @@ Sources for the hosting features are Vercel’s [domain setup instructions](http
 
 If the name matters to you, register it as soon as you are comfortable with the renewal cost. If you are still choosing between names, you can finish the website first. Vercel gives a deployment its own address ending in `vercel.app`, so you can open a working version on your phone before spending anything on a name.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/free-portfolio-hosting-what-you-pay-for.webp" alt="Comparison of what is free on Vercel Hobby and what a portfolio owner still pays for" title="What's free and what you pay for" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Hosting can cost $0. The domain and email are separate costs.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/free-portfolio-hosting-what-you-pay-for-mobile.webp" width="800" height="866"><img src="/blog/img/inline/free-portfolio-hosting-what-you-pay-for.webp" alt="Comparison of what is free on Vercel Hobby and what a portfolio owner still pays for" title="What's free and what you pay for" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Hosting can cost $0. The domain and email are separate costs.</figcaption></figure>
 
 ## Can I use Vercel Hobby for a professional portfolio?
 
@@ -195,7 +195,7 @@ Read every sentence it returns. Check that the email address is yours, the CV fi
 
 If a friend builds the page, ask for the editable files and a short demonstration of how to change the introduction and replace the CV. Make sure you control the accounts that hold the code and the domain. A free hosting plan is much less useful if every small correction requires finding the person who built the site.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/publish-portfolio-on-vercel-steps.webp" alt="Seven steps to publish a static portfolio on Vercel with a custom domain" title="Publishing a static portfolio on Vercel" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Test the free deployment address before you connect the domain.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/publish-portfolio-on-vercel-steps-mobile.webp" width="800" height="1050"><img src="/blog/img/inline/publish-portfolio-on-vercel-steps.webp" alt="Seven steps to publish a static portfolio on Vercel with a custom domain" title="Publishing a static portfolio on Vercel" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Test the free deployment address before you connect the domain.</figcaption></figure>
 
 ## How do I publish a static portfolio on Vercel?
 
@@ -302,7 +302,7 @@ Use this checklist in a signed-out browser. The ticks are for this visit only.
 
 For a final review, send the URL to someone outside your profession. Ask them to tell you what you do, which example they remember and how they would contact you. Resist the urge to guide them through the page. If they remember the background colour but cannot describe your contribution, edit the first project before spending more time on the design.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/free-portfolio-hosting-key-takeaways.webp" alt="Three key takeaways for hosting a portfolio for free on Vercel with your own domain" title="Free portfolio hosting, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Check your project qualifies for the Hobby plan.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/free-portfolio-hosting-key-takeaways-mobile.webp" width="800" height="732"><img src="/blog/img/inline/free-portfolio-hosting-key-takeaways.webp" alt="Three key takeaways for hosting a portfolio for free on Vercel with your own domain" title="Free portfolio hosting, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Check your project qualifies for the Hobby plan.</figcaption></figure>
 
 ## Resources and tools
 
