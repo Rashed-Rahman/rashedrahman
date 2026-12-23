@@ -19,7 +19,7 @@ Use this positioning across rashedrahman.com, LinkedIn and Upwork. Use the same 
 
 ## Channel decisions
 
-- **Website**. Keep every regular article centred on GHL. Use the [blog guide](BLOG_GUIDE.md) for weekday categories, search volume and difficulty checks, competitor research, product verification and publishing. Each proposed article must pass those checks. Update an existing page when intent overlaps.
+- **Website**. The [blog guide](BLOG_GUIDE.md) (SEO + GEO content master prompt) sets the topics, audience, keyword and competitor research, and publishing steps. GHL topics from this strategy remain good candidates. Each proposed article must pass those checks. Update an existing page when intent overlaps.
 - **LinkedIn**. In each rolling set of 20 posts, aim for 16 focused on GHL itself and four on a tool connected to a specific GHL process. Count each post once. A hashtag alone does not qualify. Include the practical lesson in the caption. For blog companions, include the article URL in the caption, use the 1080 × 1350 image and schedule only through Buffer, without a first comment.
 - **Upwork and portfolio**. Choose examples that show the brief, workflow, test and outcome. Use labelled sandbox demonstrations until client evidence and permission are available. Never imply certification or measured results without proof.
 
