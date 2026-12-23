@@ -87,7 +87,7 @@ Read the last two together. They show the count and value of opportunities curre
 
 One number I deliberately leave off this first screen is the value of every open deal. The second tile only covers open opportunities created in the selected period. A large project from three months ago could still need a phone call. Give the sales team a separate backlog review with dates wide enough to include those older records.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-sales-dashboard-five-widgets.webp" alt="Five GoHighLevel dashboard widgets for one sales pipeline" title="Five widgets for a GoHighLevel sales dashboard" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Start with one pipeline and five widgets you can check against individual deals.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/gohighlevel-sales-dashboard-five-widgets-mobile.webp" width="800" height="822"><img src="/blog/img/inline/gohighlevel-sales-dashboard-five-widgets.webp" alt="Five GoHighLevel dashboard widgets for one sales pipeline" title="Five widgets for a GoHighLevel sales dashboard" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Start with one pipeline and five widgets you can check against individual deals.</figcaption></figure>
 
 ## How do I create a custom dashboard in GoHighLevel?
 
@@ -143,7 +143,7 @@ The three to look for are **Won Opportunities This Month (For You)**, **Won Oppo
 
 Imagine presenting November figures in December. You change the dashboard dates, the new opportunity count updates and the won value stays exactly where it was. Before asking anyone to rebuild the pipeline, inspect the preset behind the value. A title someone edited six months ago may give you very little clue about its original settings.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-created-on-vs-status-change.webp" alt="Comparison of the Created On and Status Change date properties in GoHighLevel dashboards" title="Two date rules, two different totals" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">The same deals can produce different totals depending on the date property.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/gohighlevel-created-on-vs-status-change-mobile.webp" width="800" height="742"><img src="/blog/img/inline/gohighlevel-created-on-vs-status-change.webp" alt="Comparison of the Created On and Status Change date properties in GoHighLevel dashboards" title="Two date rules, two different totals" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">The same deals can produce different totals depending on the date property.</figcaption></figure>
 
 ## Why do two GoHighLevel reports show different sales totals?
 
@@ -278,7 +278,7 @@ For a repeatable weekly check, I keep this list beside the report.
 
 When a deal reopens, add a dated correction below the original summary. For the bakery I would write, “5 January. Project A reopened for a scope revision. The live December won value is now $4,500. The original review included its $4,000 fee.” That short note saves the next person from reconstructing the difference during a client call.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-dashboard-key-takeaways.webp" alt="Three key takeaways for building a GoHighLevel sales dashboard" title="GoHighLevel dashboards, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">A reopened deal can change a past total.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/gohighlevel-dashboard-key-takeaways-mobile.webp" width="800" height="732"><img src="/blog/img/inline/gohighlevel-dashboard-key-takeaways.webp" alt="Three key takeaways for building a GoHighLevel sales dashboard" title="GoHighLevel dashboards, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">A reopened deal can change a past total.</figcaption></figure>
 
 ## Resources and tools
 

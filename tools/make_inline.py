@@ -5,7 +5,8 @@
   python3 tools/make_inline.py --render   render images only
 
 Images go to blog/img/inline/<file>.webp (flow and takeaways 1200x675,
-compare 1200x600). Each figure is inserted into its post just before the
+compare 1200x600), plus <file>-mobile.webp (800 wide, one column, large
+text) which phones get through a <picture> source. Each figure is inserted into its post just before the
 heading named in "before", once: a post that already shows the image is left
 alone. Then run tools/build_blog.py.
 
@@ -165,6 +166,86 @@ def takeaways(spec):
     return s
 
 
+# ---- Phone versions: one column, large text, height fits the content ----
+MW, MP = 800, 44
+
+
+def m_measure(spec):
+    s = cairo.ImageSurface(cairo.FORMAT_RGB24, 10, 10)
+    return cairo.Context(s)
+
+
+def m_blocks(c, spec):
+    """Return (title_lines, blocks). Each block: (kind, data, height)."""
+    font(c, 44, True)
+    tl = wrap(c, spec["title"], 44, MW - 2 * MP)
+    blocks = []
+    if spec["kind"] in ("flow", "takeaways"):
+        items = spec["steps"] if spec["kind"] == "flow" else spec["items"]
+        for i, t in enumerate(items):
+            font(c, 36)
+            ls = wrap(c, t, 36, MW - 2 * MP - 110)
+            blocks.append(("row", (i, ls), max(96, len(ls) * 46 + 50)))
+    else:
+        for col in spec["columns"]:
+            font(c, 38, True)
+            hl = wrap(c, col["head"], 38, MW - 2 * MP - 56)
+            rows = []
+            for it in col["items"]:
+                font(c, 34)
+                rows.append(wrap(c, it, 34, MW - 2 * MP - 90))
+            h = 40 + len(hl) * 46 + 24 + sum(len(r) * 44 + 18 for r in rows) + 20
+            blocks.append(("col", (hl, rows), h))
+    return tl, blocks
+
+
+def render_mobile(spec):
+    c0 = m_measure(spec)
+    tl, blocks = m_blocks(c0, spec)
+    gap = 18
+    top = 72 + 40 + (len(tl) - 1) * 54 + 48
+    H = int(top + sum(b[2] for b in blocks) + gap * (len(blocks) - 1) + 56)
+    s = cairo.ImageSurface(cairo.FORMAT_RGB24, MW, H)
+    c = cairo.Context(s)
+    c.set_source_rgb(*BG); c.paint()
+    glow(c, MW - 80, 30, 420, 0.10)
+    font(c, 24, True); c.set_source_rgb(*GT); c.move_to(MP, 64); c.show_text("rashedrahman.com")
+    lines_at(c, tl, MP, 124, 44, 54, INK, True)
+    y = top
+    for kind, data, h in blocks:
+        rrect(c, MP, y, MW - 2 * MP, h, 18)
+        c.set_source_rgb(*PANEL); c.fill_preserve()
+        c.set_source_rgb(*LINE); c.set_line_width(2); c.stroke()
+        if kind == "row":
+            i, ls = data
+            cx, cy = MP + 52, y + h / 2
+            c.arc(cx, cy, 26, 0, 2 * math.pi); c.set_source_rgb(*G); c.fill()
+            if spec["kind"] == "flow":
+                font(c, 28, True); c.set_source_rgb(*BG)
+                t = str(i + 1); e = c.text_extents(t)
+                c.move_to(cx - e[4] / 2 - e[0], cy + 10); c.show_text(t)
+            else:
+                c.set_source_rgb(*BG); c.set_line_width(5)
+                c.move_to(cx - 11, cy); c.line_to(cx - 3, cy + 8); c.line_to(cx + 12, cy - 9); c.stroke()
+            th = len(ls) * 46
+            lines_at(c, ls, MP + 100, cy - th / 2 + 34, 36, 46, INK)
+        else:
+            hl, rows = data
+            lines_at(c, hl, MP + 28, y + 56, 38, 46, GT, True)
+            yy = y + 40 + len(hl) * 46 + 4
+            c.set_source_rgb(*LINE); c.rectangle(MP + 28, yy, MW - 2 * MP - 56, 2); c.fill()
+            yy += 22 + 34
+            for r in rows:
+                c.arc(MP + 38, yy - 11, 6, 0, 2 * math.pi); c.set_source_rgb(*G); c.fill()
+                lines_at(c, r, MP + 60, yy, 34, 44, INK)
+                yy += len(r) * 44 + 18
+        y += h + gap
+    buf = io.BytesIO(); s.write_to_png(buf); buf.seek(0)
+    path = os.path.join(OUT, spec["file"] + "-mobile.webp")
+    Image.open(buf).convert("RGB").save(path, "WEBP", quality=88, method=6)
+    return MW, H
+
+
 KINDS = {"flow": flow, "compare": compare, "takeaways": takeaways}
 
 
@@ -182,10 +263,13 @@ def render(spec):
 
 def figure(spec):
     w, h = size_of(spec["kind"])
+    mw, mh = spec["_mobile"]
     esc = lambda t: t.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;")
-    return (f'<figure style="margin:28px 0"><img src="/blog/img/inline/{spec["file"]}.webp" '
-            f'alt="{esc(spec["alt"])}" title="{esc(spec["title"])}" width="{w}" height="{h}" '
-            f'loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px">'
+    base_ = f'/blog/img/inline/{spec["file"]}'
+    return (f'<figure style="margin:28px 0"><picture>'
+            f'<source media="(max-width: 640px)" srcset="{base_}-mobile.webp" width="{mw}" height="{mh}">'
+            f'<img src="{base_}.webp" alt="{esc(spec["alt"])}" title="{esc(spec["title"])}" width="{w}" height="{h}" '
+            f'loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture>'
             f'<figcaption style="font-size:15px;margin-top:8px">{esc(spec["caption"])}</figcaption></figure>\n\n')
 
 
@@ -194,7 +278,9 @@ def insert(slug, specs):
                 if f.endswith(f"-{slug}.md"))
     text = open(path, encoding="utf-8").read()
     for sp in specs:
-        if f'/blog/img/inline/{sp["file"]}.webp' in text:
+        old = re.search(r'<figure style="margin:28px 0">(?:(?!</figure>).)*/blog/img/inline/' + re.escape(sp["file"]) + r'(?:-mobile)?\.webp.*?</figure>\n\n', text, re.S)
+        if old:
+            text = text[:old.start()] + figure(sp) + text[old.end():]
             continue
         m = re.search(r"(?m)^" + re.escape(sp["before"]) + r"\s*$", text)
         if not m:
@@ -209,6 +295,7 @@ def main():
     for slug, specs in data.items():
         for sp in specs:
             render(sp)
+            sp["_mobile"] = render_mobile(sp)
         if "--render" not in sys.argv:
             insert(slug, specs)
     print(f"ok: {sum(len(v) for v in data.values())} images for {len(data)} posts")

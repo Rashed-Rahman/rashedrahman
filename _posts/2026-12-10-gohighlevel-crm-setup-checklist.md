@@ -72,7 +72,7 @@ Before configuring a workflow, I write down the exact field, stage and message e
 
 > Build what other things depend on first, and check it before moving on.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-crm-build-order.webp" alt="The ten-step GoHighLevel CRM build order, from account audit to workflows and launch" title="GoHighLevel CRM build order" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Build each part after the parts it depends on. Workflows come last.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/gohighlevel-crm-build-order-mobile.webp" width="800" height="1338"><img src="/blog/img/inline/gohighlevel-crm-build-order.webp" alt="The ten-step GoHighLevel CRM build order, from account audit to workflows and launch" title="GoHighLevel CRM build order" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">Build each part after the parts it depends on. Workflows come last.</figcaption></figure>
 
 ## How do you set up GoHighLevel step by step?
 
@@ -139,7 +139,7 @@ Now build your automations: lead follow-ups, stage changes, reminders and notifi
 
 Before launch, run a full test from a real lead source all the way through the pipeline. After launch, check new contacts daily for the first week to catch anything that isn't mapping correctly.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-contact-vs-opportunity-fields.webp" alt="Comparison of details stored on a GoHighLevel contact versus an opportunity" title="Contact or opportunity? Where each detail belongs" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">One contact can have several opportunities. A field's object can't be switched after it's created.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/gohighlevel-contact-vs-opportunity-fields-mobile.webp" width="800" height="920"><img src="/blog/img/inline/gohighlevel-contact-vs-opportunity-fields.webp" alt="Comparison of details stored on a GoHighLevel contact versus an opportunity" title="Contact or opportunity? Where each detail belongs" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">One contact can have several opportunities. A field's object can't be switched after it's created.</figcaption></figure>
 
 ## Which details belong on the contact and which belong on the opportunity?
 
@@ -266,7 +266,7 @@ When the lead returns, ask them to find all commitments made in their absence. A
 
 For a larger account, repeat the exercise for each source that creates a different assignment. A web enquiry may go to reception while a partner referral goes straight to a named project lead. Record the fallback for each route in the same field dictionary so a new colleague can find it without reading an entire automation.
 
-<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-crm-setup-key-takeaways.webp" alt="Three key takeaways for setting up a GoHighLevel CRM" title="GoHighLevel CRM setup, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">The order and checks that stop leads slipping through.</figcaption></figure>
+<figure style="margin:28px 0"><picture><source media="(max-width: 640px)" srcset="/blog/img/inline/gohighlevel-crm-setup-key-takeaways-mobile.webp" width="800" height="960"><img src="/blog/img/inline/gohighlevel-crm-setup-key-takeaways.webp" alt="Three key takeaways for setting up a GoHighLevel CRM" title="GoHighLevel CRM setup, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"></picture><figcaption style="font-size:15px;margin-top:8px">The order and checks that stop leads slipping through.</figcaption></figure>
 
 ## Resources and tools
 
