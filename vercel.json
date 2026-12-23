@@ -71,6 +71,21 @@
       ],
       "destination": "https://www.rashedrahman.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/og-image.png",
+      "destination": "/rashed-rahman-digital-marketer-og.png",
+      "permanent": true
+    },
+    {
+      "source": "/rashed-rahman.jpg",
+      "destination": "/rashed-rahman-digital-marketer.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/rashed-rahman.webp",
+      "destination": "/rashed-rahman-digital-marketer.webp",
+      "permanent": true
     }
   ]
 }
