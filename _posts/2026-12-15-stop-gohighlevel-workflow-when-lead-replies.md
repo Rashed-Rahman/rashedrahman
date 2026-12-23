@@ -56,6 +56,8 @@ A follow-up that keeps sending "Just checking in!" after someone has already boo
 | **Goal Event** | An action inside the workflow | The contact does a specific thing (books, pays, submits a form, clicks, etc.) | Ending or skipping ahead on a conversion |
 | **Remove from Workflow** | An action in any workflow | Another workflow tells it to | Cross-workflow clean-up, e.g. booking stops nurture |
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-three-ways-to-stop-a-workflow.webp" alt="Comparison of Stop on Response, Goal Event and Remove from Workflow in GoHighLevel" title="Three ways to stop a GoHighLevel workflow" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Each option stops a workflow for a different reason.</figcaption></figure>
+
 ## How does Stop on Response work in GoHighLevel?
 
 HighLevel's [Workflow Settings guide](https://help.gohighlevel.com/support/solutions/articles/48001239875-workflow-settings-overview) describes Stop on Response as a checkbox: when it's on, the workflow ends for a contact if they respond to a message sent from that specific workflow. It applies to every communication channel the workflow manages.
@@ -149,6 +151,8 @@ HighLevel's [execution logs guide](https://help.gohighlevel.com/support/solution
 A completion label alone cannot establish which messages went out. Read the individual actions and compare their times with the actual conversation. A contact can reach the end after skipping steps.
 
 **Re-entry matters too.** With Allow Re-entry on, a contact who has completed the workflow or been removed can enter again the next time the trigger fires. That might be exactly what you want for repeat enquiries, or it might restart a sequence someone just finished. HighLevel's [changelog](https://ideas.gohighlevel.com/changelog/allow-re-entry-default-setting-changes) notes that Allow Re-entry is on by default for new workflows, so check it rather than assuming.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-stop-workflow-test-steps.webp" alt="Four steps to test that a GoHighLevel workflow stops when a lead replies, books or pays" title="How to check that a workflow stop works" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Enrollment History shows whether a contact completed the workflow or was removed, and by which workflow.</figcaption></figure>
 
 ## How do I test Stop on Response without messaging a real lead?
 
@@ -257,6 +261,8 @@ Keep two separate test records for the changeover. Start one in the test sequenc
 If the results differ, identify the group of people who entered before the change. Have the workflow owner review their remaining invitations separately. A clean result for a new contact tells you very little about an older contact already waiting between messages.
 
 I would also give reception a short instruction for the transition. If a customer reports an extra invitation, capture the message time and sender, confirm that any existing booking is intact and pass the issue to the workflow owner. Asking the customer to book again could create a second problem while you are still investigating the first.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-stop-workflow-key-takeaways.webp" alt="Four key takeaways for stopping a GoHighLevel workflow when a lead replies, books or pays" title="Stopping GoHighLevel workflows, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Pick the stop that matches the event, then test it.</figcaption></figure>
 
 ## Resources and tools
 

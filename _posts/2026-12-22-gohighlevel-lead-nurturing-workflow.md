@@ -65,6 +65,8 @@ This guide is for owners and agencies running GoHighLevel (GHL) for dental pract
 | 4. Long-term nurture | Not booked ends without a booking | One useful email a month | The lead books, replies or unsubscribes |
 | Safety net: opt-outs | DND turns on for the contact | Stop all nurture sends | Contact removed from every nurture |
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-four-nurture-workflows.webp" alt="The four GoHighLevel lead nurturing workflows in order, from speed to lead to long-term nurture" title="Four GoHighLevel workflows for lead nurturing" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Each workflow has one job and one clear exit. A separate opt-out workflow stops everything.</figcaption></figure>
+
 ## What is a lead nurturing workflow in GoHighLevel?
 
 **A lead nurturing workflow in GoHighLevel is an automation that follows up with someone who enquired but has not booked, on a schedule, until they book, reply or opt out.** It is built in Automation, Workflows from a trigger, a chain of actions (send SMS, send email, wait, if/else, add tag) and settings that control timing and exits.
@@ -121,6 +123,8 @@ Before building anything, decide the labels the workflows will share. I use thes
 | New Enquiry, Contacted, Booked, Won, Lost | Pipeline stages | Commercial status that the team can see at a glance. |
 
 When I built a GoHighLevel CRM from a 141-page setup guide, with 58 custom fields across 14 sections, the fields and stages came first and the workflows last. Every website form and lead ad feeds that CRM, so a missing field would have broken several workflows at once. The order is explained in my [GoHighLevel CRM setup checklist](/blog/gohighlevel-crm-setup-checklist).
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-nurture-settings.webp" alt="Comparison of Stop on Response, Goal Event and Time Window settings in GoHighLevel nurture workflows" title="Three settings that decide nurture behaviour" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Set these three before writing a single message.</figcaption></figure>
 
 ## How do you build the lead nurturing workflows step by step?
 
@@ -344,6 +348,8 @@ A pipeline dashboard makes the booking rate easy to see. My [GoHighLevel dashboa
 | 6 | Run all eight tests from the test table |
 | 7 | Publish; watch every new enquiry daily |
 | 14 | Review replies, bookings and opt-outs by step; change one message, not five |
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-lead-nurturing-key-takeaways.webp" alt="Four key takeaways for building GoHighLevel lead nurturing workflows" title="GoHighLevel lead nurturing, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Test the reply, booking, STOP, duplicate and after-hours cases before launch.</figcaption></figure>
 
 ## Resources and tools
 

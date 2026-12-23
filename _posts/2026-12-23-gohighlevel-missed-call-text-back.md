@@ -112,6 +112,8 @@ Work through this list first:
 
 Call Connect deserves the most attention. HighLevel's [phone number settings guide](https://help.gohighlevel.com/support/solutions/articles/48001229976-phone-number-settings-explained) lists missed-call text back as one of the reasons to turn it on. The logic is simple: a voicemail box can't press a key, so with Call Connect on, a call that ends in voicemail stays unanswered and the text goes out. The [Call Details trigger article](https://help.gohighlevel.com/support/solutions/articles/48001212511) makes the same point from the other side: a call marked completed doesn't necessarily mean a human connected.
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-missed-call-text-back-setup-steps.webp" alt="Five steps to set up missed call text back in GoHighLevel" title="Setting up missed call text back in GoHighLevel" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Settings, Phone System, Voice, Voicemail &amp; Missed Call Text Back.</figcaption></figure>
+
 ## How do you set up missed call text back in GoHighLevel?
 
 **To set up missed call text back in GoHighLevel, enable it in the sub-account's phone system settings, customise the message, set the ring timeout and send a test.** The steps below follow HighLevel's [current help article](https://help.gohighlevel.com/support/solutions/articles/48001239140-where-and-how-to-configure-the-missed-call-text-back-feature), last updated in September 2026. Older blog posts send you to Business Profile or Phone Numbers; the setting has moved.
@@ -154,6 +156,8 @@ The order, from HighLevel's [setup article](https://help.gohighlevel.com/support
 You don't switch this on; it applies automatically. It does mean the reply can come from a different number than the one the caller rang. HighLevel says this happens most often with number pools, call tracking numbers and toll-free numbers that haven't been verified.
 
 That has two practical effects. First, say who you are in the opening words of the text, because the caller may not recognise the number. Second, if you use tracking numbers for ads, check your reporting. The call belongs to the tracking number, but the conversation may continue on your main number. That's fine, as long as you attribute the lead by the call, not by the number that sent the text.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-missed-call-setting-vs-workflow.webp" alt="Comparison of the built-in missed call text back setting and a Call Details workflow in GoHighLevel" title="Built-in setting or Call Details workflow?" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Never run both, or callers get two texts.</figcaption></figure>
 
 ## Should you use the built-in setting or a workflow?
 
@@ -405,6 +409,8 @@ Compare equal periods, and don't read much into one week. Call volumes swing wit
 | Day 14 | Review replies and bookings against missed calls | Next change decided and written down |
 
 If you're setting up a new sub-account, add this to your build list. My [GoHighLevel CRM setup checklist](/blog/gohighlevel-crm-setup-checklist) covers the rest of the account, from custom fields to pipelines.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-missed-call-text-back-key-takeaways.webp" alt="Four key takeaways for GoHighLevel missed call text back" title="Missed call text back, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Make sure a number in the sub-account is registered for SMS.</figcaption></figure>
 
 ## Resources and tools
 

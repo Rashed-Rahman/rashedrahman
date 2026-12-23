@@ -225,7 +225,7 @@ The build script accepts only these categories. Use the one that fits the topic,
 - **Related articles:** the build adds a "Keep reading" section automatically; also link related posts in the body as `/blog/<slug>`.
 - **Schema:** BlogPosting, FAQPage and BreadcrumbList are generated automatically, with the author linked to `/about`. Report any extra schema as a recommendation rather than adding it by hand.
 - **Canonical URL:** set automatically to `https://www.rashedrahman.com/blog/<slug>`.
-- **Images:** the featured image is generated automatically (see Feature images below). Deliver the 3 to 4 inline image recommendations in the final report. Only add an inline image to the post if the file exists in `blog/img/`; tables and charts can be written as inline HTML in the Markdown.
+- **Images:** the featured image is generated automatically (see Feature images below). For inline images, add 3 entries for the post to `tools/inline_images.yaml` (kinds: `flow` for ordered steps, `compare` for 2 or 3 columns, `takeaways` for key points), using only facts from the post, then run `python3 tools/make_inline.py` before `tools/build_blog.py`. It renders branded 1200 x 675 (compare: 1200 x 600) WebP images to `blog/img/inline/` and inserts each figure, with alt text, title and caption, before the heading you name. Don't use screenshots of third-party interfaces unless you took them yourself from a live account.
 - **Calls to action:** link to `/#contact` or `/gohighlevel-expert` where it genuinely helps.
 
 ## Front matter template

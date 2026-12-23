@@ -1,0 +1,344 @@
+# Inline images for blog posts. Rendered by tools/make_inline.py into blog/img/inline/
+# and inserted into each post before the heading named in "before".
+# kinds: flow (ordered steps), compare (2-3 columns), takeaways (key points)
+# Every label must come from the post itself: no new facts.
+
+dental-practice-google-reviews:
+  - file: dental-google-review-request-process
+    kind: flow
+    title: A five-step review request process for dental practices
+    steps: [Complete the Google Business Profile, Use one neutral invitation for every eligible visitor, Send it through an approved route, Decide when to reply publicly, Track results monthly]
+    alt: Five-step process for dental practices to request Google reviews, from completing the Google Business Profile to monthly tracking
+    caption: The five steps in order. Each one depends on the one before it.
+    before: "## Step 1: Get your Google Business Profile right first"
+  - file: dental-google-review-rules-allowed-vs-not
+    kind: compare
+    title: Dental review requests that keep you within the rules
+    columns:
+      - head: Allowed
+        items: [The same wording for every eligible visitor, An approved route that respects opt-outs, A link that opens the right practice]
+      - head: Breaks the rules
+        items: [Discounts or gifts in return for reviews, Asking only happy patients, Confirming someone is a patient in a reply]
+    alt: Comparison of allowed and prohibited ways for a dental practice to ask for Google reviews
+    caption: Google's review policies and HIPAA both shape what a practice can say and offer.
+    before: "## How do I spot review gating in an existing form?"
+  - file: dental-google-reviews-key-takeaways
+    kind: takeaways
+    title: Google reviews for dentists, in four points
+    items: [Review count and rating feed into local ranking, "No rewards, and no asking only happy patients", Never confirm someone is a patient in a reply, Check the review link opens the right practice]
+    alt: Four key takeaways on getting Google reviews for a dental practice
+    caption: The rules that matter most when a dental practice asks for reviews.
+    before: "## Resources and tools"
+
+gohighlevel-crm-setup-checklist:
+  - file: gohighlevel-crm-build-order
+    kind: flow
+    title: GoHighLevel CRM build order
+    steps: [Account audit, Custom fields, Pipeline stages, Forms, Lead sources, Email templates, User roles and permissions, Verification checkpoint, Workflows, Launch and monitoring]
+    alt: The ten-step GoHighLevel CRM build order, from account audit to workflows and launch
+    caption: Build each part after the parts it depends on. Workflows come last.
+    before: "## How do you set up GoHighLevel step by step?"
+  - file: gohighlevel-contact-vs-opportunity-fields
+    kind: compare
+    title: Contact or opportunity? Where each detail belongs
+    columns:
+      - head: Contact
+        items: [Preferred contact method, Business name, One reliable way to reach the person]
+      - head: Opportunity
+        items: [Project reference, Agreed project scope, A separate commercial history per job]
+    alt: Comparison of details stored on a GoHighLevel contact versus an opportunity
+    caption: One contact can have several opportunities. A field's object can't be switched after it's created.
+    before: "## Which details belong on the contact and which belong on the opportunity?"
+  - file: gohighlevel-crm-setup-key-takeaways
+    kind: takeaways
+    title: GoHighLevel CRM setup, in three points
+    items: [Build fields, stages, forms and templates before workflows, Connect every lead source before campaigns launch, Verify each phase before building on it]
+    alt: Three key takeaways for setting up a GoHighLevel CRM
+    caption: The order and checks that stop leads slipping through.
+    before: "## Resources and tools"
+
+good-email-open-rate:
+  - file: email-open-rate-benchmarks-by-source
+    kind: compare
+    title: Email open rate benchmarks by source
+    columns:
+      - head: MailerLite
+        items: [43.46% open rate, 2.09% click rate, Dec 2024 to Nov 2025]
+      - head: Bloomreach
+        items: [42.7% open rate, 2.0% click rate, Jul to Sep 2026]
+      - head: ActiveCampaign
+        items: [39.26% open rate, Campaigns in 2025, Click rate not compared]
+    alt: Email open and click rate benchmarks from MailerLite, Bloomreach and ActiveCampaign
+    caption: Figures as published by each provider. Methods and periods differ, so compare with care.
+    before: "## Why are email open rates unreliable?"
+  - file: email-metrics-to-judge-campaigns
+    kind: flow
+    title: Email metrics to judge a campaign by
+    steps: [Click rate, Click-to-open rate, Conversions, Unsubscribe and spam complaint rates]
+    alt: Four email metrics to judge campaigns by instead of open rate
+    caption: Open rates are inflated by Apple Mail Privacy Protection. These four tell you more.
+    before: "## How do real campaigns compare with the benchmarks?"
+  - file: email-open-rate-key-takeaways
+    kind: takeaways
+    title: Email open rates in 2026, in four points
+    items: [Bloomreach reported a 42.7% median open rate, Apple Mail can record opens nobody made, "Judge by clicks, replies and conversions", Gmail wants spam complaints below 0.1%]
+    alt: Four key takeaways about email open rates and better metrics in 2026
+    caption: Use your own comparable campaigns to set a working target.
+    before: "## Resources and tools"
+
+get-business-in-ai-search:
+  - file: ai-search-crawlers-to-allow
+    kind: compare
+    title: What to check for each AI search tool
+    columns:
+      - head: Google AI Overviews
+        items: [Googlebot and indexing, Snippet eligibility, Search generative AI setting]
+      - head: ChatGPT search
+        items: [Allow OAI-SearchBot, Check hosting and firewall]
+      - head: Perplexity
+        items: [Allow PerplexityBot, Check hosting and firewall]
+    alt: Crawlers and settings to check for Google AI Overviews, ChatGPT search and Perplexity
+    caption: Each AI search tool documents its own crawler or setting. Check all three.
+    before: "## How do you appear in Google AI Overviews and AI Mode?"
+  - file: geo-tactics-that-dont-work
+    kind: compare
+    title: GEO tactics Google says you don't need
+    columns:
+      - head: You don't need
+        items: [llms.txt files or special AI markup, Chunking content into tiny pieces, Rewriting pages for AI, Fake or paid mentions]
+      - head: What helps instead
+        items: [Answer the question in the first paragraph, Headings that match real questions, Show first-hand experience, Earn genuine mentions and reviews]
+    alt: Comparison of GEO tactics that don't work and what helps a business get cited by AI search
+    caption: Based on Google's AI optimisation guide and the six practices in this article.
+    before: "## Which GEO tactics don't work?"
+  - file: ai-search-visibility-key-takeaways
+    kind: takeaways
+    title: Getting mentioned in AI search, in four points
+    items: [Check Google's Search generative AI control, Allow OAI-SearchBot and PerplexityBot, You don't need llms.txt for Google, "Answer real questions with first-hand experience"]
+    alt: Four key takeaways for getting a business mentioned in ChatGPT, Perplexity and Google AI Overviews
+    caption: Crawl access first, then clear and trustworthy answers.
+    before: "## Resources and tools"
+
+rank-in-google-map-pack:
+  - file: google-map-pack-ranking-factors
+    kind: compare
+    title: How Google ranks local results
+    columns:
+      - head: Relevance
+        items: [How well your profile matches the search, You can change it]
+      - head: Distance
+        items: [How far you are from the searcher, Not really in your control]
+      - head: Prominence
+        items: [How well known your business is, Changes over time]
+    alt: Google's three local ranking factors, relevance, distance and prominence, and which you can change
+    caption: You can't move closer to every searcher, so relevance and prominence are where effort goes.
+    before: "## What are the top Map Pack ranking factors in 2026?"
+  - file: google-map-pack-fixes-in-order
+    kind: flow
+    title: What to fix first to rank in the Map Pack
+    steps: [Get your primary category right, Keep hours accurate, Fill in every profile section, Build a steady flow of reviews, Match your website to your profile, Build citations and local mentions, Track rankings from several spots]
+    alt: Seven fixes in order for ranking in the Google Map Pack, from primary category to rank tracking
+    caption: Start with the primary category, which ranked first of 187 factors in the 2026 survey.
+    before: "## Can keywords in your business name get your profile suspended?"
+  - file: google-map-pack-key-takeaways
+    kind: takeaways
+    title: Ranking in the Map Pack, in four points
+    items: ["Google ranks on relevance, distance and prominence", The primary category is the top factor, Review count and rating feed local ranking, Keywords in your business name risk suspension]
+    alt: Four key takeaways for ranking in Google's local Map Pack
+    caption: Focus on what you can change, and stay within Google's guidelines.
+    before: "## Resources and tools"
+
+stop-gohighlevel-workflow-when-lead-replies:
+  - file: gohighlevel-three-ways-to-stop-a-workflow
+    kind: compare
+    title: Three ways to stop a GoHighLevel workflow
+    columns:
+      - head: Stop on Response
+        items: [Workflow Settings tab, The contact replies to this workflow, Best for nurture sequences]
+      - head: Goal Event
+        items: [An action in the workflow, "The contact books, pays or submits", Best for conversions]
+      - head: Remove from Workflow
+        items: [An action in any workflow, Another workflow tells it to, Best for cross-workflow clean-up]
+    alt: Comparison of Stop on Response, Goal Event and Remove from Workflow in GoHighLevel
+    caption: Each option stops a workflow for a different reason.
+    before: "## How does Stop on Response work in GoHighLevel?"
+  - file: gohighlevel-stop-workflow-test-steps
+    kind: flow
+    title: How to check that a workflow stop works
+    steps: [Run a control test first, Test each stop route, Read Enrollment History, Confirm who removed the contact]
+    alt: Four steps to test that a GoHighLevel workflow stops when a lead replies, books or pays
+    caption: Enrollment History shows whether a contact completed the workflow or was removed, and by which workflow.
+    before: "## How do I test Stop on Response without messaging a real lead?"
+  - file: gohighlevel-stop-workflow-key-takeaways
+    kind: takeaways
+    title: Stopping GoHighLevel workflows, in four points
+    items: [Stop on Response for replies to this workflow, "Goal Event for booking, paying or a form", Remove from Workflow for other workflows, Check Enrollment History after testing]
+    alt: Four key takeaways for stopping a GoHighLevel workflow when a lead replies, books or pays
+    caption: Pick the stop that matches the event, then test it.
+    before: "## Resources and tools"
+
+gohighlevel-for-med-spas:
+  - file: gohighlevel-med-spa-setup-steps
+    kind: flow
+    title: Setting up GoHighLevel for a med spa
+    steps: [Pipeline for the real sales journey, Service Calendars for consultations and treatments, Short booking form, Confirmation and reminder workflows, Pipeline linked to bookings, End-to-end test]
+    alt: Six steps to set up GoHighLevel for a med spa, from pipeline to end-to-end test
+    caption: Test the whole journey before ads send traffic.
+    before: "## What should GoHighLevel handle for a med spa?"
+  - file: gohighlevel-med-spa-crm-vs-clinical-system
+    kind: compare
+    title: What belongs in GoHighLevel and what doesn't
+    columns:
+      - head: GoHighLevel
+        items: ["Website, social and ad enquiries", Consultation booking and reminders, Front-desk tasks and follow-up]
+      - head: Clinical system
+        items: [Medical history, Clinical assessments, Treatment records]
+    alt: Comparison of what a med spa keeps in GoHighLevel versus its clinical system
+    caption: Marketing needs to know a consultation was booked, not the clinical file.
+    before: "## 1. Build a pipeline around the med spa's real sales journey"
+  - file: gohighlevel-med-spa-key-takeaways
+    kind: takeaways
+    title: GoHighLevel for med spas, in four points
+    items: ["Use GoHighLevel for marketing and booking", Separate calendars for consultations and treatments, A short form without clinical details, Two triggers for bookings and status changes]
+    alt: Four key takeaways for setting up GoHighLevel for a med spa
+    caption: Keep clinical records in the clinical system.
+    before: "## Resources and tools"
+
+gohighlevel-dashboard:
+  - file: gohighlevel-sales-dashboard-five-widgets
+    kind: flow
+    title: Five widgets for a GoHighLevel sales dashboard
+    steps: [New project opportunities, New projects still open, New projects now won, Projects won in period, Fees won in period]
+    alt: Five GoHighLevel dashboard widgets for one sales pipeline
+    caption: Start with one pipeline and five widgets you can check against individual deals.
+    before: "## How do I create a custom dashboard in GoHighLevel?"
+  - file: gohighlevel-created-on-vs-status-change
+    kind: compare
+    title: Two date rules, two different totals
+    columns:
+      - head: Created On
+        items: [Follows a group of new opportunities, Shows how much new intake converted]
+      - head: Status Change
+        items: [Shows wins in the selected period, Use it to inspect recent wins]
+    alt: Comparison of the Created On and Status Change date properties in GoHighLevel dashboards
+    caption: The same deals can produce different totals depending on the date property.
+    before: "## Why do two GoHighLevel reports show different sales totals?"
+  - file: gohighlevel-dashboard-key-takeaways
+    kind: takeaways
+    title: GoHighLevel dashboards, in three points
+    items: [Start with one pipeline and five widgets, Created On for intake and Status Change for wins, Keep a dated record of figures you share]
+    alt: Three key takeaways for building a GoHighLevel sales dashboard
+    caption: A reopened deal can change a past total.
+    before: "## Resources and tools"
+
+free-portfolio-hosting-vercel:
+  - file: free-portfolio-hosting-what-you-pay-for
+    kind: compare
+    title: What's free and what you pay for
+    columns:
+      - head: Free on Vercel Hobby
+        items: [Deployment and test link, HTTPS certificate, For eligible personal projects]
+      - head: You pay for
+        items: [Domain registration and renewals, A branded inbox, Any template licence]
+    alt: Comparison of what is free on Vercel Hobby and what a portfolio owner still pays for
+    caption: Hosting can cost $0. The domain and email are separate costs.
+    before: "## Can I use Vercel Hobby for a professional portfolio?"
+  - file: publish-portfolio-on-vercel-steps
+    kind: flow
+    title: Publishing a static portfolio on Vercel
+    steps: [Check the folder, Put the files in GitHub, Import the repository into Vercel, Practise one small update, Add your domain, Change DNS records, Test HTTPS and the redirect]
+    alt: Seven steps to publish a static portfolio on Vercel with a custom domain
+    caption: Test the free deployment address before you connect the domain.
+    before: "## How do I publish a static portfolio on Vercel?"
+  - file: free-portfolio-hosting-key-takeaways
+    kind: takeaways
+    title: Free portfolio hosting, in three points
+    items: [Vercel hosting can cost $0 for an eligible portfolio, Compare a domain's first year and two renewals, Test the free deployment address first]
+    alt: Three key takeaways for hosting a portfolio for free on Vercel with your own domain
+    caption: Check your project qualifies for the Hobby plan.
+    before: "## Resources and tools"
+
+ghl-experts-in-bangladesh:
+  - file: ghl-experts-bangladesh-specialisms
+    kind: compare
+    title: GHL specialists in Bangladesh, by focus
+    columns:
+      - head: CRM implementation
+        items: ["Fields, pipelines and forms", Trace a form entry to its owner]
+      - head: Marketing and strategy
+        items: [Product marketing, When a trial user is ready for sales]
+      - head: Pipeline management
+        items: [Campaigns into the pipeline, How a campaign becomes a deal]
+    alt: GoHighLevel specialists in Bangladesh grouped by focus, with a demonstration to request for each
+    caption: Match the specialist's focus to the work your business needs.
+    before: "## How were the specialists in this shortlist chosen?"
+  - file: hiring-a-ghl-expert-steps
+    kind: flow
+    title: How to choose a GoHighLevel expert
+    steps: [Write a short brief, Shortlist by relevant projects, Give two candidates the same paid task, Compare the work with a scorecard, Agree what you receive at handover]
+    alt: Five steps to choose and hire a GoHighLevel expert
+    caption: A small paid task shows more than a marketplace review.
+    before: "## How much should you budget for a GHL expert in Bangladesh?"
+  - file: ghl-experts-bangladesh-key-takeaways
+    kind: takeaways
+    title: Hiring a GHL expert, in three points
+    items: [Compare by project experience and scope, Separate documented projects from advertised services, Test two candidates with the same small task]
+    alt: Three key takeaways for hiring a GoHighLevel expert in Bangladesh
+    caption: Verify experience before you hire.
+    before: "## Resources and tools"
+
+gohighlevel-lead-nurturing-workflow:
+  - file: gohighlevel-four-nurture-workflows
+    kind: flow
+    title: Four GoHighLevel workflows for lead nurturing
+    steps: [Speed to lead, Not booked, Reply router, Long-term nurture]
+    alt: The four GoHighLevel lead nurturing workflows in order, from speed to lead to long-term nurture
+    caption: Each workflow has one job and one clear exit. A separate opt-out workflow stops everything.
+    before: "## What is a lead nurturing workflow in GoHighLevel?"
+  - file: gohighlevel-nurture-settings
+    kind: compare
+    title: Three settings that decide nurture behaviour
+    columns:
+      - head: Stop on Response
+        items: [Ends the workflow on a reply, Only to this workflow's messages]
+      - head: Goal Event
+        items: [Pulls the contact out on booking, One per workflow]
+      - head: Time Window
+        items: ["Holds texts and emails until open hours", Tags and stages still run]
+    alt: Comparison of Stop on Response, Goal Event and Time Window settings in GoHighLevel nurture workflows
+    caption: Set these three before writing a single message.
+    before: "## How do you build the lead nurturing workflows step by step?"
+  - file: gohighlevel-lead-nurturing-key-takeaways
+    kind: takeaways
+    title: GoHighLevel lead nurturing, in four points
+    items: [Four small workflows instead of one long one, "Stop on Response, a Goal Event and a Time Window", "One active nurture per lead; stop on opt-out", Test every exit with a fake lead]
+    alt: Four key takeaways for building GoHighLevel lead nurturing workflows
+    caption: Test the reply, booking, STOP, duplicate and after-hours cases before launch.
+    before: "## Resources and tools"
+
+gohighlevel-missed-call-text-back:
+  - file: gohighlevel-missed-call-text-back-setup-steps
+    kind: flow
+    title: Setting up missed call text back in GoHighLevel
+    steps: [Open the voice settings, Set a 10 to 20 second timeout, Enable and write the message, Send a test and save, Ring the number for real]
+    alt: Five steps to set up missed call text back in GoHighLevel
+    caption: Settings, Phone System, Voice, Voicemail & Missed Call Text Back.
+    before: "## How do you set up missed call text back in GoHighLevel?"
+  - file: gohighlevel-missed-call-setting-vs-workflow
+    kind: compare
+    title: Built-in setting or Call Details workflow?
+    columns:
+      - head: Built-in setting
+        items: [Set up in minutes, Texts on every missed call, One message day and night]
+      - head: Call Details workflow
+        items: [One text per caller, After-hours wording, "Tasks, alerts and pipeline updates"]
+    alt: Comparison of the built-in missed call text back setting and a Call Details workflow in GoHighLevel
+    caption: Never run both, or callers get two texts.
+    before: "## Should you use the built-in setting or a workflow?"
+  - file: gohighlevel-missed-call-text-back-key-takeaways
+    kind: takeaways
+    title: Missed call text back, in four points
+    items: [Set a 10 to 20 second ring timeout, Turn on Call Connect when calls forward, "Use the setting or a workflow, never both", Keep the text to one 160-character segment]
+    alt: Four key takeaways for GoHighLevel missed call text back
+    caption: Make sure a number in the sub-account is registered for SMS.
+    before: "## Resources and tools"

@@ -78,6 +78,8 @@ Use this table to choose two people to speak to. The third column tells you what
 | 9 | [Nazmul H.](https://www.upwork.com/freelancers/~01b2b4cd2f552bf096) | Voice AI and GHL services offered | Hand a call to a person with context |
 | 10 | [Irfan K.](https://www.upwork.com/freelancers/landingpagecroexpert) | GHL landing page and conversion services | Complete a mobile booking from an advert |
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/ghl-experts-bangladesh-specialisms.webp" alt="GoHighLevel specialists in Bangladesh grouped by focus, with a demonstration to request for each" title="GHL specialists in Bangladesh, by focus" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Match the specialist's focus to the work your business needs.</figcaption></figure>
+
 ## How were the specialists in this shortlist chosen?
 
 I reviewed public portfolios, agency biographies and marketplace profiles for this December 2026 edition. I looked for a Bangladesh connection, a specific type of work and enough information to design a sensible interview exercise. Where a marketplace uses initials, I’ve kept its display name.
@@ -253,6 +255,8 @@ For example, marks of 5, 4, 3, 4 and 5 give a total of 84. That score might just
 
 Treat a missing essential requirement separately. If your business depends on a person answering transferred calls, a high overall score cannot compensate for a demonstration that ends before the call reaches that person.
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/hiring-a-ghl-expert-steps.webp" alt="Five steps to choose and hire a GoHighLevel expert" title="How to choose a GoHighLevel expert" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">A small paid task shows more than a marketplace review.</figcaption></figure>
+
 ## How much should you budget for a GHL expert in Bangladesh?
 
 The profiles cover different kinds of work, and I could not establish a representative national rate from them. I would start with a fixed list of deliverables and compare the cost of the same completed project.
@@ -285,6 +289,8 @@ Before closing the project, I would collect five items.
 If reporting is part of the engagement, ask for a definition of each number on the dashboard. My [GoHighLevel dashboard guide](https://www.rashedrahman.com/blog/gohighlevel-dashboard) explains how I would check the relationship between the records a team enters and the results a manager sees.
 
 If you want a reference for what a finished build should include before you interview anyone, use my [GoHighLevel CRM setup checklist](/blog/gohighlevel-crm-setup-checklist).
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/ghl-experts-bangladesh-key-takeaways.webp" alt="Three key takeaways for hiring a GoHighLevel expert in Bangladesh" title="Hiring a GHL expert, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Verify experience before you hire.</figcaption></figure>
 
 ## Resources and tools
 
