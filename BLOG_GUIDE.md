@@ -47,8 +47,8 @@ Adapt the structure to the topic while maintaining comprehensive coverage:
 
 ## 4. Article Length and Depth
 
-* Every full-length article must contain at least 2,000 words.
-* Target 2,000 to 2,500 words, expanding when the topic requires it.
+* Every full-length article must contain at least 3,000 words.
+* Target 3,000 to 3,500 words, expanding when the topic requires it.
 * Cover the subject thoroughly without unnecessary repetition.
 * Include meaningful technical details, workflow examples, and strategic insights.
 * Word count applies to the article body, excluding metadata and references.
@@ -156,7 +156,7 @@ Every article must include:
 | Keyword research | Volume, KD, intent |
 | Competitor research | Top results and content gaps |
 | SEO metadata | Title, description, slug |
-| Article | 2,000+ words, publication-ready |
+| Article | 3,000+ words, publication-ready |
 | Table | At least one useful table |
 | FAQs | Five questions with answers |
 | Internal links | Exact URLs and anchor text |
@@ -180,7 +180,7 @@ Every article must include:
 
 Before delivering the article, verify that:
 
-* The article meets the 2,000-word minimum.
+* The article meets the 3,000-word minimum.
 * Search intent is satisfied.
 * Facts, statistics, and technical details are accurate.
 * Keywords are naturally integrated.
@@ -282,7 +282,7 @@ Generate with `python3 tools/make_linkedin.py <slug> <out_dir>`. It writes `<slu
 
 1. `pip install --break-system-packages markdown pyyaml` if needed.
 2. Complete and save the keyword comparison, content-gap brief and `seo_research` front-matter record before drafting. Do not draft or publish without real search-volume and KD data from a named provider.
-3. Write the post to `_posts/`. Set `date` to the current Asia/Dhaka time (it must not be in the future, or the post will be held back). Verify the article body meets the 2,000-word minimum in section 4 of the master prompt.
+3. Write the post to `_posts/`. Set `date` to the current Asia/Dhaka time (it must not be in the future, or the post will be held back). Verify the article body meets the 3,000-word minimum in section 4 of the master prompt.
 4. Run `python3 tools/build_blog.py`. Fix any error it prints and run it again.
 5. Check that `blog/<slug>.html` exists and that the new post is listed in `blog/index.html`, `blog/rss.xml`, `sitemap.xml` and `llms.txt`. Check the tables, any inline HTML, source links, mobile layout and keyboard access on the generated HTML page.
 6. Commit only the changed website files to GitHub: the new `_posts/` file, everything in `blog/`, `sitemap.xml` and `llms.txt`. Preserve folder paths such as `blog/img/`.
