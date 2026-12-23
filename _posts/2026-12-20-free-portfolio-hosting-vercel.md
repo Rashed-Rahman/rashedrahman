@@ -1,18 +1,13 @@
 ---
 title: How I Host My Portfolio on Vercel for Free With My Own Domain
-seo_title: Free Portfolio Hosting on Vercel | Rashed Rahman
+seo_title: "Free Portfolio Hosting on Vercel With Your Domain | Rashed Rahman"
 cover_title: How I Host My Portfolio for $0 on Vercel
 description: Set up free portfolio hosting on Vercel with your own domain. Compare renewal costs, connect GitHub, configure DNS and test your site on mobile.
 slug: free-portfolio-hosting-vercel
 date: '2026-12-20T13:38:00+06:00'
 updated: 2026-12-21T13:45:00+06:00
 category: Case Studies
-keywords:
-- free portfolio hosting
-- Vercel custom domain
-- free hosting with custom domain
-- Vercel Hobby plan
-- personal portfolio website
+keywords: [free portfolio hosting, Vercel custom domain, free hosting with custom domain, Vercel Hobby plan]
 seo_research:
   primary_keyword: free portfolio hosting
   market: United States
@@ -65,8 +60,6 @@ faq:
   a: You can link to a public PDF from a short homepage. I would put a short summary and contact link in HTML as well, so someone on a phone can decide whether to open the document.
 - q: Can I keep my existing professional email?
   a: Usually, yes, if the mailbox service stays active and its DNS records remain correct. Check whether cancelling an old hosting package would also cancel the mailbox before you make the switch.
-- q: What if I decide to start freelancing later?
-  a: Review the purpose of the site before adding service prices, quote requests or monetised links. If you move to a host that supports commercial use, you can keep the same domain and point it to the new site.
 ---
 **You can host a personal portfolio for free with your own domain on [Vercel’s Hobby plan](https://vercel.com/docs/plans/hobby), if the project is eligible, and pay only to register and renew the domain name.** I pay $0 for hosting [www.rashedrahman.com](https://www.rashedrahman.com/) on Vercel. You can use your own domain with [Vercel’s free Hobby plan](https://vercel.com/docs/plans/hobby) for an eligible personal portfolio, while paying separately to register and renew the name.
 
@@ -96,6 +89,8 @@ A fourth job often gets bundled into the same checkout. If you want an inbox at 
 Sources for the hosting features are Vercel’s [domain setup instructions](https://vercel.com/docs/domains/working-with-domains/add-a-domain) and [certificate guidance](https://vercel.com/docs/domains/set-up-custom-domain). For a domain, compare the exact registration term and renewal figure at checkout.
 
 If the name matters to you, register it as soon as you are comfortable with the renewal cost. If you are still choosing between names, you can finish the website first. Vercel gives a deployment its own address ending in `vercel.app`, so you can open a working version on your phone before spending anything on a name.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/free-portfolio-hosting-what-you-pay-for.webp" alt="Comparison of what is free on Vercel Hobby and what a portfolio owner still pays for" title="What's free and what you pay for" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Hosting can cost $0. The domain and email are separate costs.</figcaption></figure>
 
 ## Can I use Vercel Hobby for a professional portfolio?
 
@@ -199,6 +194,8 @@ If you would rather work with an AI assistant, give it a narrow brief. Paste in 
 Read every sentence it returns. Check that the email address is yours, the CV filename matches the file on disk and the portfolio still makes sense with images turned off. If it invents a result or uses a stock project, remove it before uploading anything.
 
 If a friend builds the page, ask for the editable files and a short demonstration of how to change the introduction and replace the CV. Make sure you control the accounts that hold the code and the domain. A free hosting plan is much less useful if every small correction requires finding the person who built the site.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/publish-portfolio-on-vercel-steps.webp" alt="Seven steps to publish a static portfolio on Vercel with a custom domain" title="Publishing a static portfolio on Vercel" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Test the free deployment address before you connect the domain.</figcaption></figure>
 
 ## How do I publish a static portfolio on Vercel?
 
@@ -305,11 +302,15 @@ Use this checklist in a signed-out browser. The ticks are for this visit only.
 
 For a final review, send the URL to someone outside your profession. Ask them to tell you what you do, which example they remember and how they would contact you. Resist the urge to guide them through the page. If they remember the background colour but cannot describe your contribution, edit the first project before spending more time on the design.
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/free-portfolio-hosting-key-takeaways.webp" alt="Three key takeaways for hosting a portfolio for free on Vercel with your own domain" title="Free portfolio hosting, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Check your project qualifies for the Hobby plan.</figcaption></figure>
+
 ## Resources and tools
 
 I would keep [GitHub’s file instructions](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository), the [Vercel domain guide](https://vercel.com/docs/domains/set-up-custom-domain) and the [Hobby plan limits](https://vercel.com/docs/plans/hobby) handy during setup.
 
 Once the portfolio is live, my guide to [getting a business mentioned in ChatGPT, Perplexity and Google AI Overviews](/blog/get-business-in-ai-search) covers the checks that help people and AI search tools find it.
+
+Related guides: [the GoHighLevel CRM setup checklist](/blog/gohighlevel-crm-setup-checklist) for capturing the enquiries your portfolio brings in, and [how to rank in the Google Map Pack](/blog/rank-in-google-map-pack) if you also serve local clients.
 
 ## The bottom line
 
@@ -327,6 +328,6 @@ If you have a question about the way I present my own work, you can [contact me 
 
 <script>
 
-(()=>{const q=document.getElementById('quotes'),get=id=>document.getElementById(id),money=n=>'$'+(n/100).toFixed(2);function update(){let v=Array.from(q.querySelectorAll('input'),i=>Math.round(i.valueAsNumber*100));let x=v[0]+2*v[1],y=v[2]+2*v[3],ok=q.checkValidity()&&Number.isSafeInteger(x)&&Number.isSafeInteger(y);for(let [id,z] of [['a',x],['b',y]]){get(id).style.width=(ok?100*z/Math.max(x,y,1):0)+'%';get('t'+id).textContent=id.toUpperCase()+' · '+(ok?money(z):'—')}get('diff').textContent=!ok?'Enter four valid amounts of zero or more.':x===y?'Both offers cost the same.':'Offer '+(x<y?'A':'B')+' saves '+money(Math.abs(x-y))+' over three years.'}q.oninput=update;q.onreset=()=>setTimeout(update,0);q.onsubmit=e=>e.preventDefault();update()})()
+(()=>{const q=document.getElementById('quotes'),get=id=>document.getElementById(id),money=n=>'$'+(n/100).toFixed(2);function update(){let v=Array.from(q.querySelectorAll('input'),i=>Math.round(i.valueAsNumber*100));let x=v[0]+2*v[1],y=v[2]+2*v[3],ok=q.checkValidity()&&Number.isSafeInteger(x)&&Number.isSafeInteger(y);for(let [id,z] of [['a',x],['b',y]]){get(id).style.width=(ok?100*z/Math.max(x,y,1):0)+'%';get('t'+id).textContent=id.toUpperCase()+' · '+(ok?money(z):'n/a')}get('diff').textContent=!ok?'Enter four valid amounts of zero or more.':x===y?'Both offers cost the same.':'Offer '+(x<y?'A':'B')+' saves '+money(Math.abs(x-y))+' over three years.'}q.oninput=update;q.onreset=()=>setTimeout(update,0);q.onsubmit=e=>e.preventDefault();update()})()
 
 </script>

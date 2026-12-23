@@ -1,12 +1,12 @@
 ---
 title: "GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through"
-seo_title: "GoHighLevel CRM Setup Checklist | Rashed Rahman"
+seo_title: "GoHighLevel CRM Setup Checklist, Step by Step | Rashed Rahman"
 description: "A GoHighLevel CRM setup checklist for fields, pipelines, forms, lead sources, email templates and workflow testing, based on a real 58-field build."
 slug: gohighlevel-crm-setup-checklist
 date: 2026-12-10T16:45:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "CRM & Automation"
-keywords: [GoHighLevel setup, GoHighLevel CRM, GHL checklist, CRM setup for small business, lead management]
+keywords: [GoHighLevel setup, GoHighLevel CRM, GHL checklist, CRM setup for small business]
 linkedin: |
   Most broken GoHighLevel workflows were never really broken. They were built before the thing they depend on existed.
 
@@ -33,8 +33,6 @@ faq:
     a: Audit the account, create custom fields, build pipeline stages, create forms, connect lead sources, write email templates and set user roles. Verify each of those, then build workflows one at a time and test a full enquiry before launch.
   - q: "How long does a GoHighLevel CRM setup take?"
     a: "Estimate the work by counting distinct forms, mappings and handovers. Time the first complete route, then plan separate tests for every remaining source and exception."
-  - q: "What should I set up first in GoHighLevel?"
-    a: "Start with custom fields. Pipelines, forms, email templates and workflows all reference fields, so building them first prevents 'field not found' errors later."
   - q: "Can GoHighLevel capture leads from Facebook and Google Ads?"
     a: "Check the integration for each form and map its fields. Test the separate step that creates the opportunity in your intended pipeline."
   - q: "Do I need a developer to set up GoHighLevel?"
@@ -73,6 +71,8 @@ Almost everything in GoHighLevel depends on something else. A workflow updates a
 Before configuring a workflow, I write down the exact field, stage and message each step needs. Here is the rule I use:
 
 > Build what other things depend on first, and check it before moving on.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-crm-build-order.webp" alt="The ten-step GoHighLevel CRM build order, from account audit to workflows and launch" title="GoHighLevel CRM build order" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Build each part after the parts it depends on. Workflows come last.</figcaption></figure>
 
 ## How do you set up GoHighLevel step by step?
 
@@ -138,6 +138,8 @@ Now build your automations: lead follow-ups, stage changes, reminders and notifi
 ### 10. Go live and keep checking
 
 Before launch, run a full test from a real lead source all the way through the pipeline. After launch, check new contacts daily for the first week to catch anything that isn't mapping correctly.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-contact-vs-opportunity-fields.webp" alt="Comparison of details stored on a GoHighLevel contact versus an opportunity" title="Contact or opportunity? Where each detail belongs" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">One contact can have several opportunities. A field's object can't be switched after it's created.</figcaption></figure>
 
 ## Which details belong on the contact and which belong on the opportunity?
 
@@ -263,6 +265,8 @@ I use a short note with four parts. Name the project, summarise the request, rec
 When the lead returns, ask them to find all commitments made in their absence. Agree who takes the project back and how the covering colleague learns that the handover is complete. Without that last step, two thoughtful employees can both send an answer and leave the customer wondering which promise to trust.
 
 For a larger account, repeat the exercise for each source that creates a different assignment. A web enquiry may go to reception while a partner referral goes straight to a named project lead. Record the fallback for each route in the same field dictionary so a new colleague can find it without reading an entire automation.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-crm-setup-key-takeaways.webp" alt="Three key takeaways for setting up a GoHighLevel CRM" title="GoHighLevel CRM setup, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">The order and checks that stop leads slipping through.</figcaption></figure>
 
 ## Resources and tools
 

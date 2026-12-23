@@ -6,7 +6,7 @@ slug: good-email-open-rate
 date: 2026-12-11T10:15:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "Email Marketing"
-keywords: [good email open rate, email marketing benchmarks 2026, email click rate, click-to-open rate, Apple Mail Privacy Protection]
+keywords: [good email open rate, email marketing benchmarks 2026, email click rate, click-to-open rate]
 linkedin: |
   If your email open rate looks great, there's a good chance some of those "opens" never happened.
 
@@ -55,6 +55,8 @@ Two things stand out. First, the spread is wide: Bloomreach found industry media
 
 So don't chase a single "good" number. Compare yourself with your own industry and, more usefully, with your own past campaigns.
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/email-open-rate-benchmarks-by-source.webp" alt="Email open and click rate benchmarks from MailerLite, Bloomreach and ActiveCampaign" title="Email open rate benchmarks by source" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Figures as published by each provider. Methods and periods differ, so compare with care.</figcaption></figure>
+
 ## Why are email open rates unreliable?
 
 Open tracking works by hiding a tiny invisible image in each email. When the recipient's email app loads that image, the platform records an open.
@@ -84,6 +86,8 @@ Bookings, orders, form submissions, reviews or replies: whatever the email was m
 ### 4. Unsubscribe and spam complaint rates
 
 These tell you whether you're sending the right message to the right people, and they protect your ability to reach the inbox at all.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/email-metrics-to-judge-campaigns.webp" alt="Four email metrics to judge campaigns by instead of open rate" title="Email metrics to judge a campaign by" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Open rates are inflated by Apple Mail Privacy Protection. These four tell you more.</figcaption></figure>
 
 ## How do real campaigns compare with the benchmarks?
 
@@ -257,6 +261,8 @@ Send the finished message to a colleague outside the campaign team. Ask them to 
 If the answer lands in an unmonitored mailbox, the campaign can appear quiet while customers are waiting for help. Fix the reply route and check the original inbox for missed messages before sending another reminder. I would also confirm that an employee covering leave can find the conversation without needing the original sender’s password.
 
 For the final report, record whether a reply arrived in time to affect the decision. A confirmation received after production has been assigned still deserves a response, but it could no longer help the studio plan that month’s work. Set the reporting deadline to match the business decision and keep late responses visible in a separate note.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/email-open-rate-key-takeaways.webp" alt="Four key takeaways about email open rates and better metrics in 2026" title="Email open rates in 2026, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Use your own comparable campaigns to set a working target.</figcaption></figure>
 
 ## Resources and tools
 

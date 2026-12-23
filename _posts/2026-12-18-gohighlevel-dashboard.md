@@ -1,12 +1,12 @@
 ---
 title: "How to Build a GoHighLevel Dashboard That Explains Your Wins"
-seo_title: "GoHighLevel Dashboard Setup for Sales | Rashed Rahman"
+seo_title: "How to Build a GoHighLevel Sales Dashboard | Rashed Rahman"
 description: "Build a GoHighLevel dashboard with five sales widgets. Test your date filters, check won deal values and explain why two reports show different totals."
 slug: gohighlevel-dashboard
 date: 2026-12-18T12:24:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "GHL Reporting"
-keywords: [gohighlevel dashboard, ghl dashboard, gohighlevel reporting, ghl reporting, gohighlevel custom dashboard, gohighlevel dashboard widgets]
+keywords: [gohighlevel dashboard, ghl dashboard, gohighlevel reporting, ghl reporting]
 seo_research:
   provider: "OpenSEO"
   market: "United States"
@@ -32,8 +32,6 @@ faq:
     a: "That widget adds the monetary values on won opportunities. Check payments separately, particularly when buyers pay deposits or instalments."
   - q: "Why do two users see different dashboard totals?"
     a: "Compare their saved date ranges and filters first. Then look for a For You widget and check whether both people should have access to the same records."
-  - q: "How can I keep a reliable monthly sales history?"
-    a: "Keep a dated summary of the totals, record IDs and reporting rules at close. When a deal changes later, record the adjustment alongside the original figure."
 linkedin: |
   In GoHighLevel, the date field you choose for Won Opportunities determines which deals count towards a monthly total.
 
@@ -89,6 +87,8 @@ Read the last two together. They show the count and value of opportunities curre
 
 One number I deliberately leave off this first screen is the value of every open deal. The second tile only covers open opportunities created in the selected period. A large project from three months ago could still need a phone call. Give the sales team a separate backlog review with dates wide enough to include those older records.
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-sales-dashboard-five-widgets.webp" alt="Five GoHighLevel dashboard widgets for one sales pipeline" title="Five widgets for a GoHighLevel sales dashboard" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Start with one pipeline and five widgets you can check against individual deals.</figcaption></figure>
+
 ## How do I create a custom dashboard in GoHighLevel?
 
 ### 1. Create a private working copy
@@ -142,6 +142,8 @@ The [June 2026 opportunity catalogue](https://help.gohighlevel.com/support/solut
 The three to look for are **Won Opportunities This Month (For You)**, **Won Opportunities Value This Month** and **Won Opportunities Value This Month (For You)**. HighLevel says they default to This Month unless modified in Configure. Two also restrict results to the logged-in user by default.
 
 Imagine presenting November figures in December. You change the dashboard dates, the new opportunity count updates and the won value stays exactly where it was. Before asking anyone to rebuild the pipeline, inspect the preset behind the value. A title someone edited six months ago may give you very little clue about its original settings.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-created-on-vs-status-change.webp" alt="Comparison of the Created On and Status Change date properties in GoHighLevel dashboards" title="Two date rules, two different totals" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">The same deals can produce different totals depending on the date property.</figcaption></figure>
 
 ## Why do two GoHighLevel reports show different sales totals?
 
@@ -276,12 +278,16 @@ For a repeatable weekly check, I keep this list beside the report.
 
 When a deal reopens, add a dated correction below the original summary. For the bakery I would write, “5 January. Project A reopened for a scope revision. The live December won value is now $4,500. The original review included its $4,000 fee.” That short note saves the next person from reconstructing the difference during a client call.
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/gohighlevel-dashboard-key-takeaways.webp" alt="Three key takeaways for building a GoHighLevel sales dashboard" title="GoHighLevel dashboards, in three points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">A reopened deal can change a past total.</figcaption></figure>
+
 ## Resources and tools
 
 - [HighLevel’s opportunity widget reference](https://help.gohighlevel.com/support/solutions/articles/155000008109-opportunities-widgets-in-dashboards-reports) is the page I keep open when checking default filters, chart types and date behaviour.
 - [Marketecs’ dashboard walkthrough](https://www.marketecs.com/gohighlevel-dashboards-kpi-reports/) includes video timestamps for readers who prefer to follow the build on screen.
 - [GHL.Support’s guide to reading widgets](https://ghl.support/blog/gohighlevel-dashboard-widgets-numbers-filters-explained/) covers the wider dashboard when you need to investigate more than opportunities.
 - [Pivot2Thrive’s planning guide](https://pivot2thrive.com.au/post/gohighlevel-custom-dashboards-reporting-guide) helps you choose which figures belong in a separate owner or team view.
+
+Related guides: [how to stop a GoHighLevel workflow when a lead replies](/blog/stop-gohighlevel-workflow-when-lead-replies) and [GoHighLevel lead nurturing workflows](/blog/gohighlevel-lead-nurturing-workflow), which feed the pipeline stages this dashboard reports on.
 
 ## The bottom line
 

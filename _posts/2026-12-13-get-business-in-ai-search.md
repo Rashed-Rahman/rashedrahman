@@ -6,7 +6,7 @@ slug: get-business-in-ai-search
 date: 2026-12-13T21:40:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "SEO & AI Search"
-keywords: [generative engine optimisation, GEO for small business, appear in ChatGPT search, AI Overviews SEO, AI search optimisation]
+keywords: [generative engine optimisation, GEO for small business, appear in ChatGPT search, AI Overviews SEO]
 linkedin: |
   There's a lot of advice about "optimising for AI search". Google's own guidance is much simpler than most of it.
 
@@ -28,8 +28,6 @@ faq:
     a: 'Make sure each system can reach your pages: allow OAI-SearchBot for ChatGPT search and PerplexityBot for Perplexity, and check Google indexing, snippet eligibility and your Search generative AI setting. Then publish clear, verifiable answers to the questions customers ask.'
   - q: "What is generative engine optimisation (GEO)?"
     a: "GEO is the practice of making your content easy for AI search tools such as ChatGPT, Perplexity and Google AI Overviews to find, understand and cite. In practice it builds on normal SEO: crawlable pages, clear answers and trustworthy, original content."
-  - q: "How do I get my website to appear in ChatGPT?"
-    a: "Make sure your robots.txt doesn't block OAI-SearchBot, OpenAI's search crawler, and that your hosting or firewall allows it. Then publish clear, useful pages that answer the questions your customers ask."
   - q: "Do I need an llms.txt file?"
     a: "Not for Google. Google's AI optimisation guide says you don't need llms.txt or other special AI files to appear in its generative AI features. Having one won't hurt, but don't pay for it as a visibility tactic."
   - q: "Does blocking GPTBot stop my site appearing in ChatGPT search?"
@@ -49,6 +47,8 @@ There's a lot of noise about "GEO" right now, so here's what the platforms thems
 | Google AI Overviews and AI Mode | Googlebot, indexing, snippet eligibility, Search generative AI setting | No extra requirements beyond normal SEO |
 | ChatGPT search | OAI-SearchBot | Must be allowed to appear in search answers |
 | Perplexity | PerplexityBot | Used to surface and link websites in results |
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/ai-search-crawlers-to-allow.webp" alt="Crawlers and settings to check for Google AI Overviews, ChatGPT search and Perplexity" title="What to check for each AI search tool" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Each AI search tool documents its own crawler or setting. Check all three.</figcaption></figure>
 
 ## How do you appear in Google AI Overviews and AI Mode?
 
@@ -83,6 +83,8 @@ Perplexity works the same way. Its [crawler documentation](https://docs.perplexi
 ### Check the rules for the specific page
 
 Read the existing rules with whoever manages the site. Check the group that applies to each crawler and the path of the page you want found. A blanket allow rule copied into an existing file could undo intentional restrictions. Keep private material behind appropriate access controls.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/geo-tactics-that-dont-work.webp" alt="Comparison of GEO tactics that don't work and what helps a business get cited by AI search" title="GEO tactics Google says you don't need" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Based on Google's AI optimisation guide and the six practices in this article.</figcaption></figure>
 
 ## Which GEO tactics don't work?
 
@@ -249,11 +251,15 @@ Ask for the smallest factual correction that resolves the problem. A directory e
 
 Keep a short record of which source was corrected and when. If the old claim appears again, open the new citation before assuming the first editor ignored you. A second directory may still be distributing the same wording.
 
+<figure style="margin:28px 0"><img src="/blog/img/inline/ai-search-visibility-key-takeaways.webp" alt="Four key takeaways for getting a business mentioned in ChatGPT, Perplexity and Google AI Overviews" title="Getting mentioned in AI search, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Crawl access first, then clear and trustworthy answers.</figcaption></figure>
+
 ## Resources and tools
 
 For eligibility, use [Google’s Search generative AI control](https://support.google.com/webmasters/answer/16908024). For measurement, use the [Generative AI performance report](https://support.google.com/webmasters/answer/16984139). For crawler access, consult [OpenAI](https://developers.openai.com/api/docs/bots) and [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) directly. Google sums up the markup question in its [technical guidance](https://developers.google.com/search/docs/appearance/ai-features).
 
 > Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add.
+
+Related guides: [how to rank in the Google Map Pack](/blog/rank-in-google-map-pack) for local visibility, and [how dentists can get more Google reviews](/blog/dental-practice-google-reviews) for the review signals both search and AI tools read.
 
 ## The bottom line
 

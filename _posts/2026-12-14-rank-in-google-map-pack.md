@@ -6,7 +6,7 @@ slug: rank-in-google-map-pack
 date: 2026-12-14T12:20:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "SEO & AI Search"
-keywords: [rank in Google Map Pack, local 3-pack, Google Business Profile ranking, local SEO checklist, Google Maps ranking factors]
+keywords: [rank in Google Map Pack, local 3-pack, Google Business Profile ranking, local SEO checklist]
 linkedin: |
   You can't move your business closer to every searcher. That's why the rest of your Google Business Profile matters so much.
 
@@ -34,8 +34,6 @@ faq:
     a: "No. Organic local rankings can't be bought. You can pay for ads that appear above or inside local results, but that is advertising, not ranking."
   - q: "Should I add my city or services to my Google Business Profile name?"
     a: "Only if they are part of your real business name, as shown on your signage and website. Google's guidelines say adding unnecessary information to your name isn't permitted and could result in suspension."
-  - q: "Why does my business rank in one street but not the next?"
-    a: "Because distance is one of Google's three local ranking factors. Rankings change depending on where the searcher is, so check your position from several points around your area, not one search from your office."
 ---
 
 **To rank in Google's Map Pack, pick the right primary category, keep your Google Business Profile complete and accurate (especially your hours), earn a steady flow of genuine reviews, and make sure your website and listings back up what your profile says.** Google ranks local results on relevance, distance and prominence. You can't change how far you are from each searcher, so the work goes into the other two.
@@ -53,6 +51,8 @@ Google's help page on [improving your local ranking](https://support.google.com/
 | **Prominence** | How well-known your business is | Yes, over time: reviews, links, articles, directory listings |
 
 Google says prominence draws on information from across the web, such as links, articles and directories, and that review count and score both factor into local ranking. It also says your position in normal web results counts, so standard SEO applies to local search too.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/google-map-pack-ranking-factors.webp" alt="Google's three local ranking factors, relevance, distance and prominence, and which you can change" title="How Google ranks local results" width="1200" height="600" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">You can't move closer to every searcher, so relevance and prominence are where effort goes.</figcaption></figure>
 
 ## What are the top Map Pack ranking factors in 2026?
 
@@ -122,6 +122,8 @@ List your business on the main directories for your country and industry with id
 Because distance matters, there isn't one "ranking". You might be first for searches outside your office and invisible two miles away. Use a grid-based rank tracker, or at least check from several locations, and record a baseline before you change anything.
 
 Track calls, direction requests and website visits from your profile alongside form submissions. Keep each action separate so you can tell where customers stopped.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/google-map-pack-fixes-in-order.webp" alt="Seven fixes in order for ranking in the Google Map Pack, from primary category to rank tracking" title="What to fix first to rank in the Map Pack" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Start with the primary category, which ranked first of 187 factors in the 2026 survey.</figcaption></figure>
 
 ## Can keywords in your business name get your profile suspended?
 
@@ -248,6 +250,8 @@ A useful measure for the owner is how many enquiries fall inside the area the te
 Review the wording on the service page. If a location is served only on particular days, tell customers before they start the booking form. Ask dispatch to record why work was declined using broad categories such as distance, availability or service mismatch. Avoid collecting extra personal information for the map report.
 
 At the next review, compare suitable enquiries against the same location samples. If visibility is steady but fewer people are calling for work the team cannot accept, the revised page may be doing its job. That is a more useful outcome for the mechanic than a wider patch of strong rankings that consumes hours of unpaid travel.
+
+<figure style="margin:28px 0"><img src="/blog/img/inline/google-map-pack-key-takeaways.webp" alt="Four key takeaways for ranking in Google's local Map Pack" title="Ranking in the Map Pack, in four points" width="1200" height="675" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"><figcaption style="font-size:15px;margin-top:8px">Focus on what you can change, and stay within Google's guidelines.</figcaption></figure>
 
 ## Resources and tools
 
