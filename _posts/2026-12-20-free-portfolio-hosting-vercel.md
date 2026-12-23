@@ -1,18 +1,13 @@
 ---
 title: How I Host My Portfolio on Vercel for Free With My Own Domain
-seo_title: Free Portfolio Hosting on Vercel | Rashed Rahman
+seo_title: "Free Portfolio Hosting on Vercel With Your Domain | Rashed Rahman"
 cover_title: How I Host My Portfolio for $0 on Vercel
 description: Set up free portfolio hosting on Vercel with your own domain. Compare renewal costs, connect GitHub, configure DNS and test your site on mobile.
 slug: free-portfolio-hosting-vercel
 date: '2026-12-20T13:38:00+06:00'
 updated: 2026-12-21T13:45:00+06:00
 category: Case Studies
-keywords:
-- free portfolio hosting
-- Vercel custom domain
-- free hosting with custom domain
-- Vercel Hobby plan
-- personal portfolio website
+keywords: [free portfolio hosting, Vercel custom domain, free hosting with custom domain, Vercel Hobby plan]
 seo_research:
   primary_keyword: free portfolio hosting
   market: United States
@@ -65,8 +60,6 @@ faq:
   a: You can link to a public PDF from a short homepage. I would put a short summary and contact link in HTML as well, so someone on a phone can decide whether to open the document.
 - q: Can I keep my existing professional email?
   a: Usually, yes, if the mailbox service stays active and its DNS records remain correct. Check whether cancelling an old hosting package would also cancel the mailbox before you make the switch.
-- q: What if I decide to start freelancing later?
-  a: Review the purpose of the site before adding service prices, quote requests or monetised links. If you move to a host that supports commercial use, you can keep the same domain and point it to the new site.
 ---
 **You can host a personal portfolio for free with your own domain on [Vercel’s Hobby plan](https://vercel.com/docs/plans/hobby), if the project is eligible, and pay only to register and renew the domain name.** I pay $0 for hosting [www.rashedrahman.com](https://www.rashedrahman.com/) on Vercel. You can use your own domain with [Vercel’s free Hobby plan](https://vercel.com/docs/plans/hobby) for an eligible personal portfolio, while paying separately to register and renew the name.
 
@@ -311,6 +304,8 @@ I would keep [GitHub’s file instructions](https://docs.github.com/en/repositor
 
 Once the portfolio is live, my guide to [getting a business mentioned in ChatGPT, Perplexity and Google AI Overviews](/blog/get-business-in-ai-search) covers the checks that help people and AI search tools find it.
 
+Related guides: [the GoHighLevel CRM setup checklist](/blog/gohighlevel-crm-setup-checklist) for capturing the enquiries your portfolio brings in, and [how to rank in the Google Map Pack](/blog/rank-in-google-map-pack) if you also serve local clients.
+
 ## The bottom line
 
 I pay $0 to host my portfolio on Vercel. The part I would copy first is the order of decisions. Pick one piece of work, make it easy to inspect and test it on a phone. Once the page is useful, choose an address you are happy to renew and a hosting plan that fits what the page actually does.
@@ -327,6 +322,6 @@ If you have a question about the way I present my own work, you can [contact me 
 
 <script>
 
-(()=>{const q=document.getElementById('quotes'),get=id=>document.getElementById(id),money=n=>'$'+(n/100).toFixed(2);function update(){let v=Array.from(q.querySelectorAll('input'),i=>Math.round(i.valueAsNumber*100));let x=v[0]+2*v[1],y=v[2]+2*v[3],ok=q.checkValidity()&&Number.isSafeInteger(x)&&Number.isSafeInteger(y);for(let [id,z] of [['a',x],['b',y]]){get(id).style.width=(ok?100*z/Math.max(x,y,1):0)+'%';get('t'+id).textContent=id.toUpperCase()+' · '+(ok?money(z):'—')}get('diff').textContent=!ok?'Enter four valid amounts of zero or more.':x===y?'Both offers cost the same.':'Offer '+(x<y?'A':'B')+' saves '+money(Math.abs(x-y))+' over three years.'}q.oninput=update;q.onreset=()=>setTimeout(update,0);q.onsubmit=e=>e.preventDefault();update()})()
+(()=>{const q=document.getElementById('quotes'),get=id=>document.getElementById(id),money=n=>'$'+(n/100).toFixed(2);function update(){let v=Array.from(q.querySelectorAll('input'),i=>Math.round(i.valueAsNumber*100));let x=v[0]+2*v[1],y=v[2]+2*v[3],ok=q.checkValidity()&&Number.isSafeInteger(x)&&Number.isSafeInteger(y);for(let [id,z] of [['a',x],['b',y]]){get(id).style.width=(ok?100*z/Math.max(x,y,1):0)+'%';get('t'+id).textContent=id.toUpperCase()+' · '+(ok?money(z):'n/a')}get('diff').textContent=!ok?'Enter four valid amounts of zero or more.':x===y?'Both offers cost the same.':'Offer '+(x<y?'A':'B')+' saves '+money(Math.abs(x-y))+' over three years.'}q.oninput=update;q.onreset=()=>setTimeout(update,0);q.onsubmit=e=>e.preventDefault();update()})()
 
 </script>

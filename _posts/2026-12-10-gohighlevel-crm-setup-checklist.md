@@ -1,12 +1,12 @@
 ---
 title: "GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through"
-seo_title: "GoHighLevel CRM Setup Checklist | Rashed Rahman"
+seo_title: "GoHighLevel CRM Setup Checklist, Step by Step | Rashed Rahman"
 description: "A GoHighLevel CRM setup checklist for fields, pipelines, forms, lead sources, email templates and workflow testing, based on a real 58-field build."
 slug: gohighlevel-crm-setup-checklist
 date: 2026-12-10T16:45:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "CRM & Automation"
-keywords: [GoHighLevel setup, GoHighLevel CRM, GHL checklist, CRM setup for small business, lead management]
+keywords: [GoHighLevel setup, GoHighLevel CRM, GHL checklist, CRM setup for small business]
 linkedin: |
   Most broken GoHighLevel workflows were never really broken. They were built before the thing they depend on existed.
 
@@ -33,8 +33,6 @@ faq:
     a: Audit the account, create custom fields, build pipeline stages, create forms, connect lead sources, write email templates and set user roles. Verify each of those, then build workflows one at a time and test a full enquiry before launch.
   - q: "How long does a GoHighLevel CRM setup take?"
     a: "Estimate the work by counting distinct forms, mappings and handovers. Time the first complete route, then plan separate tests for every remaining source and exception."
-  - q: "What should I set up first in GoHighLevel?"
-    a: "Start with custom fields. Pipelines, forms, email templates and workflows all reference fields, so building them first prevents 'field not found' errors later."
   - q: "Can GoHighLevel capture leads from Facebook and Google Ads?"
     a: "Check the integration for each form and map its fields. Test the separate step that creates the opportunity in your intended pipeline."
   - q: "Do I need a developer to set up GoHighLevel?"

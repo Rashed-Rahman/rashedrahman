@@ -6,7 +6,7 @@ slug: gohighlevel-missed-call-text-back
 date: 2026-12-23T14:55:00+06:00
 category: "GHL Lead Generation"
 cover_title: "GoHighLevel missed call text back"
-keywords: [gohighlevel missed call text back, missed call text back gohighlevel, gohighlevel missed call text back pricing, gohighlevel call details trigger, gohighlevel call connect, missed call whatsapp back]
+keywords: [gohighlevel missed call text back, missed call text back gohighlevel, gohighlevel missed call text back pricing, gohighlevel call details trigger]
 seo_research:
   provider: "Semrush Keyword Overview (free account)"
   market: "United States"
@@ -49,10 +49,6 @@ faq:
     a: "HighLevel uses the number the person called if it can send SMS. If not, it tries a number that has messaged the contact successfully before, then your default outbound number, then any other eligible number in the sub-account. That is why number pools and tracking numbers sometimes reply from a different number."
   - q: "How much does missed call text back cost in GoHighLevel?"
     a: "There is no separate fee for the feature. Each text is billed as normal SMS usage: HighLevel's US phone system lists $0.00747 per outbound segment, plus carrier fees, and US local numbers need A2P 10DLC registration, which has one-time and monthly campaign fees."
-  - q: "Can GoHighLevel send a WhatsApp message instead of SMS after a missed call?"
-    a: "Yes, with the separate Missed Call WhatsApp Back setting in the same part of Settings. The contact must be reachable on WhatsApp and you need consent to message them there. The SMS feature itself can't send WhatsApp messages."
-  - q: "Does missed call text back work after hours?"
-    a: "Yes. The built-in setting sends at any time, which is one of its main uses. If you want different wording at night, such as your opening hours or a booking link, use a workflow with an If/Else branch on the time of day."
 ---
 
 **To set up missed call text back in GoHighLevel, open Settings, Phone System, Voice, Voicemail & Missed Call Text Back, tick Enable Missed Call Text Back, write your message and set a 10 to 20 second ring timeout.** That covers the basic reply. Most setups that fail do so because a forwarded call was logged as answered, no number could send SMS, or both the setting and a workflow were switched on.

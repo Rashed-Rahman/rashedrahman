@@ -1,12 +1,12 @@
 ---
 title: "How to Build a GoHighLevel Dashboard That Explains Your Wins"
-seo_title: "GoHighLevel Dashboard Setup for Sales | Rashed Rahman"
+seo_title: "How to Build a GoHighLevel Sales Dashboard | Rashed Rahman"
 description: "Build a GoHighLevel dashboard with five sales widgets. Test your date filters, check won deal values and explain why two reports show different totals."
 slug: gohighlevel-dashboard
 date: 2026-12-18T12:24:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "GHL Reporting"
-keywords: [gohighlevel dashboard, ghl dashboard, gohighlevel reporting, ghl reporting, gohighlevel custom dashboard, gohighlevel dashboard widgets]
+keywords: [gohighlevel dashboard, ghl dashboard, gohighlevel reporting, ghl reporting]
 seo_research:
   provider: "OpenSEO"
   market: "United States"
@@ -32,8 +32,6 @@ faq:
     a: "That widget adds the monetary values on won opportunities. Check payments separately, particularly when buyers pay deposits or instalments."
   - q: "Why do two users see different dashboard totals?"
     a: "Compare their saved date ranges and filters first. Then look for a For You widget and check whether both people should have access to the same records."
-  - q: "How can I keep a reliable monthly sales history?"
-    a: "Keep a dated summary of the totals, record IDs and reporting rules at close. When a deal changes later, record the adjustment alongside the original figure."
 linkedin: |
   In GoHighLevel, the date field you choose for Won Opportunities determines which deals count towards a monthly total.
 
@@ -282,6 +280,8 @@ When a deal reopens, add a dated correction below the original summary. For the 
 - [Marketecs’ dashboard walkthrough](https://www.marketecs.com/gohighlevel-dashboards-kpi-reports/) includes video timestamps for readers who prefer to follow the build on screen.
 - [GHL.Support’s guide to reading widgets](https://ghl.support/blog/gohighlevel-dashboard-widgets-numbers-filters-explained/) covers the wider dashboard when you need to investigate more than opportunities.
 - [Pivot2Thrive’s planning guide](https://pivot2thrive.com.au/post/gohighlevel-custom-dashboards-reporting-guide) helps you choose which figures belong in a separate owner or team view.
+
+Related guides: [how to stop a GoHighLevel workflow when a lead replies](/blog/stop-gohighlevel-workflow-when-lead-replies) and [GoHighLevel lead nurturing workflows](/blog/gohighlevel-lead-nurturing-workflow), which feed the pipeline stages this dashboard reports on.
 
 ## The bottom line
 

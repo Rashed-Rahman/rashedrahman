@@ -6,7 +6,7 @@ slug: good-email-open-rate
 date: 2026-12-11T10:15:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "Email Marketing"
-keywords: [good email open rate, email marketing benchmarks 2026, email click rate, click-to-open rate, Apple Mail Privacy Protection]
+keywords: [good email open rate, email marketing benchmarks 2026, email click rate, click-to-open rate]
 linkedin: |
   If your email open rate looks great, there's a good chance some of those "opens" never happened.
 

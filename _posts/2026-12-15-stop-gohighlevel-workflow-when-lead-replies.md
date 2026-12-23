@@ -1,12 +1,12 @@
 ---
 title: "How to Stop a GoHighLevel Workflow When a Lead Replies, Books or Pays"
-seo_title: "Stop GoHighLevel Workflow on Reply | Rashed Rahman"
+seo_title: "How to Stop a GoHighLevel Workflow on Reply | Rashed Rahman"
 description: "Three ways to stop GoHighLevel follow-ups once a lead replies, books or pays: Stop on Response, Goal Events and Remove from Workflow, and when to use each."
 slug: stop-gohighlevel-workflow-when-lead-replies
 date: 2026-12-15T14:00:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "GHL Workflows"
-keywords: [GoHighLevel stop on response, GoHighLevel goal event, remove from workflow GoHighLevel, stop workflow when lead replies, GHL follow-up automation]
+keywords: [GoHighLevel stop on response, GoHighLevel goal event, remove from workflow GoHighLevel, stop workflow when lead replies]
 linkedin: |
   Nothing says "nobody's watching this account" like a follow-up text that lands after the lead has already booked.
 
@@ -42,8 +42,6 @@ faq:
     a: "One. HighLevel allows a single Goal Event action per workflow, but you can add several criteria inside it."
   - q: "How do I stop follow-ups when a lead books an appointment?"
     a: "Either add a Goal Event with the Appointment Status goal type to the follow-up workflow, or use your booking workflow to run a Remove from Workflow action on the follow-up workflow."
-  - q: "Why did a voicemail stop my workflow?"
-    a: "If you disable voicemail detection on a Call action, HighLevel counts a voicemail as a response, so Stop on Response can end the workflow. Leave detection on if that's a problem."
 ---
 
 **To stop a GoHighLevel workflow when a lead replies, turn on Stop on Response in the workflow's Settings tab.** To stop it when a lead books, pays or fills in a form, add a **Goal Event** to the workflow. To stop it because of something that happens in another workflow, use the **Remove from Workflow** action. Most follow-up sequences need at least two of these.

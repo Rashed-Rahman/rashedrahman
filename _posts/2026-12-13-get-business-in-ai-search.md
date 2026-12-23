@@ -6,7 +6,7 @@ slug: get-business-in-ai-search
 date: 2026-12-13T21:40:00+06:00
 updated: 2026-12-21T13:45:00+06:00
 category: "SEO & AI Search"
-keywords: [generative engine optimisation, GEO for small business, appear in ChatGPT search, AI Overviews SEO, AI search optimisation]
+keywords: [generative engine optimisation, GEO for small business, appear in ChatGPT search, AI Overviews SEO]
 linkedin: |
   There's a lot of advice about "optimising for AI search". Google's own guidance is much simpler than most of it.
 
@@ -28,8 +28,6 @@ faq:
     a: 'Make sure each system can reach your pages: allow OAI-SearchBot for ChatGPT search and PerplexityBot for Perplexity, and check Google indexing, snippet eligibility and your Search generative AI setting. Then publish clear, verifiable answers to the questions customers ask.'
   - q: "What is generative engine optimisation (GEO)?"
     a: "GEO is the practice of making your content easy for AI search tools such as ChatGPT, Perplexity and Google AI Overviews to find, understand and cite. In practice it builds on normal SEO: crawlable pages, clear answers and trustworthy, original content."
-  - q: "How do I get my website to appear in ChatGPT?"
-    a: "Make sure your robots.txt doesn't block OAI-SearchBot, OpenAI's search crawler, and that your hosting or firewall allows it. Then publish clear, useful pages that answer the questions your customers ask."
   - q: "Do I need an llms.txt file?"
     a: "Not for Google. Google's AI optimisation guide says you don't need llms.txt or other special AI files to appear in its generative AI features. Having one won't hurt, but don't pay for it as a visibility tactic."
   - q: "Does blocking GPTBot stop my site appearing in ChatGPT search?"
@@ -254,6 +252,8 @@ Keep a short record of which source was corrected and when. If the old claim app
 For eligibility, use [Google’s Search generative AI control](https://support.google.com/webmasters/answer/16908024). For measurement, use the [Generative AI performance report](https://support.google.com/webmasters/answer/16984139). For crawler access, consult [OpenAI](https://developers.openai.com/api/docs/bots) and [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) directly. Google sums up the markup question in its [technical guidance](https://developers.google.com/search/docs/appearance/ai-features).
 
 > Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add.
+
+Related guides: [how to rank in the Google Map Pack](/blog/rank-in-google-map-pack) for local visibility, and [how dentists can get more Google reviews](/blog/dental-practice-google-reviews) for the review signals both search and AI tools read.
 
 ## The bottom line
 

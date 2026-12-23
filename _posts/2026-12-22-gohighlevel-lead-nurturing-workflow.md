@@ -1,12 +1,12 @@
 ---
 title: "GoHighLevel Lead Nurturing Workflows for Local Businesses: Build and Test Guide"
-seo_title: "GoHighLevel Lead Nurturing Workflows | Rashed Rahman"
+seo_title: "GoHighLevel Lead Nurturing Workflows Guide | Rashed Rahman"
 description: "Build GoHighLevel lead nurturing workflows for a local business: speed to lead, a not-booked sequence, reply routing and opt-outs, with settings and tests."
 slug: gohighlevel-lead-nurturing-workflow
 date: 2026-12-22T23:58:00+06:00
 category: "GHL Workflows"
 cover_title: "GoHighLevel lead nurturing workflows for local businesses"
-keywords: [gohighlevel lead nurturing automation local business workflows, gohighlevel lead nurturing workflow, gohighlevel workflow, gohighlevel workflows, gohighlevel workflow templates, gohighlevel workflow triggers, gohighlevel follow up sequence]
+keywords: [gohighlevel lead nurturing automation local business workflows, gohighlevel lead nurturing workflow, gohighlevel follow up sequence, gohighlevel workflow templates]
 seo_research:
   provider: "Semrush Keyword Overview (free account)"
   market: "United States"
@@ -41,10 +41,6 @@ tldr:
 faq:
   - q: "How do you build a lead nurturing workflow in GoHighLevel for a local business?"
     a: "Split it into four workflows: speed to lead on a new enquiry, a not-booked sequence over about two weeks, a reply router that hands replies to a person, and a monthly long-term email. Turn on Stop on Response, add a Goal Event for bookings, set a Time Window and test every exit before launch."
-  - q: "What does Stop on Response do in GoHighLevel?"
-    a: "Stop on Response ends a workflow for a contact who replies to a message sent from that workflow, across the channels the workflow sends on. Replies to messages from other workflows don't count, so use a Customer Replied workflow when a reply anywhere should stop the sequence."
-  - q: "How many Goal Events can a GoHighLevel workflow have?"
-    a: "One. HighLevel allows a single Goal Event action per workflow, but you can add several criteria inside it, such as an appointment booked or a form submitted. HighLevel evaluates a contact for a goal only once per workflow."
   - q: "Does the GoHighLevel Time Window delay tags and pipeline updates?"
     a: "No. The Time Window pauses emails, SMS and calls that fall outside the window and resumes them at the next available slot. Internal actions such as adding a tag, updating a field or creating an opportunity still run immediately."
   - q: "How many follow-up messages should a local business send?"
