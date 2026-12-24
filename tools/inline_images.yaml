@@ -342,3 +342,32 @@ gohighlevel-missed-call-text-back:
     alt: Four key takeaways for GoHighLevel missed call text back
     caption: Make sure a number in the sub-account is registered for SMS.
     before: "## Resources and tools"
+
+gohighlevel-for-real-estate-agents:
+  - file: ghl-real-estate-record-model
+    kind: compare
+    title: Three records in a real estate CRM
+    columns:
+      - head: Contact
+        items: [Person and consent, Contact history]
+      - head: Opportunity
+        items: [Buying or selling journey, Owner and stage]
+      - head: Property
+        items: [Listing reference, Features and availability]
+    alt: Three separate real estate CRM records for contacts, opportunities and properties
+    caption: One contact can have several property interests and more than one genuine transaction.
+    before: "## Design the contact, opportunity and property records first"
+  - file: ghl-real-estate-lead-routing
+    kind: flow
+    title: How a property enquiry reaches the agent
+    steps: [Capture enquiry, Match contact, Check property, Assign owner, Confirm next step]
+    alt: Five steps from property enquiry capture through contact matching and agent assignment
+    caption: Keep the enquiry context and assign one accountable person.
+    before: "## Capture and route every property enquiry"
+  - file: ghl-real-estate-qa
+    kind: takeaways
+    title: Real estate CRM launch checks
+    items: [Repeat enquiry does not duplicate the deal, Reply stops relevant prospecting, Reschedule suppresses the old reminder, Unavailable agent routes to fallback]
+    alt: Four GoHighLevel real estate CRM acceptance tests for duplicates, replies, rescheduling and fallback routing
+    caption: Test handovers and exception cases before connecting live lead sources.
+    before: "## Test the setup before accepting new traffic"
