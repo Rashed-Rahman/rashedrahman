@@ -26,6 +26,18 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://www.rashedrahman.com"
 AUTHOR_ID = SITE + "/#person"
+
+
+def author_profile():
+    return {"@id": AUTHOR_ID, "url": SITE + "/about",
+            "@type": "Person",
+            "name": "Rashed Rahman",
+            "alternateName": "Md Rashedur Rahman",
+            "jobTitle": "Assistant Manager, Digital Marketing",
+            "worksFor": {"@type": "Organization", "name": "Dentallab.com", "url": "https://dentallab.com"},
+            "hasOccupation": {"@type": "Occupation", "name": "GoHighLevel Expert and Digital Marketer"},
+            "knowsAbout": ["GoHighLevel CRM", "CRM implementation", "Marketing automation", "Digital marketing", "Lead routing", "Sales pipelines"]}
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SHELL = open(os.path.join(ROOT, "tools", "shell.html"), encoding="utf-8").read()
 REQUIRED = ["title", "description", "slug", "date", "category", "tldr", "faq"]
@@ -204,20 +216,20 @@ def build_post(p, posts):
 <main class="bl"><article class="post">
 <p class="crumbs"><a href="/">Home</a> / <a href="/blog">Blog</a> / {e(p['category'])}</p>
 <h1>{e(p['title'])}</h1>
-<p class="meta"><span class="cat">{e(p['category'])}</span><span>By <a href="/" style="color:inherit">Rashed Rahman</a></span><time datetime="{p['date'].isoformat()}">{fmt_date(p['date'])}</time>{(f'<span>Updated <time datetime="{p["updated"].isoformat()}">{fmt_date(p["updated"])}</time></span>') if p.get("updated") else ''}<span>{p['minutes']} min read</span></p>
+<p class="meta"><span class="cat">{e(p['category'])}</span><span>By <a href="/about" rel="author" style="color:inherit;text-decoration:underline">Rashed Rahman</a></span><time datetime="{p['date'].isoformat()}">{fmt_date(p['date'])}</time>{(f'<span>Updated <time datetime="{p["updated"].isoformat()}">{fmt_date(p["updated"])}</time></span>') if p.get("updated") else ''}<span>{p['minutes']} min read</span></p>
 <img class="cover" src="{p['img']}" alt="{e(p.get('image_alt') or p['title'])}" width="1200" height="630" fetchpriority="high">
 <aside class="tldr"><h2>Key takeaways</h2><ul>{tldr}</ul></aside>
 <div class="prose">{body_html}</div>
 <section class="faqb"><h2>Frequently asked questions</h2>{faq}</section>
-<aside class="author"><img src="/rashed-rahman-digital-marketer.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel Expert and Digital Marketer. Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
+<aside class="author"><img src="/rashed-rahman-digital-marketer.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel Expert and Digital Marketer. Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
 </article>{rel_html}</main>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "BlogPosting", "@id": url + "#post", "headline": p["title"], "description": p["description"],
          "url": url, "mainEntityOfPage": url, "datePublished": p["date"].isoformat(),
          "dateModified": (p.get("updated") or p["date"]).isoformat(),
-         "author": {"@id": AUTHOR_ID, "@type": "Person", "name": "Rashed Rahman", "url": SITE + "/about",
-                    "jobTitle": "GoHighLevel CRM Specialist", "image": SITE + "/rashed-rahman-digital-marketer.jpg",
-                    "sameAs": ["https://www.linkedin.com/in/rashedrahman23/", "https://www.facebook.com/rashedrahman.digitalmarketer",
+         "author": {**author_profile(),
+                    "image": SITE + "/rashed-rahman-digital-marketer.jpg",
+                    "sameAs": ["https://www.linkedin.com/in/meet-rashedrahman/", "https://www.facebook.com/rashedrahman.digitalmarketer",
                                "https://www.instagram.com/meet.rashedrahman", "https://www.fiverr.com/digitalbee01",
                                "https://medium.com/@rashed154324", "https://www.producthunt.com/@meet_rasherahman", "https://about.me/meet.rashedrahman", "https://www.reddit.com/user/rashedrahman23"]},
          "publisher": {"@id": AUTHOR_ID}, "image": {"@type": "ImageObject", "url": p["og"], "width": 1200, "height": 630}, "articleSection": p["category"],
@@ -242,17 +254,17 @@ def build_index(posts):
     body = f"""{CSS}
 <main class="bl">
 <div class="bhead"><div><p class="crumbs"><a href="/">Home</a> / Blog</p><h1 style="margin-top:14px">GoHighLevel setup and automation guides</h1></div>
-<p class="lede" style="margin:0">Practical GoHighLevel guides: setup, workflows, lead generation, email and SMS, and reporting, written from a real CRM build. New posts every weekday.</p></div>
+<p class="lede" style="margin:0">Guides by <a href="/about" rel="author" style="text-decoration:underline">Rashed Rahman</a> on setting up GoHighLevel, testing workflows and tracking leads from enquiry to booking.</p></div>
 {('<div class="chips" role="group" aria-label="Filter by topic">' + chips + '</div>') if len(cats) > 1 else ''}
 <div class="cards" style="margin-top:28px">{cards}</div>
-<p class="follow">Get new posts on LinkedIn <a class="btn" href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">Follow me ↗</a></p>
+<p class="follow">Get new posts on LinkedIn <a class="btn" href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">Follow me ↗</a></p>
 </main>
 <script>{{const b=document.querySelectorAll('.chips button'),c=document.querySelectorAll('.cards .pc');
 b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-pressed',y===x));const f=x.dataset.f;c.forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f))}}));}}</script>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "Blog", "@id": url + "#blog", "name": "Rashed Rahman's GoHighLevel blog", "url": url,
          "description": "Browse GoHighLevel guides on CRM setup, lead routing, workflow tests, SMS and sales reports.",
-         "author": {"@id": AUTHOR_ID}, "inLanguage": "en",
+         "author": author_profile(), "inLanguage": "en",
          "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f"{SITE}/blog/{p['slug']}",
                        "datePublished": p["date"].isoformat()} for p in posts[:30]]},
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -301,8 +313,8 @@ def build_sitemap(posts):
     today = dt.date.today().isoformat()
     urls = [(SITE + "/", today, "monthly", "1.0", SITE + "/rashed-rahman-digital-marketer.jpg"),
             (SITE + "/blog", posts[0]["date"].date().isoformat() if posts else today, "daily", "0.8", None),
-            (SITE + "/about", "2026-12-23", "monthly", "0.9", SITE + "/rashed-rahman-digital-marketer.jpg"),
-            (SITE + "/gohighlevel-expert", "2026-12-21", "monthly", "0.8", None),
+            (SITE + "/about", "2026-12-26", "monthly", "0.9", SITE + "/rashed-rahman-digital-marketer.jpg"),
+            (SITE + "/gohighlevel-expert", "2026-12-26", "monthly", "0.8", None),
             (SITE + "/privacy-policy", "2026-12-09", "yearly", "0.3", None),
             (SITE + "/digital-products", "2026-12-17", "monthly", "0.5", None)]
     urls += [(f"{SITE}/blog/{p['slug']}", (p.get("updated") or p["date"]).date().isoformat(), "monthly", "0.7", p["og"]) for p in posts]
