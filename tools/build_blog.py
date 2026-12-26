@@ -102,6 +102,8 @@ def page(title, desc, url, body, schema, robots="index, follow, max-image-previe
         f'<meta property="og:url" content="{url}">\n'
         f'<meta property="og:image" content="{og_image}">\n'
         f'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+        f'<meta name="twitter:title" content="{e(title)}">\n'
+        f'<meta name="twitter:description" content="{e(desc)}">\n'
         f'<meta name="twitter:card" content="summary_large_image">\n'
         f'<link rel="alternate" type="application/rss+xml" title="Rashed Rahman blog" href="{SITE}/blog/rss.xml">\n'
         f'<link rel="canonical" href="{url}">'
@@ -249,15 +251,15 @@ def build_index(posts):
 b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-pressed',y===x));const f=x.dataset.f;c.forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f))}}));}}</script>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "Blog", "@id": url + "#blog", "name": "Rashed Rahman's GoHighLevel blog", "url": url,
-         "description": "Practical GoHighLevel CRM guides: setup, workflows, lead generation, email and SMS, and reporting.",
+         "description": "Browse GoHighLevel guides on CRM setup, lead routing, workflow tests, SMS and sales reports.",
          "author": {"@id": AUTHOR_ID}, "inLanguage": "en",
          "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f"{SITE}/blog/{p['slug']}",
                        "datePublished": p["date"].isoformat()} for p in posts[:30]]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": url}]}]}
-    return page("GoHighLevel Blog: Setup, Workflows & Automation | Rashed Rahman",
-                "Practical GoHighLevel guides on CRM setup, workflows, lead generation, email and SMS, and reporting from GoHighLevel Expert Rashed Rahman.",
+    return page("GoHighLevel Guides & Workflows | Rashed Rahman",
+                "Browse GoHighLevel guides on CRM setup, lead routing, workflow tests, SMS and sales reports.",
                 url, body, schema, og_type="website")
 
 
@@ -289,7 +291,7 @@ def build_rss(posts):
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>GoHighLevel Blog | Rashed Rahman</title><link>{SITE}/blog</link>
 <atom:link href="{SITE}/blog/rss.xml" rel="self" type="application/rss+xml"/>
-<description>Practical GoHighLevel CRM guides: setup, workflows, lead generation, email and SMS, and reporting.</description>
+<description>Browse GoHighLevel guides on CRM setup, lead routing, workflow tests, SMS and sales reports.</description>
 <language>en</language><lastBuildDate>{built}</lastBuildDate>
 {items}</channel></rss>
 """

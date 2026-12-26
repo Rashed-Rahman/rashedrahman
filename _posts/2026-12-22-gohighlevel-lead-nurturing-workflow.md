@@ -1,7 +1,7 @@
 ---
 title: "GoHighLevel Lead Nurturing Workflows for Local Businesses: Build and Test Guide"
-seo_title: "GoHighLevel Lead Nurturing Workflows Guide | Rashed Rahman"
-description: "Build GoHighLevel lead nurturing workflows for a local business: speed to lead, a not-booked sequence, reply routing and opt-outs, with settings and tests."
+seo_title: "GoHighLevel Lead Nurturing | Rashed Rahman"
+description: "Test four GoHighLevel workflows for new leads, booking follow-ups, replies and long-term nurture."
 slug: gohighlevel-lead-nurturing-workflow
 date: 2026-12-22T23:58:00+06:00
 category: "GHL Workflows"

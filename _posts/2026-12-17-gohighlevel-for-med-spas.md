@@ -1,7 +1,7 @@
 ---
 title: "How to Set Up GoHighLevel for a Med Spa"
-seo_title: "How to Set Up GoHighLevel for a Med Spa | Rashed Rahman"
-description: "Set up GoHighLevel for a med spa with service calendars, consultation forms, lead pipelines and follow-up workflows that keep bookings organised."
+seo_title: "GoHighLevel for Med Spas | Rashed Rahman"
+description: "Set up med spa bookings in GoHighLevel. Test shared rooms, staff schedules and reminders."
 slug: gohighlevel-for-med-spas
 date: 2026-12-17T13:47:00+06:00
 updated: 2026-12-21T13:45:00+06:00

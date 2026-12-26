@@ -1,7 +1,7 @@
 ---
 title: "How to Get Your Business Mentioned in ChatGPT, Perplexity and Google AI Overviews"
-seo_title: "How to Show Up in ChatGPT and AI Overviews | Rashed Rahman"
-description: "What actually gets a small business cited by ChatGPT, Perplexity and Google AI Overviews in 2026, what the platforms say, and the GEO myths to ignore."
+seo_title: "SEO for ChatGPT and AI Overviews | Rashed Rahman"
+description: "Check crawler access, verify citations and track your visibility in ChatGPT and Google AI Overviews."
 slug: get-business-in-ai-search
 date: 2026-12-13T21:40:00+06:00
 updated: 2026-12-21T13:45:00+06:00

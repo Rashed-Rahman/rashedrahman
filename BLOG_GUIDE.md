@@ -70,8 +70,8 @@ Adapt the structure to the topic while maintaining comprehensive coverage:
 
 | Element | Requirement |
 | --- | --- |
-| SEO Title | 55 to 65 characters |
-| Meta Description | 65 to 156 characters |
+| SEO Title | Aim for 40–50 characters including the brand, with the topic first |
+| Meta Description | Aim for 85–105 characters, with the main benefit first |
 | Primary Keyword | One main target |
 | Secondary Keywords | 2 to 3 |
 | URL Slug | Short and descriptive |
@@ -170,7 +170,7 @@ Every article must include:
 ## 12. rashedrahman.com Brand Positioning
 
 * Target growth-focused B2B, SaaS, e-commerce, and service brands across global and English-speaking markets (with vertical depth where relevant).
-* Lead with “GoHighLevel Expert” or “GoHighLevel Specialist”. Use “Digital Marketer” as the secondary role. Keep Expert and Specialist attached to GoHighLevel only. For profile titles, use “GoHighLevel Expert & Digital Marketer”. Preserve formal employment titles.
+* Lead with “GoHighLevel Expert” or “GoHighLevel Specialist”. Use “Digital Marketer” as the secondary role. Keep Expert and Specialist attached to GoHighLevel only. Prioritise GoHighLevel in short profile titles and include Digital Marketer in the description. Preserve formal employment titles.
 * Emphasize technical SEO, GEO readiness, conversion architecture, CRM and marketing automation, attribution clarity, and repeatable execution.
 * Integrate service mentions only when they genuinely support the topic.
 * Maintain a sharp, practitioner-led B2B perspective.
@@ -218,7 +218,7 @@ The build script accepts only these categories. Use the one that fits the topic,
 
 ## Mapping the master prompt to this site
 
-- **SEO title and meta description:** `seo_title` and `description` in the front matter. Keep them within the limits in section 5 of the prompt.
+- **SEO title and meta description:** `seo_title` and `description` in the front matter. Use section 5 as an editorial target. Preview desktop and mobile widths before publishing. Aim for titles below 550 px at 20 px Arial and descriptions below 660 px at 14 px Arial. These are estimates, not Google limits.
 - **H1:** the `title` field. Don't add another H1 in the body.
 - **FAQs:** the `faq` field, which the build renders on the page and outputs as FAQPage schema. The first FAQ should be the title question.
 - **Key takeaways:** the `tldr` field, rendered at the top of the post.
@@ -233,8 +233,8 @@ The build script accepts only these categories. Use the one that fits the topic,
 ```
 ---
 title: "Question-style or benefit-led title, under 70 characters if possible"
-seo_title: "Optional, max ~60 characters, ends with | Rashed Rahman"
-description: "140–155 characters. States the answer or benefit and includes the main keyword."
+seo_title: "Aim for 40–50 characters, ends with | Rashed Rahman"
+description: "Aim for 85–105 characters. States the answer or benefit and includes the main keyword."
 slug: lowercase-words-with-hyphens
 date: YYYY-MM-DDTHH:MM:00+06:00
 updated: YYYY-MM-DDTHH:MM:00+06:00   # optional; set it when you revise a post. Shows "Updated" on the page and sets dateModified and the sitemap date

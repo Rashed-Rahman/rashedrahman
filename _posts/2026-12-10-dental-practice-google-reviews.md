@@ -1,7 +1,7 @@
 ---
 title: "How Dentists Can Get More Google Reviews (Without Breaking Google's Rules or HIPAA)"
-seo_title: "How Dentists Get More Google Reviews Safely | Rashed Rahman"
-description: "A practical system for dental practices to earn Google reviews within Google's policy and reply without exposing patient information or sensitive details."
+seo_title: "Google Reviews for Dentists | Rashed Rahman"
+description: "Use sample messages to request Google reviews and protect patient privacy in public replies."
 slug: dental-practice-google-reviews
 date: 2026-12-10T17:30:00+06:00
 updated: 2026-12-21T13:45:00+06:00

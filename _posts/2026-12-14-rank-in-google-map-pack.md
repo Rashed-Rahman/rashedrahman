@@ -1,7 +1,7 @@
 ---
 title: "How Do You Rank in Google's Map Pack? A 2026 Local SEO Checklist"
-seo_title: "How to Rank in the Google Map Pack (2026) | Rashed Rahman"
-description: "What decides who shows in Google's local 3-pack in 2026, from category and hours to reviews, and the business-name shortcut that can get you suspended."
+seo_title: "How to Rank in the Google Map Pack | Rashed Rahman"
+description: "Check profile categories, hours and reviews, then track Google Map Pack rankings across your area."
 slug: rank-in-google-map-pack
 date: 2026-12-14T12:20:00+06:00
 updated: 2026-12-21T13:45:00+06:00

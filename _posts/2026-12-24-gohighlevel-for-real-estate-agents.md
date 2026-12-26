@@ -1,7 +1,7 @@
 ---
 title: "GoHighLevel for Real Estate Agents: A Practical CRM Guide"
-seo_title: "GoHighLevel for Real Estate Agents Guide | Rashed Rahman"
-description: "Set up GoHighLevel for real estate agents with buyer and seller pipelines, property records, lead routing, showing reminders and reliable CRM reporting."
+seo_title: "GoHighLevel for Real Estate Agents | Rashed Rahman"
+description: "Build buyer and seller pipelines in GoHighLevel, route property enquiries and send showing reminders."
 slug: gohighlevel-for-real-estate-agents
 date: 2026-12-24T15:39:00+06:00
 category: "GHL for Industries"

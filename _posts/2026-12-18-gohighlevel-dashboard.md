@@ -1,7 +1,7 @@
 ---
 title: "How to Build a GoHighLevel Dashboard That Explains Your Wins"
-seo_title: "How to Build a GoHighLevel Sales Dashboard | Rashed Rahman"
-description: "Build a GoHighLevel dashboard with five sales widgets. Test your date filters, check won deal values and explain why two reports show different totals."
+seo_title: "GoHighLevel Sales Dashboard | Rashed Rahman"
+description: "Build a GoHighLevel dashboard with five widgets and check why date filters change sales totals."
 slug: gohighlevel-dashboard
 date: 2026-12-18T12:24:00+06:00
 updated: 2026-12-21T13:45:00+06:00
@@ -294,4 +294,3 @@ Related guides: [how to stop a GoHighLevel workflow when a lead replies](/blog/s
 When two numbers disagree, find the first deal that appears in only one report. Check when it arrived, when its status last changed and what its value represents. Once you can explain that deal, you have a much better chance of fixing the right part of the report.
 
 If you’d like me to build or check your GoHighLevel dashboard against your actual pipeline, [get in touch](/#contact).
-

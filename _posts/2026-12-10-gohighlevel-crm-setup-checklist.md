@@ -1,7 +1,7 @@
 ---
 title: "GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through"
-seo_title: "GoHighLevel CRM Setup Checklist, Step by Step | Rashed Rahman"
-description: "A GoHighLevel CRM setup checklist for fields, pipelines, forms, lead sources, email templates and workflow testing, based on a real 58-field build."
+seo_title: "GoHighLevel CRM Setup Checklist | Rashed Rahman"
+description: "Plan fields, forms and pipelines, then test lead routing with a checklist based on a 58-field CRM."
 slug: gohighlevel-crm-setup-checklist
 date: 2026-12-10T16:45:00+06:00
 updated: 2026-12-21T13:45:00+06:00

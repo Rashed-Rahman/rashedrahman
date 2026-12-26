@@ -1,8 +1,8 @@
 ---
 title: How I Host My Portfolio on Vercel for Free With My Own Domain
-seo_title: "Free Portfolio Hosting on Vercel With Your Domain | Rashed Rahman"
+seo_title: "Free Portfolio Hosting on Vercel | Rashed Rahman"
 cover_title: How I Host My Portfolio for $0 on Vercel
-description: Set up free portfolio hosting on Vercel with your own domain. Compare renewal costs, connect GitHub, configure DNS and test your site on mobile.
+description: "Connect GitHub and a custom domain to Vercel. Check free plan limits and domain renewal costs."
 slug: free-portfolio-hosting-vercel
 date: '2026-12-20T13:38:00+06:00'
 updated: 2026-12-21T13:45:00+06:00

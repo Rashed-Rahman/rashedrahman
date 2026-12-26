@@ -1,7 +1,7 @@
 ---
 title: "GoHighLevel Missed Call Text Back: Setup, Workflow and Fixes"
-seo_title: "GoHighLevel Missed Call Text Back Setup | Rashed Rahman"
-description: "Set up GoHighLevel missed call text back: the built-in setting, a Call Details workflow, message templates, SMS costs, tests and fixes when it won't send."
+seo_title: "GoHighLevel Missed Call Text Back | Rashed Rahman"
+description: "Set up GoHighLevel missed call text back, compare SMS options and fix messages that fail to send."
 slug: gohighlevel-missed-call-text-back
 date: 2026-12-23T14:55:00+06:00
 category: "GHL Lead Generation"
