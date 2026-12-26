@@ -170,7 +170,7 @@ Every article must include:
 ## 12. rashedrahman.com Brand Positioning
 
 * Target growth-focused B2B, SaaS, e-commerce, and service brands across global and English-speaking markets (with vertical depth where relevant).
-* Position `rashedrahman.com` as a hands-on, analytical digital marketing and GoHighLevel (GHL) specialist partner.
+* Lead with “GoHighLevel Expert” or “GoHighLevel Specialist”. Use “Digital Marketer” as the secondary role. Keep Expert and Specialist attached to GoHighLevel only. For profile titles, use “GoHighLevel Expert & Digital Marketer”. Preserve formal employment titles.
 * Emphasize technical SEO, GEO readiness, conversion architecture, CRM and marketing automation, attribution clarity, and repeatable execution.
 * Integrate service mentions only when they genuinely support the topic.
 * Maintain a sharp, practitioner-led B2B perspective.

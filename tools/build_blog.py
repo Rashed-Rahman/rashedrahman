@@ -207,7 +207,7 @@ def build_post(p, posts):
 <aside class="tldr"><h2>Key takeaways</h2><ul>{tldr}</ul></aside>
 <div class="prose">{body_html}</div>
 <section class="faqb"><h2>Frequently asked questions</h2>{faq}</section>
-<aside class="author"><img src="/rashed-rahman-digital-marketer.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel CRM specialist and Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
+<aside class="author"><img src="/rashed-rahman-digital-marketer.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel Expert and Digital Marketer. Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/rashedrahman23/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
 </article>{rel_html}</main>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "BlogPosting", "@id": url + "#post", "headline": p["title"], "description": p["description"],
@@ -239,7 +239,7 @@ def build_index(posts):
     cards = (card(posts[0], True) + "".join(card(p) for p in posts[1:])) if posts else '<p class="empty">The first post is on its way.</p>'
     body = f"""{CSS}
 <main class="bl">
-<div class="bhead"><div><p class="crumbs"><a href="/">Home</a> / Blog</p><h1 style="margin-top:14px">Marketing that turns into leads</h1></div>
+<div class="bhead"><div><p class="crumbs"><a href="/">Home</a> / Blog</p><h1 style="margin-top:14px">GoHighLevel setup and automation guides</h1></div>
 <p class="lede" style="margin:0">Practical GoHighLevel guides: setup, workflows, lead generation, email and SMS, and reporting, written from a real CRM build. New posts every weekday.</p></div>
 {('<div class="chips" role="group" aria-label="Filter by topic">' + chips + '</div>') if len(cats) > 1 else ''}
 <div class="cards" style="margin-top:28px">{cards}</div>
@@ -248,7 +248,7 @@ def build_index(posts):
 <script>{{const b=document.querySelectorAll('.chips button'),c=document.querySelectorAll('.cards .pc');
 b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-pressed',y===x));const f=x.dataset.f;c.forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f))}}));}}</script>"""
     schema = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Blog", "@id": url + "#blog", "name": "Rashed Rahman's marketing blog", "url": url,
+        {"@type": "Blog", "@id": url + "#blog", "name": "Rashed Rahman's GoHighLevel blog", "url": url,
          "description": "Practical GoHighLevel CRM guides: setup, workflows, lead generation, email and SMS, and reporting.",
          "author": {"@id": AUTHOR_ID}, "inLanguage": "en",
          "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f"{SITE}/blog/{p['slug']}",
@@ -257,7 +257,7 @@ b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": url}]}]}
     return page("GoHighLevel Blog: Setup, Workflows & Automation | Rashed Rahman",
-                "Practical GoHighLevel guides on CRM setup, workflows, lead generation, email and SMS, and reporting from GHL specialist Rashed Rahman.",
+                "Practical GoHighLevel guides on CRM setup, workflows, lead generation, email and SMS, and reporting from GoHighLevel Expert Rashed Rahman.",
                 url, body, schema, og_type="website")
 
 
@@ -287,7 +287,7 @@ def build_rss(posts):
     built = format_datetime(posts[0]["date"]) if posts else format_datetime(dt.datetime.now(dt.timezone.utc))
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Rashed Rahman: Marketing Blog</title><link>{SITE}/blog</link>
+<title>GoHighLevel Blog | Rashed Rahman</title><link>{SITE}/blog</link>
 <atom:link href="{SITE}/blog/rss.xml" rel="self" type="application/rss+xml"/>
 <description>Practical GoHighLevel CRM guides: setup, workflows, lead generation, email and SMS, and reporting.</description>
 <language>en</language><lastBuildDate>{built}</lastBuildDate>
