@@ -27,6 +27,7 @@ SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, te
 - Co-author, "Assessing the impact of climatic factors on dengue fever transmission in Bangladesh", Aerobiologia (Springer Nature, 2024): https://doi.org/10.1007/s10453-024-09814-0
 
 ## Latest blog posts
+- [How I Get Contact Form Emails for Free With Web3Forms](https://www.rashedrahman.com/blog/web3forms-contact-form-to-email): See how I use Web3Forms to receive portfolio enquiries by email, set up replies, connect a static HTML form and track confirmed submissions.
 - [GoHighLevel for Real Estate Agents: A Practical CRM Guide](https://www.rashedrahman.com/blog/gohighlevel-for-real-estate-agents): Build buyer and seller pipelines in GoHighLevel, route property enquiries and send showing reminders.
 - [GoHighLevel Missed Call Text Back: Setup, Workflow and Fixes](https://www.rashedrahman.com/blog/gohighlevel-missed-call-text-back): Set up GoHighLevel missed call text back, compare SMS options and fix messages that fail to send.
 - [GoHighLevel Lead Nurturing Workflows for Local Businesses: Build and Test Guide](https://www.rashedrahman.com/blog/gohighlevel-lead-nurturing-workflow): Test four GoHighLevel workflows for new leads, booking follow-ups, replies and long-term nurture.
