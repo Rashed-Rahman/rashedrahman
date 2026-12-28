@@ -371,3 +371,32 @@ gohighlevel-for-real-estate-agents:
     alt: Four GoHighLevel real estate CRM acceptance tests for duplicates, replies, rescheduling and fallback routing
     caption: Test handovers and exception cases before connecting live lead sources.
     before: "## Test the setup before accepting new traffic"
+
+gohighlevel-onboarding:
+  - file: ghl-onboarding-snapshot
+    kind: compare
+    title: What to keep, copy or rebuild
+    columns:
+      - head: Keep
+        items: [Working diary, Existing booking links]
+      - head: Copy
+        items: [Reusable questions, Approved templates]
+      - head: Rebuild
+        items: [Local territory rules, Staff assignments]
+    alt: Keep the working diary, copy reusable questions and rebuild territory rules and assignments
+    caption: Check existing bookings and printed links before replacing a calendar.
+    before: "## Build the journey from request to confirmed visit"
+  - file: ghl-onboarding-visit
+    kind: flow
+    title: Rehearse a changed booking
+    steps: [Submit request, Check postcode, Book Tuesday, Move to Thursday, Check reminders]
+    alt: A test enquiry progresses from postcode review to a rescheduled visit and reminder check
+    caption: Follow one booking through the customer inbox and the estimator’s diary.
+    before: "## Run a handover rehearsal with the client"
+  - file: ghl-onboarding-counts
+    kind: takeaways
+    title: Where did 12 submissions go?
+    items: [One submission was a controlled test, Nine requests covered separate projects, Two entries concerned the same kitchen, Match all 12 entries to their destinations]
+    alt: One test and eleven customer submissions account for ten distinct projects in this example
+    caption: A duplicate and a missing project can cancel each other out in a total.
+    before: "## What should the agency hand over?"
