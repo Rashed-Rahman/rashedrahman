@@ -36,6 +36,21 @@ def author_profile():
             "jobTitle": "Assistant Manager, Digital Marketing",
             "worksFor": {"@type": "Organization", "name": "Dentallab.com", "url": "https://dentallab.com"},
             "hasOccupation": {"@type": "Occupation", "name": "GoHighLevel Expert and Digital Marketer"},
+            "sameAs": [
+                "https://www.linkedin.com/in/meet-rashedrahman/",
+                "https://www.facebook.com/rashedrahman.digitalmarketer",
+                "https://www.instagram.com/meet.rashedrahman",
+                "https://www.fiverr.com/digitalbee01",
+                "https://medium.com/@rashed154324",
+                "https://www.producthunt.com/@meet_rasherahman",
+                "https://about.me/meet.rashedrahman",
+                "https://www.reddit.com/user/rashedrahman23",
+                "https://www.youtube.com/@meet.rashedrahman",
+                "https://github.com/Rashed-Rahman",
+                "https://gravatar.com/expertnoisya23857f80d",
+                "https://www.quora.com/profile/Rashed-Rahman-36",
+                "https://bn.quora.com/profile/Rashed-Rahman-36",
+            ],
             "knowsAbout": ["GoHighLevel CRM", "CRM implementation", "Marketing automation", "Digital marketing", "Lead routing", "Sales pipelines"]}
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -228,10 +243,7 @@ def build_post(p, posts):
          "url": url, "mainEntityOfPage": url, "datePublished": p["date"].isoformat(),
          "dateModified": (p.get("updated") or p["date"]).isoformat(),
          "author": {**author_profile(),
-                    "image": SITE + "/rashed-rahman-digital-marketer.jpg",
-                    "sameAs": ["https://www.linkedin.com/in/meet-rashedrahman/", "https://www.facebook.com/rashedrahman.digitalmarketer",
-                               "https://www.instagram.com/meet.rashedrahman", "https://www.fiverr.com/digitalbee01",
-                               "https://medium.com/@rashed154324", "https://www.producthunt.com/@meet_rasherahman", "https://about.me/meet.rashedrahman", "https://www.reddit.com/user/rashedrahman23"]},
+                    "image": SITE + "/rashed-rahman-digital-marketer.jpg"},
          "publisher": {"@id": AUTHOR_ID}, "image": {"@type": "ImageObject", "url": p["og"], "width": 1200, "height": 630}, "articleSection": p["category"],
          "keywords": ", ".join(p.get("keywords", [])), "wordCount": p["words"], "inLanguage": "en",
          "isPartOf": {"@id": SITE + "/blog#blog"}},
@@ -313,7 +325,7 @@ def build_sitemap(posts):
     today = dt.date.today().isoformat()
     urls = [(SITE + "/", today, "monthly", "1.0", SITE + "/rashed-rahman-digital-marketer.jpg"),
             (SITE + "/blog", posts[0]["date"].date().isoformat() if posts else today, "daily", "0.8", None),
-            (SITE + "/about", "2026-12-26", "monthly", "0.9", SITE + "/rashed-rahman-digital-marketer.jpg"),
+            (SITE + "/about", "2026-12-29", "monthly", "0.9", SITE + "/rashed-rahman-digital-marketer.jpg"),
             (SITE + "/gohighlevel-expert", "2026-12-26", "monthly", "0.8", None),
             (SITE + "/privacy-policy", "2026-12-09", "yearly", "0.3", None),
             (SITE + "/digital-products", "2026-12-17", "monthly", "0.5", None)]
