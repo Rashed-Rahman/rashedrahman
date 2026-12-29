@@ -27,6 +27,7 @@ SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, te
 - Co-author, "Assessing the impact of climatic factors on dengue fever transmission in Bangladesh", Aerobiologia (Springer Nature, 2024): https://doi.org/10.1007/s10453-024-09814-0
 
 ## Latest blog posts
+- [How to Use the GoHighLevel Funnel Builder to Book Calls](https://www.rashedrahman.com/blog/gohighlevel-funnel-builder): Build a booking page in GoHighLevel Funnel Builder and track which leads attend qualified calls.
 - [How Do You Onboard a Client in GoHighLevel?](https://www.rashedrahman.com/blog/gohighlevel-onboarding): Use this GoHighLevel onboarding checklist to test lead routing, bookings and handover before launch.
 - [How I Get Contact Form Emails for Free With Web3Forms](https://www.rashedrahman.com/blog/web3forms-contact-form-to-email): See how I use Web3Forms to receive portfolio enquiries by email, set up replies, connect a static HTML form and track confirmed submissions.
 - [GoHighLevel for Real Estate Agents: A Practical CRM Guide](https://www.rashedrahman.com/blog/gohighlevel-for-real-estate-agents): Build buyer and seller pipelines in GoHighLevel, route property enquiries and send showing reminders.
@@ -41,7 +42,6 @@ SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, te
 - [How to Get Your Business Mentioned in ChatGPT, Perplexity and Google AI Overviews](https://www.rashedrahman.com/blog/get-business-in-ai-search): Check crawler access, verify citations and track your visibility in ChatGPT and Google AI Overviews.
 - [What Is a Good Email Open Rate in 2026? (And the Number That Matters More)](https://www.rashedrahman.com/blog/good-email-open-rate): Compare 2026 email benchmarks by industry, then calculate your click and conversion rates.
 - [How Dentists Can Get More Google Reviews (Without Breaking Google's Rules or HIPAA)](https://www.rashedrahman.com/blog/dental-practice-google-reviews): Use sample messages to request Google reviews and protect patient privacy in public replies.
-- [GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through](https://www.rashedrahman.com/blog/gohighlevel-crm-setup-checklist): Plan fields, forms and pipelines, then test lead routing with a checklist based on a 58-field CRM.
 
 ## Links
 - [Digital Products](https://www.rashedrahman.com/digital-products): tools I use and recommend (affiliate links): Hostinger, RedotPay

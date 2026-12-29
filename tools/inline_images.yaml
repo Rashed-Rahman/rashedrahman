@@ -400,3 +400,36 @@ gohighlevel-onboarding:
     alt: One test and eleven customer submissions account for ten distinct projects in this example
     caption: A duplicate and a missing project can cancel each other out in a total.
     before: "## What should the agency hand over?"
+
+gohighlevel-funnel-builder:
+  - file: ghl-funnel-choices
+    kind: compare
+    title: Choose a route to the first call
+    columns:
+      - head: Calendar
+        items: [One service, Same audience]
+      - head: Form first
+        items: [Different advisers, Routing questions]
+      - head: Staff review
+        items: [Complex requests, Capacity checks]
+    alt: Use direct booking for one service, a form for routing and staff review for complex requests
+    caption: Ask a question before booking when the answer changes the next step.
+    before: "## How to build the funnel in GoHighLevel"
+  - file: ghl-funnel-return
+    kind: flow
+    title: Test the return visit
+    steps: [Submit form, Close calendar, Open email, Book on mobile, Check source]
+    alt: A visitor leaves the calendar and returns from an email on a mobile device to book
+    caption: Verify that the original enquiry and the later appointment can be matched.
+    before: "## How should you measure funnel conversion?"
+  - file: ghl-funnel-call-cost
+    kind: compare
+    title: Qualified calls from £600 in spend
+    columns:
+      - head: Page A
+        items: [50 enquiries, 12 qualified calls, £50 per qualified call]
+      - head: Page B
+        items: [75 enquiries, 8 qualified calls, £75 per qualified call]
+    alt: Page A delivers 12 qualified calls at £50 each and Page B delivers eight at £75 each
+    caption: In this example the page with fewer enquiries delivers more qualified conversations.
+    before: "## Calculate your cost per qualified call"
