@@ -112,8 +112,6 @@ The number of fields tells you something about the scope. To judge whether the d
 
 Imagine a visitor asks about two services a week apart. Their preferred phone number may be the same for both enquiries, while the estimated value and expected closing date may differ. Before creating a field, I want to know whether its value describes the person or a particular piece of business.
 
-**What to ask for.** Present one website enquiry and one Meta lead from the same fictional customer. Ask Rashed to explain which information should remain on the contact and what belongs to each opportunity. You can use the [CRM setup checklist](https://www.rashedrahman.com/blog/gohighlevel-crm-setup-checklist) to prepare the example.
-
 ### 2. Shahriar Hasan
 
 **Shahriar’s product marketing expertise is relevant when a team needs to define which prospects are ready for a sales conversation.** His [product marketing portfolio](https://shahriarhasan.com/) describes work at weDevs, Affpilot and Dentallab.com across positioning, acquisition and retention. You can also find him on [LinkedIn](https://www.linkedin.com/in/shahriar-hasan/).
@@ -121,8 +119,6 @@ Imagine a visitor asks about two services a week apart. Their preferred phone nu
 Take a software company with a free trial. One customer signs up and never opens the product. Another imports a list and invites two colleagues. A third asks for an invoice before starting a trial. The team needs to decide which actions show buying intent and which call for help getting started.
 
 I would ask Shahriar to map those three journeys on a single page. For each one, I would want a suggested message, a reason for sending it and a condition for handing the conversation to sales. That gives the person building GHL a precise brief.
-
-**What to verify.** The public work I could substantiate concerns product marketing. I could not verify a particular GHL account build by Shahriar. If you want him to own the technical delivery too, ask to see a working example and clarify who will configure and test the account.
 
 ### 3. Arif Mostafa
 
@@ -132,8 +128,6 @@ An eight-stage pipeline gives a hiring manager a good starting point for an inte
 
 Suppose an advert brings in a dental practice asking for pricing. One team member counts it as qualified immediately. Another waits until someone confirms the practice’s needs. I would ask Arif to explain how a marketer should compare campaigns once the team agrees on that definition.
 
-**What to ask for.** Request a walkthrough from an advert to a contact, then to a qualified opportunity. Ask which part of the pipeline he designed personally and how he would distinguish a new enquiry from a returning prospect.
-
 ### 4. Niyamul Islam Sajal
 
 **I would shortlist Niyamul for an agency that builds similar accounts for several clients.** [GHL Prime’s Dhaka team page](https://ghlprime.com/gohighlevel-experts/bangladesh/dhaka) identifies him as a co-founder. His [Upwork work history](https://www.upwork.com/freelancers/~010f634a8b80365e7b) includes projects covering a CRM build, account workflows, template edits and a GHL landing page.
@@ -141,8 +135,6 @@ Suppose an advert brings in a dental practice asking for pricing. One team membe
 The practical question for an agency is how reliably it can launch the next account. A booking sequence may look identical across clients until you compare staff availability, local opening hours and the telephone number that should receive enquiries.
 
 I would supply details for two fictional businesses. One takes bookings every weekday. The second closes on Mondays and uses a different sender identity. Ask which assets can be reused and which settings require a fresh check for each business.
-
-**What to ask for.** Request the launch checklist an account manager would receive. Compare it with [HighLevel’s snapshot overview](https://help.gohighlevel.com/support/solutions/articles/48000982511-snapshots-overview). For agency work, confirm who will actually perform the setup and who will approve it before launch.
 
 ### 5. Iqbal H.
 
@@ -152,8 +144,6 @@ For this type of assignment, I would invite the person who will use the CRM ever
 
 Can the employee find the outstanding item? Can they see who last contacted the customer? If the customer completes the form during the call, can the employee tell which action comes next?
 
-**What to ask for.** Have Iqbal teach the employee how to handle one onboarding case. Then change the customer details and ask the employee to repeat it independently. That gives you a useful measure of how manageable the proposed design will be after handover.
-
 ### 6. Naf H.
 
 **I would speak to Naf about a sales funnel with an email sequence attached.** The [Dhaka-based Upwork profile](https://www.upwork.com/freelancers/~01e8300449c55f7e64) includes contracts for custom GoHighLevel email marketing and sales funnel builds. Those entries are more relevant to this brief than a generic claim about funnel expertise.
@@ -161,8 +151,6 @@ Can the employee find the outstanding item? Can they see who last contacted the 
 Consider a workshop that sells tickets for two dates. A prospect reads the first invitation, chooses the second date and buys a ticket. The organiser still wants to promote the workshop to people who have yet to decide.
 
 Ask Naf to sketch what the buyer should receive tomorrow morning. Then ask what happens if the same customer comes back to buy a second ticket for a colleague. The second transaction changes the number of attendees even when the email address stays the same.
-
-**What to ask for.** Request a simple table showing what each audience receives before purchase, after payment and the day before the workshop. A client should be able to approve that table without opening a workflow editor.
 
 ### 7. Md. Rakibul Hasan
 
@@ -172,8 +160,6 @@ Suppose a sales team manages enquiries in GHL while a separate operations team t
 
 I would give Rakibul a deliberately small mapping exercise. Start with five fields and ask him to identify the source of truth for each one. Then submit the same update twice and show the result in both systems.
 
-**What to ask for.** Request a diagram that includes the system responsible for each field, a way to find a particular update and the person who can investigate a delivery delay. If you are comparing agencies, count Niyamul and Rakibul as members of the same provider.
-
 ### 8. Farhad Hossen
 
 **Farhad’s advertised services make him a candidate for a GHL SaaS onboarding project.** His [Fiverr profile](https://www.fiverr.com/farhadhossen101) lists Bangladesh and describes SaaS Mode setup, workflow automation, custom applications and integrations using APIs and n8n.
@@ -181,8 +167,6 @@ I would give Rakibul a deliberately small mapping exercise. Start with five fiel
 The distinction between a service description and a delivery record matters here. Some of the feedback I found concerned other marketing work. I would request a recent walkthrough specific to SaaS onboarding before making a hiring decision.
 
 For the exercise, give him a fictional subscription business with two packages. Both customers receive a welcome message. Only the higher tier receives a personal setup appointment. One customer upgrades after the first week.
-
-**What to ask for.** Ask him to explain what the customer sees after the upgrade, how the team knows an appointment is due and which parts of the original setup remain intact. Request an example using a test account so you can follow the whole process without handling a real payment.
 
 ### 9. Nazmul H.
 
@@ -192,8 +176,6 @@ My demonstration would start with a caller who wants to change an existing appoi
 
 Can the employee see what the customer already explained? Does the original appointment remain intact until the new time is agreed? What information appears in the record if the customer ends the call early?
 
-**What to ask for.** Request a supervised demonstration with a fictional caller and a written breakdown of what runs inside HighLevel and what runs in external services. [HighLevel’s agent transfer guide](https://help.gohighlevel.com/support/solutions/articles/155000007796-voice-ai-agent-transfer) covers transfers between AI agents. Ask separately for a demonstration of a handover to a human.
-
 ### 10. Irfan K.
 
 **I would shortlist Irfan when the most important part of the brief is the mobile landing page.** His [Dhaka-based Upwork profile](https://www.upwork.com/freelancers/landingpagecroexpert) describes landing page design and conversion rate optimisation across GoHighLevel, ClickFunnels and Unbounce.
@@ -201,8 +183,6 @@ Can the employee see what the customer already explained? Does the original appo
 I would give him a real advert with the client details removed and ask him to draw the first screen a visitor should see after tapping it. The offer, the audience and the next action should all be recognisable before the visitor scrolls.
 
 Next, ask him to complete a booking on a phone. Follow the booking into the account and look at what a salesperson can see about the offer the visitor selected. This is where a design discussion becomes a useful conversation about the handover to sales.
-
-**What to ask for.** Request one GHL page he personally worked on, an explanation of a design choice and the measure he would use to judge it. If a different team member handles tracking or automation, include that person in the brief.
 
 ## How do you compare two GHL experts fairly?
 
