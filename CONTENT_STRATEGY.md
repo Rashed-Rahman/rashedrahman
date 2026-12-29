@@ -33,6 +33,20 @@ Start at the first editorial cycle using this plan. These are review windows, no
 | Days 31–60 | Lead capture, routing, conversations and appointments | Trace a test lead from form to booking. Show the normal path and what happens when the lead replies, reschedules or arrives twice. Compare topic groups with the first month. |
 | Days 61–90 | Agency delivery, integrations and reporting | Document one repeatable onboarding process and one failure investigation. Review which examples produced relevant questions and enquiries. Refresh weak pages before expanding the strongest cluster. |
 
+## Next blog writing priorities
+
+Added 29 December 2026 from user-supplied Google question ideas. Treat these as the next research queue, ahead of unselected general briefs. All six questions are covered in five proposed articles; the pricing and free-versus-paid questions share search intent and should be answered on one canonical page.
+
+| Priority | Working article title | Candidate primary keyword | Original question(s) | Editorial angle |
+| --- | --- | --- | --- | --- |
+| 1 | How Much Does GoHighLevel Cost Per Month? | GoHighLevel pricing | How much does GHL charge per month?; Is GHL paid or free? | Compare verified plans, trial availability, add-on and usage costs, and example budgets for a solo business versus an agency. |
+| 2 | What Is a GoHighLevel Specialist? | GoHighLevel specialist | What is a GHL specialist? | Define the role, responsibilities, practical skills, common deliverables and how businesses can evaluate a specialist; differentiate from the existing Bangladesh expert list and service page. |
+| 3 | GoHighLevel Specialist Salary and Freelance Rates | GoHighLevel specialist salary | What is the GHL specialist salary? | Separate employee salary, hourly freelance rates and project fees; use dated, attributable evidence by market and experience, not invented averages. |
+| 4 | Is Learning GoHighLevel Worth It? | is learning GoHighLevel worth it | Is learning GHL worth it? | Explain business and career use cases, transferable skills, learning costs, realistic practice milestones and limitations; link to the specialist role guide rather than repeating it. |
+| 5 | How to Sell GoHighLevel: SaaS and Services | how to sell GoHighLevel | How to sell GHL? | Distinguish permitted SaaS resale, implementation services and referral/affiliate approaches; verify HighLevel terms and plan requirements, include transparent offer economics and avoid guaranteed income claims. |
+
+Before writing each article, verify the candidate keyword's US search volume, KD and intent using Semrush or another named provider and review the current SERP and existing site pages. Candidate titles and order may change based on evidence; no metrics have been assumed. If a topic overlaps an existing page, update that page instead of publishing a competing article. Apply the current BLOG_GUIDE.md requirements (3,000+ words, documented sources, diagrams, metadata, FAQs, LinkedIn companion and Buffer scheduling). Mark a topic complete only once published, recording its URL and date. These are planned topics, not scheduled publication dates.
+
 ## First 20 LinkedIn briefs
 
 Use these as a research backlog. Pick by weekday fit and evidence, and separate similar topics by at least a day. The four integration briefs are marked in the focus column. The format mix is six tutorials, five workflow breakdowns, four troubleshooting posts, three case studies and two expert perspectives. A case study requires verified evidence. If none is available, label the example as a demonstration and record its actual format.
