@@ -1,1 +1,80 @@
 @font-face{font-family:Archivo;font-style:normal;font-weight:400 800;font-stretch:100% 125%;font-display:swap;src:url(/fonts/archivo-var.woff2)format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Newsreader;font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/newsreader-var.woff2)format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Newsreader;font-style:italic;font-weight:400 500;font-display:swap;src:url(/fonts/newsreader-italic-var.woff2)format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}.sprog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--g);z-index:60;pointer-events:none}.nav{transition:box-shadow .3s,background .3s}.nav.scrolled{box-shadow:0 10px 30px -18px rgba(0,0,0,.55)}.nav ul a.active{color:var(--gt);border-bottom-color:var(--g)}.menu{position:relative}.menu svg path{transition:transform .25s,opacity .2s;transform-origin:center}.menu[aria-expanded=true] svg{opacity:0}.menu[aria-expanded=true]::after,.menu[aria-expanded=true]::before{content:"";position:absolute;left:12px;right:12px;top:50%;height:2px;border-radius:2px;background:currentColor}.menu[aria-expanded=true]::before{transform:rotate(45deg)}.menu[aria-expanded=true]::after{transform:rotate(-45deg)}@media (max-width:860px){.nav ul{display:flex!important;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .22s,transform .22s,visibility 0s .22s;box-shadow:0 24px 40px -24px rgba(0,0,0,.6)}.nav ul.open{visibility:visible;opacity:1;transform:none;transition:opacity .22s,transform .22s}.nav ul a{border-bottom:0!important}.nav ul a.active{color:var(--gt)}body.menu-open{overflow:hidden}}.ft h2,.totop{color:var(--ink)}.totop{position:fixed;right:18px;bottom:18px;z-index:55;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s,border-color .2s;box-shadow:0 14px 30px -16px rgba(0,0,0,.6)}.totop.on{opacity:1;transform:none;pointer-events:auto}.chips span:hover,.totop:hover{border-color:var(--g);color:var(--gt)}.totop svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.rv{opacity:0;transform:translateY(16px);transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}.rv.in{opacity:1;transform:none}.stat{transition:background .25s}.stat:hover{background:rgba(7,20,10,.07)}.case,.tq{transition:transform .25s,border-color .25s}.chips span{transition:border-color .2s,color .2s,background .2s}.certs span{transition:border-color .2s}.certs span:hover,.tq:hover{border-color:var(--g)}.help div{transition:transform .25s}.help div:hover,.tq:hover{transform:translateY(-4px)}.case:hover{border-color:color-mix(in srgb,var(--g) 60%,var(--line))}.ft ul a,.xp .tl>li h3{transition:color .2s}.ft-bar a:hover,.xp .tl>li:hover h3{color:var(--gt)}.xp .tl::after,.xp .tl>li:hover::before{background:var(--g)}.xp .tl{--fill:0%}.xp .tl::after{content:"";position:absolute;left:7px;top:10px;width:2px;height:calc((100% - 20px)*var(--fill)/100%);transition:height .15s linear}.visual{will-change:transform}.visual,.visual .me{transition:transform .2s ease-out}.btn{transition:transform .15s,filter .2s,border-color .2s,background .2s}.btn:active{transform:scale(.97)}.err-msg{font-size:13.5px;font-weight:500;color:#e5736b;min-height:0}input.invalid,textarea.invalid{border-color:#e5736b!important}input.valid,textarea.valid{border-color:color-mix(in srgb,var(--g) 70%,var(--line))}@media (max-width:480px){.hero .cta{flex-direction:column}.hero .cta .btn,.links .btn{justify-content:center}.links .btn{flex:1 1 calc(50% - 6px)}.stat b{font-size:28px}.stat span{font-size:14px}.tabs button{padding:0 14px}}@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.visual,.visual .me{transform:none!important}.tl::after{transition:none}}@media (hover:none){.visual{transform:none!important}}footer.ft{margin-top:0;background:color-mix(in srgb,var(--g) 13%,var(--bg));border-top:1px solid var(--line);color:var(--mut)}.ft .wrap{max-width:calc(1200px + 2*max(5vw,18px));padding:clamp(44px,6vw,72px) max(5vw,18px)0;margin:0 auto}.ft-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:36px clamp(24px,5vw,72px)}.ft-brand .logo{display:inline-block;line-height:0;color:var(--ink)}.ft-brand .logo svg{height:40px;width:auto}.ft-brand p{margin-top:16px;max-width:34ch;font-size:15.5px;line-height:1.6}.ft h2{font:700 15px/1.2 Archivo,sans-serif;font-stretch:100%;margin:6px 0 0;letter-spacing:0}.ft ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}.ft ul a{color:var(--mut);text-decoration:none;font-size:16.5px;overflow-wrap:anywhere}.ft ul a:focus-visible,.ft ul a:hover{color:var(--gt)}.ft-cols{display:contents}.ft-bar,.ft-soc{display:flex;flex-wrap:wrap}.ft-bar{gap:12px 24px;align-items:center;justify-content:space-between;margin-top:clamp(40px,5vw,60px);padding:22px 0 26px;border-top:1px solid var(--line);font-size:14.5px}.ft-bar a,.ft-soc a{color:var(--mut);text-decoration:none}.ft-soc{gap:8px;margin-top:22px}.ft-soc a{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 14px/1 Archivo,sans-serif;font-stretch:100%;transition:border-color .2s,color .2s,transform .2s}.ft-ai,.ft-ai a{align-items:center}.ft-ai{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font-size:14.5px}.ft-ai span{flex-basis:100%;margin-bottom:2px}.ft-ai a{display:inline-flex;min-height:36px;padding:0 13px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none;transition:border-color .2s,color .2s,transform .2s}.ft-ai a:focus-visible,.ft-ai a:hover,.ft-soc a:focus-visible,.ft-soc a:hover{border-color:var(--g);color:var(--gt);transform:translateY(-1px)}.ft-ai a:focus-visible,.ft-soc a:focus-visible{outline:2px solid var(--g);outline-offset:2px}@media (prefers-reduced-motion:reduce){.ft-ai a,.ft-soc a{transition:none;transform:none!important}}@media (max-width:760px){.ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-brand{grid-column:1/-1}}
+/* ===== Glassmorphism layer. Added 29 Dec 2026. Delete from this line to the end of the file to return to the old look. ===== */
+html:root{--gt:light-dark(#1F6A1C,#9CEB95);--mut:light-dark(#3E5241,#C6D8C7);--line:light-dark(rgba(20,70,28,.17),rgba(200,255,205,.16));
+--bg2:light-dark(rgba(255,255,255,.52),rgba(190,255,200,.075));
+--glass:linear-gradient(145deg,light-dark(rgba(255,255,255,.74),rgba(215,255,220,.15)),light-dark(rgba(255,255,255,.4),rgba(190,255,200,.055)) 60%);
+--sheet:light-dark(rgba(255,255,255,.76),rgba(10,27,15,.74));
+--rim:light-dark(rgba(255,255,255,.95),rgba(225,255,228,.24));
+--glass-sh:inset 0 1px 0 var(--rim),0 22px 48px -28px light-dark(rgba(16,66,24,.42),rgba(0,0,0,.75));
+--blur:blur(18px) saturate(1.5);background:var(--bg);scroll-padding-top:104px}
+html body{background:transparent}
+/* The coloured light the glass sits on: fixed, so it never repaints with the content */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+radial-gradient(circle at 88% 16%,light-dark(rgba(97,197,88,.42),rgba(97,197,88,.36)) 0,light-dark(rgba(97,197,88,.3),rgba(75,170,68,.24)) 15%,transparent 34%),
+radial-gradient(circle at 6% 42%,light-dark(rgba(64,190,160,.32),rgba(26,140,112,.36)) 0,light-dark(rgba(64,190,160,.2),rgba(26,140,112,.2)) 17%,transparent 36%),
+radial-gradient(circle at 74% 92%,light-dark(rgba(186,224,92,.4),rgba(126,170,46,.27)) 0,light-dark(rgba(186,224,92,.24),rgba(126,170,46,.15)) 18%,transparent 38%),
+linear-gradient(118deg,transparent 34%,light-dark(rgba(97,197,88,.16),rgba(97,197,88,.13)) 34.2%,transparent 50%,transparent 62%,light-dark(rgba(64,190,160,.15),rgba(97,197,88,.09)) 62.2%,transparent 76%)}
+html body .hero,html body .stats,html body #work,html body #about,html body #faq{background:transparent;border-color:transparent}
+html body .hero{border:0}
+html body .hero::before,html body .hero::after,html body .contact::before{display:none}
+
+/* Floating glass menu bar. The blur sits on ::before so the phone menu can blur the page too */
+html body .nav{top:12px;z-index:40;width:min(1240px,calc(100% - 24px));margin:12px auto 0;background:none;border:0;border-radius:22px}
+html body .nav.scrolled{box-shadow:none}
+html body .nav::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;border:1px solid var(--line);background:light-dark(rgba(255,255,255,.76),rgba(14,36,20,.68));-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--glass-sh)}
+html body .nav .wrap{min-height:64px;max-width:none;padding:0 clamp(16px,2.4vw,28px)}
+html body .menu{border-radius:14px;background:var(--bg2)}
+@media(max-width:860px){html body .nav ul{top:calc(100% + 8px);padding:10px 22px 14px;border:1px solid var(--line);border-radius:22px;background:light-dark(rgba(255,255,255,.86),rgba(11,30,16,.86));-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--glass-sh)}}
+
+/* Glass cards */
+html body :is(.pl,.case,.tq,.card,.proof-panel,.result,.prod,.panel,.help div,.stats>.wrap,.pc,.dlv,.contact form,.cta-band>.wrap,.related>a,.step){background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--glass-sh)}
+html body :is(.case.big,.pc.feat,.result){background:linear-gradient(150deg,color-mix(in srgb,var(--g) 19%,transparent),transparent 62%),var(--glass)}
+html body .tq{border-radius:24px}
+html body .step{border-top:2px solid var(--g);border-radius:18px}
+html body :is(.pl,.case,.tq,.pc,.related>a):hover,html body :is(.pl,.pc):focus-visible{border-color:color-mix(in srgb,var(--g) 75%,transparent)}
+html body .visual .panel{background:light-dark(rgba(255,255,255,.76),rgba(12,34,18,.56))}
+html body .bar div{background:light-dark(rgba(20,70,28,.14),rgba(220,255,224,.16))}
+
+/* Results strip, help cards and call-to-action: green-tinted glass */
+html body .stats{padding:0 max(5vw,18px);color:var(--ink)}
+html body .stats>.wrap{max-width:1200px!important;padding:0 clamp(18px,2.4vw,30px)!important;border-radius:26px}
+html body .stats>.wrap,html body .cta-band>.wrap,html body .help div{background:linear-gradient(135deg,color-mix(in srgb,var(--g) 30%,transparent),color-mix(in srgb,var(--g) 12%,transparent)),var(--glass);color:var(--ink)}
+html body .stat{border-color:var(--line)}
+html body .stat:hover{background:none}
+html body .help div:nth-child(2){background:linear-gradient(135deg,color-mix(in srgb,var(--g) 28%,transparent),color-mix(in srgb,var(--g) 10%,transparent)),var(--glass)}
+html body .help div:nth-child(3){background:linear-gradient(135deg,color-mix(in srgb,var(--g) 18%,transparent),transparent),var(--glass)}
+html body .cta-band{background:none;padding-inline:max(5vw,18px)}
+html body .cta-band>.wrap{border-radius:28px;padding:clamp(28px,4vw,48px)}
+html body .cta-band p{color:light-dark(#2C3F2F,#DCEADD)}
+html body .case.big .tag{color:light-dark(#1F6A1C,#B2F2AC)}
+
+/* FAQ rows */
+html body :is(.faq,.faqb) details{margin-top:10px;padding:0 20px;border:1px solid var(--line);border-radius:18px;background:var(--glass);box-shadow:inset 0 1px 0 var(--rim)}
+html body .faq{border-top:0}
+html body :is(.faq,.faqb) details[open]{border-color:color-mix(in srgb,var(--g) 55%,transparent)}
+
+/* Reading sheets: frosted but denser, with no live blur because articles are very tall */
+html body .post,html body main.pp{max-width:860px;background:var(--sheet);border:1px solid var(--line);border-radius:30px;box-shadow:var(--glass-sh);padding:clamp(24px,5vw,60px)}
+html body main.pp{width:calc(100% - 2*max(2.5vw,10px));margin:clamp(24px,4vw,48px) auto clamp(40px,6vw,80px)}
+html body .post :is(.tldr,.author,.w3map,.ghl-evidence,#ghl-compare),html body .pp .box,html body .dp .disc{background:var(--glass);box-shadow:inset 0 1px 0 var(--rim)}
+html body .post .w3paths div{background:var(--bg2)}
+@media(max-width:760px){html body main.bl:has(>.post){padding-inline:10px}html body .post,html body main.pp{border-radius:24px;padding:26px 18px}}
+/* Related posts sit inside the article sheet, so their blur is redundant */
+html body .post .pc{-webkit-backdrop-filter:none;backdrop-filter:none}
+
+/* Controls */
+html body .btn{background:var(--glass);box-shadow:inset 0 1px 0 var(--rim)}
+html body .btn:is(.pri,.primary){background:linear-gradient(180deg,#7DDA74,#58BD4F);border-color:rgba(255,255,255,.3);color:var(--on);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 14px 30px -16px rgba(97,197,88,.85)}
+html body .cta-band .btn{background:var(--on);color:#fff;box-shadow:none}
+html body :is(input:not([type=checkbox],[type=radio],[type=range]),textarea){background:light-dark(rgba(255,255,255,.62),rgba(5,18,9,.42))}
+html body .chips button:not([aria-pressed=true]),html body .certs span,html body .profiles a{background:var(--bg2)}
+html body .totop{background:light-dark(rgba(255,255,255,.7),rgba(14,36,20,.66));-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+
+/* Footer */
+html body footer.ft{background:light-dark(rgba(255,255,255,.42),rgba(10,28,15,.5));-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+html body :is(.ft-soc,.ft-ai) a{background:var(--bg2)}
+
+/* Fallbacks: phones get a lighter blur; people who ask for less transparency, and old browsers, get solid cards */
+@media(max-width:760px){html:root{--blur:blur(10px) saturate(1.4)}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){html:root{--glass:light-dark(#FBFDFA,#12291A);--sheet:light-dark(#FFFFFF,#0E2213)}}
+@media(prefers-reduced-transparency:reduce){html:root{--blur:none;--bg2:light-dark(#FFFFFF,#12291A);--glass:light-dark(#FFFFFF,#12291A);--sheet:light-dark(#FFFFFF,#0E2213)}body::before{display:none}html body .nav::before,html body .nav ul,html body .visual .panel,html body .totop{background:light-dark(#FFFFFF,#12291A)}}
