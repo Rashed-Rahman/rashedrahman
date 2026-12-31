@@ -462,3 +462,32 @@ gohighlevel-pricing:
     alt: Wallet example showing a $372 operating cost and a $397 card payment
     caption: The $25 difference is the increase in wallet credit over the month.
     before: "## How should agencies handle rebilling?"
+
+gohighlevel-specialist:
+  - file: ghl-specialist-records
+    kind: compare
+    title: Where should a specialist save each detail?
+    columns:
+      - head: Contact
+        items: [Customer name, Shared phone number]
+      - head: Opportunity
+        items: [Requested service, Sales stage and owner]
+      - head: Appointment
+        items: [Agreed date and time, Booking status]
+    alt: Contact details, sales opportunities and appointments hold different information about a returning customer
+    caption: A new maintenance request should leave the existing installation quote intact.
+    before: "### Choosing which record a workflow can change"
+  - file: ghl-specialist-reminder-test
+    kind: flow
+    title: Test a rescheduled visit and a second booking
+    steps: [Move Tuesday to Thursday, Monday stays quiet, Wednesday reminds for Thursday, Thursday reminds for Friday]
+    alt: Expected sequence of reminders when Tuesday moves to Thursday and a separate Friday visit stays booked
+    caption: This example assumes one reminder 24 hours before each visit.
+    before: "### Step 1. Preserve the original evidence"
+  - file: ghl-specialist-handover
+    kind: takeaways
+    title: Evidence for a GoHighLevel handover
+    items: [Trace the original message to its sender, Check both valid reminders on a test phone, Ask reception to investigate a fresh booking, Record how to undo the change]
+    alt: Four checks for reviewing a specialist’s booking workflow before sign-off
+    caption: Ask the employee taking over to repeat the checks independently.
+    before: "## What should the specialist leave behind?"
