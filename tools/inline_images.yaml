@@ -433,3 +433,32 @@ gohighlevel-funnel-builder:
     alt: Page A delivers 12 qualified calls at £50 each and Page B delivers eight at £75 each
     caption: In this example the page with fewer enquiries delivers more qualified conversations.
     before: "## Calculate your cost per qualified call"
+
+gohighlevel-pricing:
+  - file: gohighlevel-pricing-plans
+    kind: compare
+    title: GoHighLevel monthly plans in USD
+    columns:
+      - head: Starter
+        items: ["$97 per month", Up to 3 sub-accounts]
+      - head: Unlimited
+        items: ["$297 per month", Unlimited sub-accounts]
+      - head: Agency Pro
+        items: ["$497 per month", SaaS Mode and usage markup]
+    alt: Starter at $97, Unlimited at $297 and Agency Pro at $497 per month
+    caption: Compare account capacity and billing features before adding usage charges.
+    before: "### When Starter makes sense"
+  - file: gohighlevel-pricing-budget
+    kind: flow
+    title: Build a monthly GoHighLevel estimate
+    steps: [Choose the plan, Add usage charges, Add location extras, Deduct collected repayments]
+    alt: Four steps from the subscription price to the remaining cost after client payments
+    caption: Leave wallet recharges out of the usage estimate.
+    before: "## Calculate your monthly GoHighLevel cost"
+  - file: gohighlevel-pricing-wallet
+    kind: takeaways
+    title: Where did the $100 recharge go?
+    items: ["$20 opening credit plus $100 added gives $120", "$45 remains after $75 of usage", "$297 plan plus $75 used gives $372", "$397 left the bank including the recharge"]
+    alt: Wallet example showing a $372 operating cost and a $397 card payment
+    caption: The $25 difference is the increase in wallet credit over the month.
+    before: "## How should agencies handle rebilling?"
