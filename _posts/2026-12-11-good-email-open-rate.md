@@ -1,7 +1,7 @@
 ---
 title: "What Is a Good Email Open Rate in 2026? (And the Number That Matters More)"
 seo_title: "What Is a Good Email Open Rate? | Rashed Rahman"
-description: "Compare 2026 email benchmarks by industry, then calculate your click and conversion rates."
+description: "What is a good email open rate in 2026? Compare benchmarks by industry, then check your clicks."
 slug: good-email-open-rate
 date: 2026-12-11T10:15:00+06:00
 updated: 2026-12-21T13:45:00+06:00

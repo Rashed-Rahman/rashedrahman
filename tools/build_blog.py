@@ -45,6 +45,13 @@ CATEGORIES = ["GHL Setup", "GHL Workflows", "GHL Lead Generation", "GHL for Indu
               "GHL Email & SMS", "GHL Reporting", "SEO & AI Search", "Paid Ads", "CRM & Automation", "Email Marketing",
               "Social Media", "Dental Marketing", "Case Studies", "Analytics"]
 
+# The blog page shows four broad filters. Each post keeps its own category above.
+GROUPS = {"Setup": ["GHL Setup", "CRM & Automation", "GHL Reporting"],
+          "Automation & Leads": ["GHL Workflows", "GHL Lead Generation", "GHL Email & SMS"],
+          "By Industry": ["GHL for Industries", "Dental Marketing"],
+          "Marketing & Website": ["SEO & AI Search", "Email Marketing", "Paid Ads", "Social Media", "Analytics", "Case Studies"]}
+GROUP_OF = {c: g for g, cs in GROUPS.items() for c in cs}
+
 e = lambda s: html.escape(str(s), quote=True)
 
 
@@ -101,11 +108,27 @@ def load_posts():
     return posts
 
 
+def small(p, sizes):
+    """Phones load the 640px cover. Pictures you supply yourself are used as they are."""
+    if p.get("image"):
+        return ""
+    s = p["img"][:-5]
+    return f' srcset="{s}-640.webp 640w, {s}.webp 1200w" sizes="{sizes}"'
+
+
+def small_cover(p):
+    from PIL import Image
+    f = os.path.join(ROOT, p["img"].lstrip("/"))
+    im = Image.open(f).convert("RGB")
+    im.resize((640, round(im.height * 640 / im.width)), Image.LANCZOS).save(f[:-5] + "-640.webp", quality=80, method=6)
+
+
 def fmt_date(d):
     return d.strftime("%-d %B %Y")
 
 
-def page(title, desc, url, body, schema, robots="index, follow, max-image-preview:large", og_type="article", og_image=SITE + "/rashed-rahman-digital-marketer-og.png"):
+def page(title, desc, url, body, schema, robots="index, follow, max-image-preview:large", og_type="article", og_image=SITE + "/rashed-rahman-digital-marketer-og.png",
+         og_alt="Rashed Rahman, GoHighLevel Expert and Digital Marketer", extra=""):
     social = (
         f'<meta property="og:type" content="{og_type}">\n'
         f'<meta property="og:site_name" content="Rashed Rahman">\n'
@@ -114,6 +137,8 @@ def page(title, desc, url, body, schema, robots="index, follow, max-image-previe
         f'<meta property="og:url" content="{url}">\n'
         f'<meta property="og:image" content="{og_image}">\n'
         f'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+        f'<meta property="og:image:alt" content="{e(og_alt)}">\n<meta property="og:locale" content="en_GB">\n{extra}'
+        f'<meta name="author" content="Rashed Rahman">\n<meta name="twitter:image" content="{og_image}">\n'
         f'<meta name="twitter:title" content="{e(title)}">\n'
         f'<meta name="twitter:description" content="{e(desc)}">\n'
         f'<meta name="twitter:card" content="summary_large_image">\n'
@@ -129,76 +154,38 @@ def page(title, desc, url, body, schema, robots="index, follow, max-image-previe
     return out
 
 
-CSS = """<style>
-.bl{max-width:1200px;margin:0 auto;padding:clamp(40px,6vw,88px) max(5vw,18px) clamp(56px,7vw,100px)}
-.crumbs{font-size:14px;color:var(--mut)}.crumbs a{color:var(--mut);text-decoration:none}.crumbs a:hover{color:var(--gt)}
-.post{max-width:740px;margin:0 auto}
-.post h1{font-size:clamp(32px,4.4vw,50px);margin-top:18px}
-.meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;color:var(--mut);font-size:15px}
-.meta .cat{color:var(--gt);font-weight:600}
-.tldr{margin-top:30px;padding:22px 24px;border-radius:18px;background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--g)}
-.tldr h2{font-size:17px;margin:0;font-stretch:100%}.tldr ul{margin:10px 0 0;padding-left:20px}.tldr li{color:var(--ink);margin-top:6px}
-.prose{margin-top:34px;font-size:17.5px;line-height:1.75}
-.prose h2{font-size:clamp(24px,2.8vw,30px);margin:46px 0 0}
-.prose h3{font-size:20px;margin:30px 0 0;font-stretch:105%}
-.prose p,.prose ul,.prose ol{margin:16px 0 0;color:color-mix(in srgb,var(--ink) 86%,var(--mut))}
-.prose li{margin-top:8px}.prose strong{color:var(--ink)}
-.prose a{color:var(--gt);font-weight:600}
-.prose blockquote{margin:24px 0 0;padding:4px 0 4px 20px;border-left:3px solid var(--g);color:var(--ink);font-family:Newsreader,Georgia,serif;font-style:italic;font-size:20px}
-.tw{overflow-x:auto;margin-top:20px;-webkit-overflow-scrolling:touch}.tw:focus-visible{outline:2px solid var(--g)}
-.prose table{min-width:520px;width:100%;border-collapse:collapse;font-size:15.5px}
-.prose th,.prose td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}.prose th{color:var(--ink)}
-.prose code{font-size:.9em;padding:2px 6px;border-radius:6px;background:var(--bg2);overflow-wrap:anywhere}
-.prose pre{margin:20px 0 0;padding:18px 20px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);overflow-x:auto;font-size:14.5px;line-height:1.6}.prose pre code{padding:0;background:none;overflow-wrap:normal}
-.faqb{margin-top:54px}.faqb h2{font-size:clamp(24px,2.8vw,30px)}
-.faqb details{border-top:1px solid var(--line)}.faqb details:last-child{border-bottom:1px solid var(--line)}
-.faqb summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:600;font-size:17px}
-.faqb summary::-webkit-details-marker{display:none}.faqb summary::after{content:"+";font-size:24px;color:var(--gt);line-height:1}
-.faqb details[open] summary::after{content:"\\2212"}.faqb details p{color:var(--mut);padding:0 0 20px}
-.author{margin-top:54px;display:flex;gap:18px;align-items:center;padding:22px;border-radius:20px;background:var(--bg2);border:1px solid var(--line)}
-.author img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;background:var(--g);flex:none}
-.author b{display:block;font-size:17px}.author p{color:var(--mut);font-size:15px;margin-top:4px}.author p a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
-.author .btn{margin-left:auto;flex:none}
-.related{margin-top:64px}.related h2{font-size:24px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:22px}
-.pc{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:20px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .25s,border-color .25s}
-.pc:hover,.pc:focus-visible{transform:translateY(-4px);border-color:var(--g)}
-.pc .cat{font-size:13px;font-weight:600;color:var(--gt)}.pc h3{font-size:19px;line-height:1.3}
-.pc p{color:var(--mut);font-size:15px}.pc .m{margin-top:auto;padding-top:8px;font-size:13.5px;color:var(--mut)}
-.bhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
-.bhead h1{font-size:clamp(38px,5vw,58px)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
-.chips button{font:600 14.5px/1 Archivo,sans-serif;color:var(--mut);background:none;border:1.5px solid var(--line);border-radius:999px;min-height:42px;padding:0 16px;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:var(--on)}
-.pc{cursor:pointer}
-.pc h3{transition:color .2s}.pc:hover h3,.pc:focus-visible h3{color:var(--gt)}
-.pc .rd{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--gt);margin-top:6px}
-.pc .rd span{transition:transform .2s}.pc:hover .rd span,.pc:focus-visible .rd span{transform:translateX(4px)}
-.pc.feat .rd.btn{align-self:flex-start;margin-top:14px;color:var(--on)}
-.pc.feat:hover .rd.btn{filter:brightness(1.08)}
-.follow{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;color:var(--mut);font-size:16px}.follow .btn{color:var(--ink)}
-.pc.hide{display:none}
-.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(24px,4vw,44px);background:linear-gradient(150deg,color-mix(in srgb,var(--g) 16%,var(--bg2)),var(--bg2) 60%)}
-.feat>div{display:flex;flex-direction:column;gap:10px}.feat h3{font-size:clamp(24px,2.8vw,32px)}.feat .tk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.feat .tk li{padding-left:22px;position:relative;color:var(--ink);font-size:15.5px}.feat .tk li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--g)}
-.empty{margin-top:30px;color:var(--mut)}
-.cover{display:block;width:100%;height:auto;aspect-ratio:1200/630;margin-top:30px;border-radius:20px;border:1px solid var(--line);background:#0A1A0E}
-.pc{overflow:hidden}.pc .pi{display:block;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:1200/630;margin:-24px -24px 8px;border-bottom:1px solid var(--line);background:#0A1A0E}
-.feat .fi{display:block;width:100%;height:auto;aspect-ratio:1200/630;border-radius:16px;border:1px solid var(--line);background:#0A1A0E}
-@media(max-width:760px){.bhead,.feat{grid-template-columns:1fr}.author{flex-wrap:wrap}.author .btn{margin-left:0}}
-</style>"""
+# The design lives in /site.css, so posts carry no styles of their own.
+
+
+def with_toc(body_html):
+    """Give every h2 an id and return (html, list for the side of the page)."""
+    used, links = set(), []
+
+    def fix(m):
+        attrs, inner = m.group(1), m.group(2)
+        label = html.unescape(re.sub("<[^>]+>", "", inner)).strip()
+        have = re.search(r'id="([^"]+)"', attrs)
+        slug = have.group(1) if have else (re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")[:60] or "part")
+        while slug in used:
+            slug += "-2"
+        used.add(slug)
+        links.append(f'<a href="#{slug}">{html.escape(label, quote=False)}</a>')
+        return m.group(0) if have else f'<h2{attrs} id="{slug}">{inner}</h2>'
+
+    out = re.sub(r"<h2([^>]*)>(.*?)</h2>", fix, body_html, flags=re.S)
+    return out, f'<nav class="toc" aria-label="On this page"><h2>On this page</h2>{"".join(links)}</nav>'
 
 
 def card(p, featured=False):
     if featured:
         tl = "".join(f"<li>{e(t)}</li>" for t in p["tldr"][:3])
-        return (f'<a class="pc feat" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}"><div>'
+        return (f'<a class="pc feat" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}" data-g="{e(GROUP_OF[p["category"]])}"><div>'
                 f'<span class="cat">Latest · {e(p["category"])}</span><h3>{e(p["title"])}</h3>'
-                f'<p>{e(p["description"])}</p><span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd btn pri">Read the article <span aria-hidden="true">→</span></span></div>'
-                f'<img class="fi" src="{p["img"]}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>')
-    return (f'<a class="pc" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}"><img class="pi" src="{p["img"]}" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">{e(p["category"])}</span>'
+                f'<p>{e(p["description"])}</p><span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd b ac ar">Read the article</span></div>'
+                f'<img class="fi" src="{p["img"]}"{small(p, "(max-width:980px) 92vw, 50vw")} alt="" width="1200" height="630" loading="lazy" decoding="async"></a>')
+    return (f'<a class="pc" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}" data-g="{e(GROUP_OF[p["category"]])}"><img class="pi" src="{p["img"]}"{small(p, "(max-width:640px) 92vw, (max-width:980px) 46vw, 30vw")} alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">{e(p["category"])}</span>'
             f'<h3>{e(p["title"])}</h3><p>{e(p["description"])}</p>'
-            f'<span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a>')
+            f'<span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span></a>')
 
 
 def build_post(p, posts):
@@ -206,23 +193,24 @@ def build_post(p, posts):
     body_html = markdown.markdown(p["body_md"], extensions=["tables", "sane_lists", "attr_list", "fenced_code"])
     body_html = re.sub(r'<a href="(https?://(?!www\.rashedrahman\.com)[^"]+)"', r'<a href="\1" rel="noopener" target="_blank"', body_html)
     body_html = body_html.replace("<table>", '<div class="tw" tabindex="0" role="region" aria-label="Table">'+"<table>").replace("</table>", "</table></div>")
-    faq = "".join(f"<details><summary>{e(f['q'])}</summary><p>{e(f['a'])}</p></details>" for f in p["faq"])
+    body_html, toc = with_toc(body_html)
+    faq = "".join(f"<details class=\"qr\"><summary>{e(f['q'])}</summary><p>{e(f['a'])}</p></details>" for f in p["faq"])
     tldr = "".join(f"<li>{e(t)}</li>" for t in p["tldr"])
     others = [x for x in posts if x["slug"] != p["slug"]]
     same = [x for x in others if x["category"] == p["category"]]
     rel = (same + [x for x in others if x not in same])[:3]
-    rel_html = (f'<section class="related"><h2>Keep reading</h2><div class="cards">{"".join(card(x) for x in rel)}</div></section>' if rel else "")
-    body = f"""{CSS}
-<main class="bl"><article class="post">
-<p class="crumbs"><a href="/">Home</a> / <a href="/blog">Blog</a> / {e(p['category'])}</p>
-<h1>{e(p['title'])}</h1>
-<p class="meta"><span class="cat">{e(p['category'])}</span><span>By <a href="/about" rel="author" style="color:inherit;text-decoration:underline">Rashed Rahman</a></span><time datetime="{p['date'].isoformat()}">{fmt_date(p['date'])}</time>{(f'<span>Updated <time datetime="{p["updated"].isoformat()}">{fmt_date(p["updated"])}</time></span>') if p.get("updated") else ''}<span>{p['minutes']} min read</span></p>
-<img class="cover" src="{p['img']}" alt="{e(p.get('image_alt') or p['title'])}" width="1200" height="630" fetchpriority="high">
+    rel_html = (f'<section class="related"><div class="wr"><h2 class="h2 ink" data-r>Keep reading</h2><div class="cards">{"".join(card(x) for x in rel)}</div></div></section>' if rel else "")
+    body = f"""<main id="top">
+<section class="op po"><div class="wr in3"><div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a> / {e(p['category'])}</nav>
+<h1 class="h1 sm">{e(p['title'])}</h1>
+<p class="meta"><span class="cat">{e(p['category'])}</span><span>By <a href="/about" rel="author">Rashed Rahman</a></span><time datetime="{p['date'].isoformat()}">{fmt_date(p['date'])}</time>{(f'<span>Updated <time datetime="{p["updated"].isoformat()}">{fmt_date(p["updated"])}</time></span>') if p.get("updated") else ''}<span>{p['minutes']} min read</span></p></div></div></section>
+<img class="cover" src="{p['img']}"{small(p, "(max-width:1160px) 93vw, 1080px")} alt="{e(p.get('image_alt') or p['title'])}" width="1200" height="630" fetchpriority="high">
+<div class="pg">{toc}<article class="post">
 <aside class="tldr"><h2>Key takeaways</h2><ul>{tldr}</ul></aside>
 <div class="prose">{body_html}</div>
 <section class="faqb"><h2>Frequently asked questions</h2>{faq}</section>
-<aside class="author"><img src="/rashed-rahman-digital-marketer.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel Expert and Digital Marketer. Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
-</article>{rel_html}</main>"""
+<aside class="author"><img src="/rashed-rahman-avatar.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="84" height="84" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel Expert and Digital Marketer. Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="b" href="/#contact">Work with me</a></aside>
+</article></div>{rel_html}</main>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "BlogPosting", "@id": url + "#post", "headline": p["title"], "description": p["description"],
          "url": url, "mainEntityOfPage": url, "datePublished": p["date"].isoformat(),
@@ -242,25 +230,29 @@ def build_post(p, posts):
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog"},
             {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]}]}
     title = p.get("seo_title") or f"{p['title']} | Rashed Rahman"
-    return page(title, p["description"], url, body, schema, og_image=p["og"])
+    extra = (f'<meta property="article:published_time" content="{p["date"].isoformat()}">\n'
+             f'<meta property="article:modified_time" content="{(p.get("updated") or p["date"]).isoformat()}">\n'
+             f'<meta property="article:author" content="{SITE}/about">\n<meta property="article:section" content="{e(p["category"])}">\n')
+    return page(title, p["description"], url, body, schema, og_image=p["og"], og_alt=p.get("image_alt") or p["title"], extra=extra)
 
 
 def build_index(posts):
     url = SITE + "/blog"
-    cats = [c for c in CATEGORIES if any(p["category"] == c for p in posts)]
-    chips = '<button type="button" data-f="all" aria-pressed="true">All</button>' + "".join(
-        f'<button type="button" data-f="{e(c)}" aria-pressed="false">{e(c)}</button>' for c in cats)
+    cats = [(g, sum(GROUP_OF[p["category"]] == g for p in posts)) for g in GROUPS]
+    cats = [(g, n) for g, n in cats if n]
+    chips = '<button type="button" data-f="all" aria-pressed="true">All <i>' + str(len(posts)) + "</i></button>" + "".join(
+        f'<button type="button" data-f="{e(g)}" aria-pressed="false">{e(g)} <i>{n}</i></button>' for g, n in cats)
     cards = (card(posts[0], True) + "".join(card(p) for p in posts[1:])) if posts else '<p class="empty">The first post is on its way.</p>'
-    body = f"""{CSS}
-<main class="bl">
-<div class="bhead"><div><p class="crumbs"><a href="/">Home</a> / Blog</p><h1 style="margin-top:14px">GoHighLevel setup and automation guides</h1></div>
-<p class="lede" style="margin:0">Guides by <a href="/about" rel="author" style="text-decoration:underline">Rashed Rahman</a> on setting up GoHighLevel, testing workflows and tracking leads from enquiry to booking.</p></div>
-{('<div class="chips" role="group" aria-label="Filter by topic">' + chips + '</div>') if len(cats) > 1 else ''}
-<div class="cards" style="margin-top:28px">{cards}</div>
-<p class="follow">Get new posts on LinkedIn <a class="btn" href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">Follow me ↗</a></p>
+    body = f"""<main id="top">
+<section class="op"><div class="wr in3"><div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Blog</nav><h1 class="h1 sm">GoHighLevel setup and automation guides</h1>
+<p class="ld">Guides by <a href="/about" rel="author">Rashed Rahman</a> on setting up GoHighLevel, testing workflows and tracking leads from enquiry to booking.</p></div><div><img class="art" src="/work/books.webp" alt="" width="700" height="700"></div></div></section>
+<section class="wr" style="padding:clamp(28px,3vw,48px) 0 0"><h2 class="sr">All articles</h2>
+{('<div class="flt" role="group" aria-label="Filter by topic">' + chips + '</div>') if len(cats) > 1 else ''}
+<div class="cards">{cards}</div>
+<p class="follow">Get new posts on LinkedIn <a class="b" href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">Follow me</a></p></section>
 </main>
-<script>{{const b=document.querySelectorAll('.chips button'),c=document.querySelectorAll('.cards .pc');
-b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-pressed',y===x));const f=x.dataset.f;c.forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f))}}));}}</script>"""
+<script>{{const b=document.querySelectorAll('.flt button'),c=document.querySelectorAll('.cards .pc');
+b.forEach(x=>x.addEventListener('click',()=>{{b.forEach(y=>y.setAttribute('aria-pressed',y===x));const f=x.dataset.f,go=()=>c.forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.g!==f));if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches){{const h=document.documentElement;h.style.viewTransitionName='none';c.forEach((k,i)=>k.style.viewTransitionName='post'+i);document.startViewTransition(go).finished.finally(()=>{{h.style.viewTransitionName='';c.forEach(k=>k.style.viewTransitionName='')}})}}else go()}}));}}</script>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "Blog", "@id": url + "#blog", "name": "Rashed Rahman's GoHighLevel blog", "url": url,
          "description": "Browse GoHighLevel guides on CRM setup, lead routing, workflow tests, SMS and sales reports.",
@@ -311,12 +303,13 @@ def build_rss(posts):
 
 def build_sitemap(posts):
     today = dt.date.today().isoformat()
-    urls = [(SITE + "/", today, "monthly", "1.0", SITE + "/rashed-rahman-digital-marketer.jpg"),
+    urls = [(SITE + "/", "2026-12-31",  # change the dates here when a page really changes
+            "monthly", "1.0", SITE + "/rashed-rahman-digital-marketer.jpg"),
             (SITE + "/blog", posts[0]["date"].date().isoformat() if posts else today, "daily", "0.8", None),
-            (SITE + "/about", "2026-12-26", "monthly", "0.9", SITE + "/rashed-rahman-digital-marketer.jpg"),
-            (SITE + "/gohighlevel-expert", "2026-12-26", "monthly", "0.8", None),
+            (SITE + "/about", "2026-12-31", "monthly", "0.9", SITE + "/rashed-rahman-digital-marketer.jpg"),
+            (SITE + "/gohighlevel-expert", "2026-12-31", "monthly", "0.8", None),
             (SITE + "/privacy-policy", "2026-12-09", "yearly", "0.3", None),
-            (SITE + "/digital-products", "2026-12-17", "monthly", "0.5", None)]
+            (SITE + "/digital-products", "2026-12-31", "monthly", "0.5", None)]
     urls += [(f"{SITE}/blog/{p['slug']}", (p.get("updated") or p["date"]).date().isoformat(), "monthly", "0.7", p["og"]) for p in posts]
     body = ""
     for loc, lm, cf, pr, img in urls:
@@ -334,7 +327,7 @@ def update_llms(posts):
     s = re.sub(r"\n## Latest blog posts\n.*?(?=\n## |\Z)", "", s, flags=re.S)
     if posts:
         block = "\n## Latest blog posts\n" + "".join(
-            f"- [{p['title']}]({SITE}/blog/{p['slug']}): {p['description']}\n" for p in posts[:15])
+            f"- [{p['title']}]({SITE}/blog/{p['slug']}): {p['description']}\n" for p in posts)
         s = s.replace("\n## Links\n", block + "\n## Links\n", 1) if "\n## Links\n" in s else s.rstrip() + "\n" + block
     open(path, "w", encoding="utf-8").write(s)
 
@@ -350,6 +343,7 @@ def main():
             make(p, ROOT)
             p["img"] = f"/blog/img/{p['slug']}.webp"
             p["og"] = f"{SITE}/blog/img/{p['slug']}.png"
+            small_cover(p)
     os.makedirs(os.path.join(ROOT, "blog"), exist_ok=True)
     keep = {p["slug"] + ".html" for p in posts} | {"index.html", "rss.xml"}
     for f in os.listdir(os.path.join(ROOT, "blog")):

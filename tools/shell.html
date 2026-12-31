@@ -12,86 +12,45 @@
 <title>{{TITLE}}</title>
 <meta name="description" content="{{DESC}}">
 <meta name="robots" content="{{ROBOTS}}">
-<meta name="theme-color" content="#0A1A0E">
+<meta name="theme-color" content="#1B3325">
 {{SOCIAL}}
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:Archivo;font-style:normal;font-weight:400 800;font-stretch:100% 125%;font-display:swap;src:url(/fonts/archivo-var.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Newsreader;font-style:italic;font-weight:400 500;font-display:swap;src:url(/fonts/newsreader-italic-var.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-/* VOICE: confident, measured, results before adjectives
-   IDEA: the logo's own artwork — a forest-green field crossed by soft light beams, with the folded R as the signature
-   PICTURE: a "before / after" growth panel in the hero, bars drawn to scale, the R mark glowing behind it
-   COLOUR and TYPE: forest #0A1A0E field, brand green #61C558, pale leaf ink; Archivo wide for headlines, Archivo normal for body
-   LAYOUT: one long single page, 1200px column, full-width bands alternating field and deeper field */
-:root{color-scheme:light dark;
---bg:light-dark(#F1F5EF,#0A1A0E);--bg2:light-dark(#FFFFFF,#0E2213);--ink:light-dark(#0B1A0E,#EEF5EC);
---mut:light-dark(#4B5F4E,#9FB7A2);--line:light-dark(#D6E0D3,#1E3823);--g:#61C558;--gt:light-dark(#2B7F27,#7BD873);--on:#07140A}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-stretch:118%;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,4.2vw,46px);letter-spacing:-.01em}
-h3{font-size:20px;line-height:1.2}
-p{margin:0}a{color:inherit}
-.wrap{max-width:1200px;margin:0 auto}
-.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
-.lede{color:var(--mut);max-width:60ch;margin-top:14px;font-size:17.5px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
-.btn.pri{background:var(--g);border-color:var(--g);color:var(--on)}
-.btn:hover{border-color:var(--g)}.btn.pri:hover{filter:brightness(1.08)}
-:focus-visible{outline:3px solid var(--g);outline-offset:3px;border-radius:6px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
 {{SCHEMA}}
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/site.css?v=20261231v6">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-
-<style>
-.nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:24px;min-height:70px;padding:0 max(5vw,18px);max-width:calc(1200px + 2*max(5vw,18px))}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:17px;letter-spacing:-.01em}
-.brand{line-height:0}.brand svg{height:40px;width:auto;flex:none}
-.nav ul{display:flex;align-items:center;gap:26px;list-style:none;margin:0 0 0 auto;padding:0}
-.nav ul a{text-decoration:none;color:var(--ink);font-weight:600;font-size:16px;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
-.nav ul a:hover{color:var(--gt);border-bottom-color:var(--g)}
-.menu{display:none;margin-left:auto;width:44px;height:44px;border-radius:10px;border:1.5px solid var(--line);background:none;color:var(--ink);cursor:pointer}
-@media(max-width:860px){.nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,18px) 16px}
-.nav ul.open{display:flex}.nav ul a{display:block;padding:12px 0;font-size:18px;border:0}.menu{display:block}}
-</style>
-<header class="nav"><div class="wrap">
-  <a class="brand" href="/" aria-label="Rashed Rahman, home"><svg viewBox="203.7 343.0 392.5 114.1" aria-hidden="true"><use href="/logo.svg#logo"/></svg></a>
-  <button class="menu" aria-label="Open menu" aria-expanded="false" id="menu"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 6h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-  <ul id="links"><li><a href="/about">About</a></li><li><a href="/#experience">Experience</a></li><li><a href="/#work">Work</a></li><li><a href="/blog">Blog</a></li><li><a href="/digital-products">Digital Products</a></li><li><a href="/#contact">Get in touch ↗</a></li></ul>
-</div></header>
+<a class="skip" href="#top">Skip to content</a>
+<header class="top"><a class="nm" href="/" aria-label="Rashed Rahman, home"><svg viewBox="203.7 343.0 392.5 114.1" aria-hidden="true"><use href="/logo.svg#logo"/></svg></a><p class="wh"><span>DHAKA, BANGLADESH</span><b><span style="display:inline" data-tz="Asia/Dhaka">GMT+6</span> • <span style="display:inline;text-transform:uppercase" id="date">Open worldwide</span></b></p></header>
+<button id="menu" type="button" aria-expanded="false" aria-controls="links"><i aria-hidden="true"></i>MENU</button>
+<nav id="links" aria-label="Main" inert><h2>Menu</h2><div class="g2"><a href="/#work"><b>Projects</b><span>Selected work</span></a><a href="/#services"><b>Services</b><span>What I do</span></a><a href="/about"><b>About</b><span>Who I am</span></a><a href="/gohighlevel-expert"><b>GoHighLevel</b><span>Setup and repair</span></a><a href="/blog"><b>Blog</b><span>GoHighLevel guides</span></a><a href="/digital-products"><b>Products</b><span>Digital products</span></a><a href="/#experience"><b>Experience</b><span>Where I've worked</span></a><a href="/Rashed-Rahman-Resume.pdf" download="Rashed-Rahman-Resume.pdf"><b>Resume</b><span>Download PDF</span></a><a href="/#contact"><b>Contact</b><span>Say hello</span></a></div>
+<div class="pf"><img class="av" src="/rashed-rahman-avatar.webp" alt="" width="64" height="64" loading="lazy"><p><b>Rashed Rahman</b>GoHighLevel Expert &amp; Digital Marketer</p></div></nav>
 
 {{BODY}}
 
+<div class="ff dk fl"><div class="wr tp"><p class="h">Have a system to fix<b>or just an idea?</b></p><a class="b ac ar" href="/#contact">Let's work together</a></div>
 <footer class="ft"><div class="wrap">
   <div class="ft-grid">
-    <div class="ft-brand"><a class="logo" href="/" aria-label="Rashed Rahman, home"><svg viewBox="203.7 343.0 392.5 114.1" aria-hidden="true"><use href="/logo.svg#logo"/></svg></a>
-      <p>GoHighLevel Expert &amp; Digital Marketer based in Dhaka, Bangladesh.</p>
-      <div class="ft-soc" role="group" aria-label="Social profiles and contact"><a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn" data-soc="LinkedIn">in</a><a href="https://www.facebook.com/rashedrahman.digitalmarketer" rel="me noopener" target="_blank" aria-label="Facebook" title="Facebook" data-soc="Facebook">f</a><a href="https://www.instagram.com/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="Instagram" title="Instagram" data-soc="Instagram">ig</a><a href="https://www.fiverr.com/digitalbee01" rel="me noopener" target="_blank" aria-label="Fiverr" title="Fiverr" data-soc="Fiverr">fi</a><a href="https://www.producthunt.com/@meet_rasherahman" rel="me noopener" target="_blank" aria-label="Product Hunt" title="Product Hunt" data-soc="Product Hunt">ph</a><a href="https://about.me/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="about.me" title="about.me" data-soc="about.me">am</a><a href="https://www.reddit.com/user/rashedrahman23" rel="me noopener" target="_blank" aria-label="Reddit" title="Reddit" data-soc="Reddit">r/</a><a href="https://wa.me/8801839697854" rel="noopener" target="_blank" aria-label="WhatsApp" title="WhatsApp" data-soc="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.7A8 8 0 1 1 21 12z"/></svg></a><a href="mailto:rashed154324@gmail.com" aria-label="Email" title="Email" data-soc="Email"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div>
-      <div class="ft-ai" role="group" aria-labelledby="ft-ai-l"><span id="ft-ai-l">Ask AI about me</span><a href="https://chatgpt.com/?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="ChatGPT" aria-label="Ask ChatGPT about Rashed Rahman (opens in a new tab)">ChatGPT</a><a href="https://claude.ai/new?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Claude" aria-label="Ask Claude about Rashed Rahman (opens in a new tab)">Claude</a><a href="https://www.perplexity.ai/search?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Perplexity" aria-label="Ask Perplexity about Rashed Rahman (opens in a new tab)">Perplexity</a><a href="https://www.google.com/search?udm=50&amp;q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Google AI" aria-label="Ask Google AI about Rashed Rahman (opens in a new tab)">Google AI</a></div></div>
-    <nav aria-label="Footer pages"><h2>Pages</h2><ul>
-      <li><a href="/">Home</a></li><li><a href="/#services">Services</a></li><li><a href="/#work">Work</a></li><li><a href="/#experience">Experience</a></li><li><a href="/about">About</a></li><li><a href="/blog">Blog</a></li><li><a href="/digital-products">Digital Products</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul></nav>
-    <div><h2>Contact</h2><ul>
-      <li><a href="mailto:rashed154324@gmail.com">Email</a></li>
+    <div class="ft-c ft-brand"><div><a class="logo" href="/" aria-label="Rashed Rahman, home"><svg viewBox="203.7 343.0 392.5 114.1" aria-hidden="true"><use href="/logo.svg#logo"/></svg></a>
+      <p>GoHighLevel Expert &amp; Digital Marketer based in Dhaka, Bangladesh.</p></div>
+      <div class="ft-now"><span>My time in Dhaka</span><b data-tz="Asia/Dhaka">GMT+6</b><i class="ft-day" aria-hidden="true"><u></u></i></div></div>
+    <div class="ft-c ft-nav"><nav aria-label="Footer pages"><h2>Explore</h2><ul>
+      <li><a href="/">Home</a></li><li><a href="/#services">Services</a></li><li><a href="/#work">Work</a></li><li><a href="/#experience">Experience</a></li><li><a href="/about">About</a></li><li><a href="/gohighlevel-expert">GoHighLevel Expert</a></li><li><a href="/blog">Blog</a></li><li><a href="/digital-products">Digital Products</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul></nav></div>
+    <div class="ft-c ft-say"><h2>Write to me</h2><button class="em" type="button" aria-label="Copy email address hello@rashedrahman.com">hello@<wbr>rashedrahman.com</button>
+      <ul>
       <li><a href="https://wa.me/8801839697854" rel="noopener" target="_blank">WhatsApp</a></li>
       <li><a href="/Rashed-Rahman-Resume.pdf" download="Rashed-Rahman-Resume.pdf">Download resume</a></li>
       <li><a href="/#contact">Project inquiry form</a></li></ul></div>
+    <div class="ft-c ft-so"><h2>Follow my work</h2><div class="ft-soc" role="group" aria-label="Social profiles and contact"><a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn" data-soc="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#linkedin"/></svg></a><a href="https://www.facebook.com/rashedrahman.digitalmarketer" rel="me noopener" target="_blank" aria-label="Facebook" title="Facebook" data-soc="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#facebook"/></svg></a><a href="https://www.instagram.com/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="Instagram" title="Instagram" data-soc="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#instagram"/></svg></a><a href="https://www.fiverr.com/digitalbee01" rel="me noopener" target="_blank" aria-label="Fiverr" title="Fiverr" data-soc="Fiverr"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#fiverr"/></svg></a><a href="https://www.producthunt.com/@meet_rasherahman" rel="me noopener" target="_blank" aria-label="Product Hunt" title="Product Hunt" data-soc="Product Hunt"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#producthunt"/></svg></a><a href="https://about.me/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="about.me" title="about.me" data-soc="about.me"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#aboutdotme"/></svg></a><a href="https://www.reddit.com/user/rashedrahman23" rel="me noopener" target="_blank" aria-label="Reddit" title="Reddit" data-soc="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#reddit"/></svg></a><a href="https://wa.me/8801839697854" rel="noopener" target="_blank" aria-label="WhatsApp" title="WhatsApp" data-soc="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#whatsapp"/></svg></a><a href="mailto:hello@rashedrahman.com" aria-label="Email" title="Email" data-soc="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#email"/></svg></a></div></div>
+    <div class="ft-c ft-as"><div class="ft-ai" role="group" aria-labelledby="ft-ai-l"><span id="ft-ai-l">Ask AI about me</span><a href="https://chatgpt.com/?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="ChatGPT" aria-label="Ask ChatGPT about Rashed Rahman (opens in a new tab)">ChatGPT</a><a href="https://claude.ai/new?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Claude" aria-label="Ask Claude about Rashed Rahman (opens in a new tab)">Claude</a><a href="https://www.perplexity.ai/search?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Perplexity" aria-label="Ask Perplexity about Rashed Rahman (opens in a new tab)">Perplexity</a><a href="https://www.google.com/search?udm=50&amp;q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Google AI" aria-label="Ask Google AI about Rashed Rahman (opens in a new tab)">Google AI</a></div></div>
   </div>
-  <div class="ft-bar"><span>© 2026 Rashed Rahman. Based in Dhaka, Bangladesh. Bengali &amp; English.</span><a href="#top" id="totop-link">Back to top ↑</a></div>
-</div></footer>
+  <p class="ft-word" data-t="Rashed Rahman" aria-hidden="true">Rashed Rahman</p>
+  <div class="ft-bar"><span>© 2026 Rashed Rahman. Based in Dhaka, Bangladesh. Bengali &amp; English.</span><a href="#top" id="totop-link">Back to top <i aria-hidden="true">↑</i></a></div>
+</div></footer></div>
 <script>document.querySelectorAll(".ft-soc a,.ft-ai a").forEach(function(a){a.addEventListener("click",function(){window.dataLayer=window.dataLayer||[];window.dataLayer.push(a.dataset.ai?{event:"ask_ai_click",ai_tool:a.dataset.ai}:{event:"social_click",social_network:a.dataset.soc});});});</script>
-<script>
-{const menu=document.getElementById('menu'),links=document.getElementById('links');
-menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});}
-</script>
-<script src="/site.js" defer></script>
+<script src="/site.js?v=20261231v6" defer></script>
 </body>
 </html>

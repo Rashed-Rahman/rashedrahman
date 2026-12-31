@@ -2,7 +2,7 @@
 title: "How I Get Contact Form Emails for Free With Web3Forms"
 seo_title: "Web3Forms Contact Form to Email | Rashed Rahman"
 cover_title: "How My Contact Form Reaches My Inbox"
-description: "See how I use Web3Forms to receive portfolio enquiries by email, set up replies, connect a static HTML form and track confirmed submissions."
+description: "Get contact form emails for free with Web3Forms. Connect a static HTML form and track enquiries."
 slug: web3forms-contact-form-to-email
 date: 2026-12-27T07:00:00+06:00
 category: "Case Studies"
