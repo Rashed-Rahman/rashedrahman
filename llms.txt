@@ -27,6 +27,7 @@ SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, te
 - Co-author, "Assessing the impact of climatic factors on dengue fever transmission in Bangladesh", Aerobiologia (Springer Nature, 2024): https://doi.org/10.1007/s10453-024-09814-0
 
 ## Latest blog posts
+- [What Is a GoHighLevel Specialist? A Guide for Hiring Teams](https://www.rashedrahman.com/blog/gohighlevel-specialist): See what a GoHighLevel expert delivers and test a specialist with a sample booking workflow.
 - [How Much Does GoHighLevel Cost Per Month?](https://www.rashedrahman.com/blog/gohighlevel-pricing): Compare GoHighLevel pricing and calculate your monthly bill with email, phone and add-on costs.
 - [How to Use the GoHighLevel Funnel Builder to Book Calls](https://www.rashedrahman.com/blog/gohighlevel-funnel-builder): Build a booking page in GoHighLevel Funnel Builder and track which leads attend qualified calls.
 - [How Do You Onboard a Client in GoHighLevel?](https://www.rashedrahman.com/blog/gohighlevel-onboarding): Use this GoHighLevel onboarding checklist to test lead routing, bookings and handover before launch.
@@ -41,7 +42,6 @@ SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, te
 - [How to Stop a GoHighLevel Workflow When a Lead Replies, Books or Pays](https://www.rashedrahman.com/blog/stop-gohighlevel-workflow-when-lead-replies): Stop GoHighLevel follow-ups when leads reply, book or pay. Test each exit in the workflow logs.
 - [How Do You Rank in Google's Map Pack? A 2026 Local SEO Checklist](https://www.rashedrahman.com/blog/rank-in-google-map-pack): Check profile categories, hours and reviews, then track Google Map Pack rankings across your area.
 - [How to Get Your Business Mentioned in ChatGPT, Perplexity and Google AI Overviews](https://www.rashedrahman.com/blog/get-business-in-ai-search): Check crawler access, verify citations and track your visibility in ChatGPT and Google AI Overviews.
-- [What Is a Good Email Open Rate in 2026? (And the Number That Matters More)](https://www.rashedrahman.com/blog/good-email-open-rate): Compare 2026 email benchmarks by industry, then calculate your click and conversion rates.
 
 ## Links
 - [Digital Products](https://www.rashedrahman.com/digital-products): tools I use and recommend (affiliate links): Hostinger, RedotPay
