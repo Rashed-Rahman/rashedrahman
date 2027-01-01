@@ -1,7 +1,8 @@
 ---
 title: "What Is a GoHighLevel Specialist? A Guide for Hiring Teams"
-seo_title: "GoHighLevel Expert or Specialist? | Rashed Rahman"
-description: "See what a GoHighLevel expert delivers and test a specialist with a sample booking workflow."
+seo_title: "What Does a GoHighLevel Specialist Do? | Rashed Rahman"
+description: "See what a GoHighLevel specialist does, which type your project needs and how to test one with a small booking workflow before you sign off a large quote."
+summary: "See what a GoHighLevel expert delivers and test a specialist with a sample booking workflow."
 slug: gohighlevel-specialist
 date: 2026-12-31T12:22:00+06:00
 category: "GHL Setup"

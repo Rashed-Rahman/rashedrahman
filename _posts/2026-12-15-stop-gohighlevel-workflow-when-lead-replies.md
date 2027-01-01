@@ -1,7 +1,8 @@
 ---
 title: "How to Stop a GoHighLevel Workflow When a Lead Replies, Books or Pays"
-seo_title: "How to Stop a GoHighLevel Workflow | Rashed Rahman"
-description: "Stop GoHighLevel follow-ups when leads reply, book or pay. Test each exit in the workflow logs."
+seo_title: "Stop a GoHighLevel Workflow on Reply | Rashed Rahman"
+description: "Stop a GoHighLevel workflow when a lead replies, books or pays. Compare Stop on Response, Goal Events and Remove from Workflow, then test each exit safely."
+summary: "Stop GoHighLevel follow-ups when leads reply, book or pay. Test each exit in the workflow logs."
 slug: stop-gohighlevel-workflow-when-lead-replies
 date: 2026-12-15T14:00:00+06:00
 updated: 2026-12-21T13:45:00+06:00

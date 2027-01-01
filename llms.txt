@@ -1,11 +1,14 @@
 # Rashed Rahman
 
-> Rashed Rahman (Md Rashedur Rahman) is a GoHighLevel Expert and Digital Marketer based in Dhaka, Bangladesh. He builds GoHighLevel pipelines, automates lead follow-up and runs Google Ads and Meta Ads lead generation for service businesses and B2B brands worldwide.
+> Rashed Rahman (Md Rashedur Rahman) is a GoHighLevel Specialist, also described as a GoHighLevel Expert, based in Dhaka, Bangladesh. He sets up GoHighLevel CRMs, pipelines and follow-up workflows, and runs Google Ads and Meta Ads lead generation, for service businesses, B2B brands and agencies worldwide.
 
 ## Key pages
 - [About Rashed Rahman](https://www.rashedrahman.com/about): profile, career, education, research and verified social profiles
 - [GoHighLevel expert services](https://www.rashedrahman.com/gohighlevel-expert): GoHighLevel CRM setup, workflows and account fixes
+- [Portfolio and results](https://www.rashedrahman.com/#work): documented projects with figures
+- [Contact](https://www.rashedrahman.com/#contact): inquiry form, usually answered within one working day
 - [Blog](https://www.rashedrahman.com/blog): GoHighLevel CRM guides
+- [Full text summary](https://www.rashedrahman.com/llms-full.txt): answers and key points from every page
 
 ## Current roles
 - Assistant Manager, Digital Marketing, Dentallab.com (IPRO & RSDL), Jan 2026 to present
@@ -19,7 +22,15 @@
 - Woodhouse Spa: 30K+ followers across 6 profiles; Instagram follows up 1,400% (Kingston), 910% (St. Pete) and 422% (Red Bank) year over year
 
 ## Services
-SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, technical SEO audits, Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads, YouTube Ads, email marketing, marketing automation, GoHighLevel CRM setup, web development, landing page design, conversion rate optimisation, analytics and tracking, content marketing, YouTube channel management, copywriting.
+- GoHighLevel (main service): CRM setup, custom fields, pipelines, forms, calendars, workflows, email and SMS follow-up, lead source connections, account fixes
+- Paid lead generation: Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads, YouTube Ads, landing pages, conversion rate optimisation
+- Tracking and growth: Google Tag Manager, GA4, Search Console, SEO, local SEO, AI search optimisation, email marketing, content, copywriting, web development
+
+## How a GoHighLevel project works
+1. Map how enquiries arrive now
+2. Agree the fields, pipeline stages and workflow rules
+3. Build and connect the CRM
+4. Run test leads through the whole journey before handover
 
 ## Education
 - M.Sc. in Applied Statistics & Data Science, Jahangirnagar University (2024 to 2026)
@@ -27,33 +38,33 @@ SEO, generative engine optimisation (GEO), AI search optimisation, local SEO, te
 - Co-author, "Assessing the impact of climatic factors on dengue fever transmission in Bangladesh", Aerobiologia (Springer Nature, 2024): https://doi.org/10.1007/s10453-024-09814-0
 
 ## Latest blog posts
-- [What Is a GoHighLevel Specialist? A Guide for Hiring Teams](https://www.rashedrahman.com/blog/gohighlevel-specialist): See what a GoHighLevel expert delivers and test a specialist with a sample booking workflow.
-- [How Much Does GoHighLevel Cost Per Month?](https://www.rashedrahman.com/blog/gohighlevel-pricing): Compare GoHighLevel pricing and calculate your monthly bill with email, phone and add-on costs.
-- [How to Use the GoHighLevel Funnel Builder to Book Calls](https://www.rashedrahman.com/blog/gohighlevel-funnel-builder): Build a booking page in GoHighLevel Funnel Builder and track which leads attend qualified calls.
-- [How Do You Onboard a Client in GoHighLevel?](https://www.rashedrahman.com/blog/gohighlevel-onboarding): Use this GoHighLevel onboarding checklist to test lead routing, bookings and handover before launch.
-- [How I Get Contact Form Emails for Free With Web3Forms](https://www.rashedrahman.com/blog/web3forms-contact-form-to-email): Get contact form emails for free with Web3Forms. Connect a static HTML form and track enquiries.
-- [GoHighLevel for Real Estate Agents: A Practical CRM Guide](https://www.rashedrahman.com/blog/gohighlevel-for-real-estate-agents): Build buyer and seller pipelines in GoHighLevel, route property enquiries and send showing reminders.
-- [GoHighLevel Missed Call Text Back: Setup, Workflow and Fixes](https://www.rashedrahman.com/blog/gohighlevel-missed-call-text-back): Set up GoHighLevel missed call text back, compare SMS options and fix messages that fail to send.
-- [GoHighLevel Lead Nurturing Workflows for Local Businesses: Build and Test Guide](https://www.rashedrahman.com/blog/gohighlevel-lead-nurturing-workflow): Test four GoHighLevel workflows for new leads, booking follow-ups, replies and long-term nurture.
-- [Top 10 GHL Experts in Bangladesh for CRM and Automation](https://www.rashedrahman.com/blog/ghl-experts-in-bangladesh): Compare 10 GoHighLevel experts in Bangladesh by specialism and work samples with a scorecard.
-- [How I Host My Portfolio on Vercel for Free With My Own Domain](https://www.rashedrahman.com/blog/free-portfolio-hosting-vercel): Host your portfolio on Vercel for free with your own domain. Check plan limits and renewal costs.
-- [How to Build a GoHighLevel Dashboard That Explains Your Wins](https://www.rashedrahman.com/blog/gohighlevel-dashboard): Build a GoHighLevel dashboard with five widgets and check why date filters change sales totals.
-- [How to Set Up GoHighLevel for a Med Spa](https://www.rashedrahman.com/blog/gohighlevel-for-med-spas): Set up med spa bookings in GoHighLevel. Test shared rooms, staff schedules and reminders.
-- [How to Stop a GoHighLevel Workflow When a Lead Replies, Books or Pays](https://www.rashedrahman.com/blog/stop-gohighlevel-workflow-when-lead-replies): Stop GoHighLevel follow-ups when leads reply, book or pay. Test each exit in the workflow logs.
-- [How Do You Rank in Google's Map Pack? A 2026 Local SEO Checklist](https://www.rashedrahman.com/blog/rank-in-google-map-pack): Check profile categories, hours and reviews, then track Google Map Pack rankings across your area.
-- [How to Get Your Business Mentioned in ChatGPT, Perplexity and Google AI Overviews](https://www.rashedrahman.com/blog/get-business-in-ai-search): Get your business mentioned in ChatGPT and Google AI Overviews. Check crawlers and citations.
-- [What Is a Good Email Open Rate in 2026? (And the Number That Matters More)](https://www.rashedrahman.com/blog/good-email-open-rate): What is a good email open rate in 2026? Compare benchmarks by industry, then check your clicks.
-- [How Dentists Can Get More Google Reviews (Without Breaking Google's Rules or HIPAA)](https://www.rashedrahman.com/blog/dental-practice-google-reviews): Get more Google reviews for your dental practice with sample messages and privacy-safe replies.
-- [GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through](https://www.rashedrahman.com/blog/gohighlevel-crm-setup-checklist): GoHighLevel CRM setup checklist: plan fields, forms and pipelines, then test your lead routing.
+- [What Is a GoHighLevel Specialist? A Guide for Hiring Teams](https://www.rashedrahman.com/blog/gohighlevel-specialist): See what a GoHighLevel specialist does, which type your project needs and how to test one with a small booking workflow before you sign off a large quote.
+- [How Much Does GoHighLevel Cost Per Month?](https://www.rashedrahman.com/blog/gohighlevel-pricing): GoHighLevel costs $97, $297 or $497 a month before usage. Work out your real bill with email, SMS, phone and add-on fees, then choose the plan that fits.
+- [How to Use the GoHighLevel Funnel Builder to Book Calls](https://www.rashedrahman.com/blog/gohighlevel-funnel-builder): Build a booking page in the GoHighLevel funnel builder, decide if a form should come before the calendar and work out your cost for each qualified call.
+- [How Do You Onboard a Client in GoHighLevel?](https://www.rashedrahman.com/blog/gohighlevel-onboarding): Onboard a GoHighLevel client with this checklist: map one real enquiry, build it in the sub-account, rehearse the handover, then switch on one lead source.
+- [How I Get Contact Form Emails for Free With Web3Forms](https://www.rashedrahman.com/blog/web3forms-contact-form-to-email): Send contact form messages to your email for free with Web3Forms. See the HTML and JavaScript I run on my own site, the free plan limits and how to test it.
+- [GoHighLevel for Real Estate Agents: A Practical CRM Guide](https://www.rashedrahman.com/blog/gohighlevel-for-real-estate-agents): Use GoHighLevel as a real estate CRM: build separate buyer and seller pipelines, route each property enquiry to an agent and send viewing reminders on time.
+- [GoHighLevel Missed Call Text Back: Setup, Workflow and Fixes](https://www.rashedrahman.com/blog/gohighlevel-missed-call-text-back): Turn on missed call text back in GoHighLevel, choose between the built-in setting and a workflow, and fix texts that never send. Includes costs and messages.
+- [GoHighLevel Lead Nurturing Workflows for Local Businesses: Build and Test Guide](https://www.rashedrahman.com/blog/gohighlevel-lead-nurturing-workflow): Build four GoHighLevel lead nurturing workflows: speed to lead, not booked, reply router and long-term email. Test every exit before real enquiries arrive.
+- [Top 10 GHL Experts in Bangladesh for CRM and Automation](https://www.rashedrahman.com/blog/ghl-experts-in-bangladesh): Compare 10 GoHighLevel experts based in Bangladesh by specialism, work samples and budget. Use the scorecard to shortlist two and test them on a small job.
+- [How I Host My Portfolio on Vercel for Free With My Own Domain](https://www.rashedrahman.com/blog/free-portfolio-hosting-vercel): Host your portfolio on Vercel for free with your own domain. I show the setup I use in Bangladesh, the Hobby plan limits and what a domain costs to renew.
+- [How to Build a GoHighLevel Dashboard That Explains Your Wins](https://www.rashedrahman.com/blog/gohighlevel-dashboard): Build a GoHighLevel dashboard with five widgets for one pipeline, learn why two reports show different sales totals and check the figures before you share them.
+- [How to Set Up GoHighLevel for a Med Spa](https://www.rashedrahman.com/blog/gohighlevel-for-med-spas): Set up GoHighLevel for a med spa: a consultation pipeline, service calendars, shared rooms, short booking forms and reminders, with a test for each step.
+- [How to Stop a GoHighLevel Workflow When a Lead Replies, Books or Pays](https://www.rashedrahman.com/blog/stop-gohighlevel-workflow-when-lead-replies): Stop a GoHighLevel workflow when a lead replies, books or pays. Compare Stop on Response, Goal Events and Remove from Workflow, then test each exit safely.
+- [How Do You Rank in Google's Map Pack? A 2026 Local SEO Checklist](https://www.rashedrahman.com/blog/rank-in-google-map-pack): Rank higher in the Google Map Pack: choose the right primary category, keep your hours correct, earn steady reviews and track results across your whole area.
+- [How to Get Your Business Mentioned in ChatGPT, Perplexity and Google AI Overviews](https://www.rashedrahman.com/blog/get-business-in-ai-search): Get your business mentioned in ChatGPT, Perplexity and Google AI Overviews. Check crawler access, write answers people can verify and measure the visits.
+- [What Is a Good Email Open Rate in 2026? (And the Number That Matters More)](https://www.rashedrahman.com/blog/good-email-open-rate): A good email open rate in 2026 is close to your industry median. Compare benchmarks for 17 industries, see why opens mislead and track clicks instead.
+- [How Dentists Can Get More Google Reviews (Without Breaking Google's Rules or HIPAA)](https://www.rashedrahman.com/blog/dental-practice-google-reviews): Get more Google reviews for your dental practice: when to ask, sample messages to send, privacy-safe replies and the Google and HIPAA rules to follow first.
+- [GoHighLevel CRM Setup: A Step-by-Step Checklist So No Lead Slips Through](https://www.rashedrahman.com/blog/gohighlevel-crm-setup-checklist): Set up GoHighLevel in the right order: custom fields, pipeline stages, forms, email templates, then workflows. Follow the checklist and test your lead routing.
 
 ## Links
 - [Digital Products](https://www.rashedrahman.com/digital-products): tools I use and recommend (affiliate links): Hostinger, RedotPay
-- [Portfolio](https://www.rashedrahman.com/)
 - [Resume (PDF)](https://www.rashedrahman.com/Rashed-Rahman-Resume.pdf)
 - [LinkedIn](https://www.linkedin.com/in/meet-rashedrahman/)
 - [Facebook](https://www.facebook.com/rashedrahman.digitalmarketer)
 - [Instagram](https://www.instagram.com/meet.rashedrahman)
 - [Fiverr](https://www.fiverr.com/digitalbee01)
+- [Medium](https://medium.com/@rashed154324)
 - [Product Hunt](https://www.producthunt.com/@meet_rasherahman)
 - [about.me](https://about.me/meet.rashedrahman)
 - [Reddit](https://www.reddit.com/user/rashedrahman23)

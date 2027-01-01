@@ -17,6 +17,7 @@ User-agent: *
 Allow: /
 Disallow: /_posts/
 Disallow: /tools/
+Disallow: /docs/
 Disallow: /BLOG_GUIDE.md
 
 Sitemap: https://www.rashedrahman.com/sitemap.xml

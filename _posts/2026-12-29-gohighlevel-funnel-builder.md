@@ -1,7 +1,8 @@
 ---
 title: "How to Use the GoHighLevel Funnel Builder to Book Calls"
-seo_title: "GoHighLevel Funnel Builder Guide | Rashed Rahman"
-description: "Build a booking page in GoHighLevel Funnel Builder and track which leads attend qualified calls."
+seo_title: "GoHighLevel Funnel Builder: Book Calls | Rashed Rahman"
+description: "Build a booking page in the GoHighLevel funnel builder, decide if a form should come before the calendar and work out your cost for each qualified call."
+summary: "Build a booking page in GoHighLevel Funnel Builder and track which leads attend qualified calls."
 slug: gohighlevel-funnel-builder
 date: 2026-12-29T13:13:00+06:00
 category: "GHL Lead Generation"

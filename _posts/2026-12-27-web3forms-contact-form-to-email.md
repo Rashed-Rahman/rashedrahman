@@ -1,8 +1,9 @@
 ---
 title: "How I Get Contact Form Emails for Free With Web3Forms"
-seo_title: "Web3Forms Contact Form to Email | Rashed Rahman"
+seo_title: "Web3Forms: Contact Form to Email, Free | Rashed Rahman"
 cover_title: "How My Contact Form Reaches My Inbox"
-description: "Get contact form emails for free with Web3Forms. Connect a static HTML form and track enquiries."
+description: "Send contact form messages to your email for free with Web3Forms. See the HTML and JavaScript I run on my own site, the free plan limits and how to test it."
+summary: "Get contact form emails for free with Web3Forms. Connect a static HTML form and track enquiries."
 slug: web3forms-contact-form-to-email
 date: 2026-12-27T07:00:00+06:00
 category: "Case Studies"

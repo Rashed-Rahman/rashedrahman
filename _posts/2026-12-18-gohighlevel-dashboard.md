@@ -1,7 +1,8 @@
 ---
 title: "How to Build a GoHighLevel Dashboard That Explains Your Wins"
-seo_title: "GoHighLevel Sales Dashboard | Rashed Rahman"
-description: "Build a GoHighLevel dashboard with five widgets and check why date filters change sales totals."
+seo_title: "Build a GoHighLevel Sales Dashboard | Rashed Rahman"
+description: "Build a GoHighLevel dashboard with five widgets for one pipeline, learn why two reports show different sales totals and check the figures before you share them."
+summary: "Build a GoHighLevel dashboard with five widgets and check why date filters change sales totals."
 slug: gohighlevel-dashboard
 date: 2026-12-18T12:24:00+06:00
 updated: 2026-12-21T13:45:00+06:00

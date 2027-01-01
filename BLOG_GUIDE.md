@@ -70,8 +70,8 @@ Adapt the structure to the topic while maintaining comprehensive coverage:
 
 | Element | Requirement |
 | --- | --- |
-| SEO Title | Aim for 40–50 characters including the brand, with the topic first |
-| Meta Description | Aim for 85–105 characters, with the main benefit first |
+| SEO Title | Aim for 50–60 characters including the brand, with the topic first. Never write "in Bangladesh" in a title |
+| Meta Description | Aim for 140–160 characters, with the main benefit first. Mention Bangladesh only where it helps |
 | Primary Keyword | One main target |
 | Secondary Keywords | 2 to 3 |
 | URL Slug | Short and descriptive |
@@ -204,7 +204,7 @@ The master prompt above sets what to write. This appendix covers the site mechan
 ## How the blog works
 
 - Each post is one Markdown file in `_posts/`, named `YYYY-MM-DD-slug.md`.
-- `python3 tools/build_blog.py` turns every post into `blog/<slug>.html` and rebuilds `blog/index.html`, `blog/rss.xml`, `sitemap.xml` and the "Latest blog posts" section of `llms.txt`.
+- `python3 tools/build_blog.py` turns every post into `blog/<slug>.html` and rebuilds `blog/index.html`, `blog/rss.xml`, `feed.xml`, `sitemap.xml`, `llms-full.txt` and the "Latest blog posts" section of `llms.txt`.
 - Commit changed files to a new branch of `Rashed-Rahman/rashedrahman` and open a pull request; Vercel deploys `main` once Rashed merges it.
 - `blog/rss.xml` is generated as a website feed only. Do not connect it to any LinkedIn auto-publishing service; Buffer is the sole method for publishing blog posts to LinkedIn.
 - Never edit files in `blog/` by hand. They are regenerated on every build.
@@ -218,23 +218,36 @@ The build script accepts only these categories. Use the one that fits the topic,
 
 ## Mapping the master prompt to this site
 
-- **SEO title and meta description:** `seo_title` and `description` in the front matter. Use section 5 as an editorial target. Preview desktop and mobile widths before publishing. Aim for titles below 550 px at 20 px Arial and descriptions below 660 px at 14 px Arial. These are estimates, not Google limits.
+- **SEO title and meta description:** `seo_title` and `description` in the front matter. Use section 5 as an editorial target. Preview desktop and mobile widths before publishing. Aim for titles below 585 px at 20 px Arial. Google may cut long descriptions on phones, so put the main point in the first 100 characters. These are estimates, not Google limits.
 - **H1:** the `title` field. Don't add another H1 in the body.
 - **FAQs:** the `faq` field, which the build renders on the page and outputs as FAQPage schema. The first FAQ should be the title question.
 - **Key takeaways:** the `tldr` field, rendered at the top of the post.
-- **Related articles:** the build adds a "Keep reading" section automatically; also link related posts in the body as `/blog/<slug>`.
-- **Schema:** BlogPosting, FAQPage and BreadcrumbList are generated automatically, with the author linked to `/about`. Report any extra schema as a recommendation rather than adding it by hand.
+- **Related articles:** the build adds a "Keep reading" section automatically, choosing the closest topics and making sure every post is linked from at least two others; also link related posts in the body as `/blog/<slug>`.
+- **Schema:** WebPage, BlogPosting, FAQPage, Person and BreadcrumbList are generated automatically, all tied to the one Person ID `https://www.rashedrahman.com/#person`. Google no longer shows FAQ rich results, so FAQs are there for readers and answer engines, not for extra space in search. Report any extra schema as a recommendation rather than adding it by hand.
 - **Canonical URL:** set automatically to `https://www.rashedrahman.com/blog/<slug>`.
 - **Images:** the featured image is generated automatically (see Feature images below). For inline images, add 3 entries for the post to `tools/inline_images.yaml` (kinds: `flow` for ordered steps, `compare` for 2 or 3 columns, `takeaways` for key points), using only facts from the post, then run `python3 tools/make_inline.py` before `tools/build_blog.py`. It renders branded 1200 x 675 (compare: 1200 x 600) WebP images to `blog/img/inline/`, plus a one-column phone version of each (`<file>-mobile.webp`, 800 wide, large text) that screens up to 640px wide load instead, and inserts each figure, with alt text, title and caption, before the heading you name. Don't use screenshots of third-party interfaces unless you took them yourself from a live account.
 - **Calls to action:** link to `/#contact` or `/gohighlevel-expert` where it genuinely helps.
+
+## Automatic checks
+
+`python3 tools/build_blog.py` also refreshes the main pages' titles and schema and then checks the whole site. It stops with `ERROR` lines if something is wrong: a missing or repeated title or description, a wrong canonical, a broken link or anchor, a missing image, alt text or size, a skipped heading level, an orphan page, faulty structured data, or a sitemap, RSS or llms.txt that does not match the pages. Do not hand over files until it says `0 error(s)`.
+
+- Add `--keep-images` when you did not change any cover. Existing covers then stay exactly as they are and only new ones are drawn.
+- Titles, descriptions, social images and dates of the main pages, and everything about Rashed as a person (job title, profiles, services), live in `tools/site_meta.py`. Change them there, never in the page's `<head>`.
+- When `site.css` or `site.js` changes, raise `ASSET_V` in the same file.
+- To run only the checks: `python3 tools/check_site.py`.
+- Set `updated:` only when the article itself changed in a way a reader would notice. Changing a title or description does not count.
+- Link to other pages of this site as `/blog/<slug>` or `/#contact`, not with the full domain.
+- Details are in `docs/SEO_GUIDE.md` and `docs/MAINTENANCE_CHECKLIST.md`.
 
 ## Front matter template
 
 ```
 ---
 title: "Question-style or benefit-led title, under 70 characters if possible"
-seo_title: "Aim for 40–50 characters, ends with | Rashed Rahman"
-description: "Aim for 85–105 characters. States the answer or benefit and includes the main keyword."
+seo_title: "Aim for 50–60 characters, ends with | Rashed Rahman"
+description: "Aim for 140–160 characters. States the answer or benefit and includes the main keyword."
+summary: "85–105 characters. The short line shown on blog cards."
 slug: lowercase-words-with-hyphens
 date: YYYY-MM-DDTHH:MM:00+06:00
 updated: YYYY-MM-DDTHH:MM:00+06:00   # optional; set it when you revise a post. Shows "Updated" on the page and sets dateModified and the sitemap date
@@ -285,6 +298,6 @@ Generate with `python3 tools/make_linkedin.py <slug> <out_dir>`. It writes `<slu
 3. Write the post to `_posts/`. Set `date` to the current Asia/Dhaka time (it must not be in the future, or the post will be held back). Verify the article body meets the 3,000-word minimum in section 4 of the master prompt.
 4. Run `python3 tools/build_blog.py`. Fix any error it prints and run it again.
 5. Check that `blog/<slug>.html` exists and that the new post is listed in `blog/index.html`, `blog/rss.xml`, `sitemap.xml` and `llms.txt`. Check the tables, any inline HTML, source links, mobile layout and keyboard access on the generated HTML page.
-6. Commit only the changed website files to GitHub: the new `_posts/` file, everything in `blog/`, `sitemap.xml` and `llms.txt`. Preserve folder paths such as `blog/img/`.
+6. Commit only the changed website files to GitHub: the new `_posts/` file, everything in `blog/`, `feed.xml`, `sitemap.xml`, `llms.txt` and `llms-full.txt`. Preserve folder paths such as `blog/img/`.
 7. Upload the generated LinkedIn PNG to Buffer and schedule the caption on the connected LinkedIn channel. Include the article URL in the caption; no first comment is needed. Never use RSS auto-sharing or manual LinkedIn publishing as a fallback; if Buffer cannot schedule the post, report the blocker.
 8. Report the deliverables in section 11 of the master prompt (keyword research, competitor gaps, metadata, internal and external links, image concepts with filenames, alt text, titles and captions, schema notes and the QA check), plus the URL (`https://www.rashedrahman.com/blog/<slug>`), category, GitHub pull request and Buffer schedule status.

@@ -1,7 +1,8 @@
 ---
 title: "How Do You Rank in Google's Map Pack? A 2026 Local SEO Checklist"
 seo_title: "How to Rank in the Google Map Pack | Rashed Rahman"
-description: "Check profile categories, hours and reviews, then track Google Map Pack rankings across your area."
+description: "Rank higher in the Google Map Pack: choose the right primary category, keep your hours correct, earn steady reviews and track results across your whole area."
+summary: "Check profile categories, hours and reviews, then track Google Map Pack rankings across your area."
 slug: rank-in-google-map-pack
 date: 2026-12-14T12:20:00+06:00
 updated: 2026-12-21T13:45:00+06:00

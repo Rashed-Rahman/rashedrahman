@@ -1,7 +1,8 @@
 ---
 title: "How Do You Onboard a Client in GoHighLevel?"
-seo_title: "GoHighLevel Onboarding Checklist | Rashed Rahman"
-description: "Use this GoHighLevel onboarding checklist to test lead routing, bookings and handover before launch."
+seo_title: "GoHighLevel Client Onboarding Checklist | Rashed Rahman"
+description: "Onboard a GoHighLevel client with this checklist: map one real enquiry, build it in the sub-account, rehearse the handover, then switch on one lead source."
+summary: "Use this GoHighLevel onboarding checklist to test lead routing, bookings and handover before launch."
 slug: gohighlevel-onboarding
 cover_title: "GoHighLevel Onboarding Checklist for Agencies"
 image_alt: "GoHighLevel onboarding checklist for agencies"
