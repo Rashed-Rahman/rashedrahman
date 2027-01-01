@@ -181,7 +181,7 @@ def card(p, featured=False):
         tl = "".join(f"<li>{e(t)}</li>" for t in p["tldr"][:3])
         return (f'<a class="pc feat" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}" data-g="{e(GROUP_OF[p["category"]])}"><div>'
                 f'<span class="cat">Latest · {e(p["category"])}</span><h3>{e(p["title"])}</h3>'
-                f'<p>{e(p["description"])}</p><span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd b ac ar">Read the article</span></div>'
+                f'<p>{e(p["description"])}</p><span class="m">{fmt_date(p["date"])} · {p["minutes"]} min read</span><span class="rd b">Read the article</span></div>'
                 f'<img class="fi" src="{p["img"]}"{small(p, "(max-width:980px) 92vw, 50vw")} alt="" width="1200" height="630" loading="lazy" decoding="async"></a>')
     return (f'<a class="pc" href="/blog/{p["slug"]}" data-cat="{e(p["category"])}" data-g="{e(GROUP_OF[p["category"]])}"><img class="pi" src="{p["img"]}"{small(p, "(max-width:640px) 92vw, (max-width:980px) 46vw, 30vw")} alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">{e(p["category"])}</span>'
             f'<h3>{e(p["title"])}</h3><p>{e(p["description"])}</p>'
@@ -199,18 +199,18 @@ def build_post(p, posts):
     others = [x for x in posts if x["slug"] != p["slug"]]
     same = [x for x in others if x["category"] == p["category"]]
     rel = (same + [x for x in others if x not in same])[:3]
-    rel_html = (f'<section class="related"><div class="wr"><h2 class="h2 ink" data-r>Keep reading</h2><div class="cards">{"".join(card(x) for x in rel)}</div></div></section>' if rel else "")
+    rel_html = (f'<section class="related"><div class="wr"><h2 class="h2">Keep reading</h2><div class="cards">{"".join(card(x) for x in rel)}</div></div></section>' if rel else "")
     body = f"""<main id="top">
 <section class="op po"><div class="wr in3"><div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a> / {e(p['category'])}</nav>
 <h1 class="h1 sm">{e(p['title'])}</h1>
 <p class="meta"><span class="cat">{e(p['category'])}</span><span>By <a href="/about" rel="author">Rashed Rahman</a></span><time datetime="{p['date'].isoformat()}">{fmt_date(p['date'])}</time>{(f'<span>Updated <time datetime="{p["updated"].isoformat()}">{fmt_date(p["updated"])}</time></span>') if p.get("updated") else ''}<span>{p['minutes']} min read</span></p></div></div></section>
 <img class="cover" src="{p['img']}"{small(p, "(max-width:1160px) 93vw, 1080px")} alt="{e(p.get('image_alt') or p['title'])}" width="1200" height="630" fetchpriority="high">
-<div class="pg">{toc}<article class="post">
+<div class="sheet" style="margin-top:calc(-1*clamp(60px,9vw,150px));padding:clamp(60px,9vw,150px) 0 clamp(60px,7vw,110px)"><div class="pg">{toc}<article class="post">
 <aside class="tldr"><h2>Key takeaways</h2><ul>{tldr}</ul></aside>
 <div class="prose">{body_html}</div>
 <section class="faqb"><h2>Frequently asked questions</h2>{faq}</section>
 <aside class="author"><img src="/rashed-rahman-avatar.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="84" height="84" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel Expert and Digital Marketer. Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="b" href="/#contact">Work with me</a></aside>
-</article></div>{rel_html}</main>"""
+</article></div></div>{rel_html}</main>"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "BlogPosting", "@id": url + "#post", "headline": p["title"], "description": p["description"],
          "url": url, "mainEntityOfPage": url, "datePublished": p["date"].isoformat(),
@@ -245,8 +245,8 @@ def build_index(posts):
     cards = (card(posts[0], True) + "".join(card(p) for p in posts[1:])) if posts else '<p class="empty">The first post is on its way.</p>'
     body = f"""<main id="top">
 <section class="op"><div class="wr in3"><div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Blog</nav><h1 class="h1 sm">GoHighLevel setup and automation guides</h1>
-<p class="ld">Guides by <a href="/about" rel="author">Rashed Rahman</a> on setting up GoHighLevel, testing workflows and tracking leads from enquiry to booking.</p></div><div><img class="art" src="/work/books.webp" alt="" width="700" height="700"></div></div></section>
-<section class="wr" style="padding:clamp(28px,3vw,48px) 0 0"><h2 class="sr">All articles</h2>
+<p class="ld">Guides by <a href="/about" rel="author">Rashed Rahman</a> on setting up GoHighLevel, testing workflows and tracking leads from enquiry to booking.</p></div><div class="st" data-f="text" aria-hidden="true"></div></div></section>
+<section class="wr"><h2 class="sr">All articles</h2>
 {('<div class="flt" role="group" aria-label="Filter by topic">' + chips + '</div>') if len(cats) > 1 else ''}
 <div class="cards">{cards}</div>
 <p class="follow">Get new posts on LinkedIn <a class="b" href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">Follow me</a></p></section>
@@ -303,13 +303,13 @@ def build_rss(posts):
 
 def build_sitemap(posts):
     today = dt.date.today().isoformat()
-    urls = [(SITE + "/", "2026-12-31",  # change the dates here when a page really changes
+    urls = [(SITE + "/", "2027-01-01",  # change the dates here when a page really changes
             "monthly", "1.0", SITE + "/rashed-rahman-digital-marketer.jpg"),
             (SITE + "/blog", posts[0]["date"].date().isoformat() if posts else today, "daily", "0.8", None),
-            (SITE + "/about", "2026-12-31", "monthly", "0.9", SITE + "/rashed-rahman-digital-marketer.jpg"),
-            (SITE + "/gohighlevel-expert", "2026-12-31", "monthly", "0.8", None),
+            (SITE + "/about", "2027-01-01", "monthly", "0.9", SITE + "/rashed-rahman-digital-marketer.jpg"),
+            (SITE + "/gohighlevel-expert", "2027-01-01", "monthly", "0.8", None),
             (SITE + "/privacy-policy", "2026-12-09", "yearly", "0.3", None),
-            (SITE + "/digital-products", "2026-12-31", "monthly", "0.5", None)]
+            (SITE + "/digital-products", "2027-01-01", "monthly", "0.5", None)]
     urls += [(f"{SITE}/blog/{p['slug']}", (p.get("updated") or p["date"]).date().isoformat(), "monthly", "0.7", p["og"]) for p in posts]
     body = ""
     for loc, lm, cf, pr, img in urls:

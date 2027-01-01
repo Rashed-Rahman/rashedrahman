@@ -10,146 +10,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Web3Forms Contact Form to Email | Rashed Rahman</title>
-<meta name="description" content="See how I use Web3Forms to receive portfolio enquiries by email, set up replies, connect a static HTML form and track confirmed submissions.">
+<meta name="description" content="Get contact form emails for free with Web3Forms. Connect a static HTML form and track enquiries.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0A1A0E">
+<meta name="theme-color" content="#DCE8D5">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Rashed Rahman">
 <meta property="og:title" content="Web3Forms Contact Form to Email | Rashed Rahman">
-<meta property="og:description" content="See how I use Web3Forms to receive portfolio enquiries by email, set up replies, connect a static HTML form and track confirmed submissions.">
+<meta property="og:description" content="Get contact form emails for free with Web3Forms. Connect a static HTML form and track enquiries.">
 <meta property="og:url" content="https://www.rashedrahman.com/blog/web3forms-contact-form-to-email">
 <meta property="og:image" content="https://www.rashedrahman.com/blog/img/web3forms-contact-form-to-email.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How I Get Contact Form Emails for Free With Web3Forms">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-27T07:00:00+06:00">
+<meta property="article:modified_time" content="2026-12-27T07:00:00+06:00">
+<meta property="article:author" content="https://www.rashedrahman.com/about">
+<meta property="article:section" content="Case Studies">
+<meta name="author" content="Rashed Rahman">
+<meta name="twitter:image" content="https://www.rashedrahman.com/blog/img/web3forms-contact-form-to-email.png">
 <meta name="twitter:title" content="Web3Forms Contact Form to Email | Rashed Rahman">
-<meta name="twitter:description" content="See how I use Web3Forms to receive portfolio enquiries by email, set up replies, connect a static HTML form and track confirmed submissions.">
+<meta name="twitter:description" content="Get contact form emails for free with Web3Forms. Connect a static HTML form and track enquiries.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Rashed Rahman blog" href="https://www.rashedrahman.com/blog/rss.xml">
 <link rel="canonical" href="https://www.rashedrahman.com/blog/web3forms-contact-form-to-email">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:Archivo;font-style:normal;font-weight:400 800;font-stretch:100% 125%;font-display:swap;src:url(/fonts/archivo-var.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Newsreader;font-style:italic;font-weight:400 500;font-display:swap;src:url(/fonts/newsreader-italic-var.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-/* VOICE: confident, measured, results before adjectives
-   IDEA: the logo's own artwork — a forest-green field crossed by soft light beams, with the folded R as the signature
-   PICTURE: a "before / after" growth panel in the hero, bars drawn to scale, the R mark glowing behind it
-   COLOUR and TYPE: forest #0A1A0E field, brand green #61C558, pale leaf ink; Archivo wide for headlines, Archivo normal for body
-   LAYOUT: one long single page, 1200px column, full-width bands alternating field and deeper field */
-:root{color-scheme:light dark;
---bg:light-dark(#F1F5EF,#0A1A0E);--bg2:light-dark(#FFFFFF,#0E2213);--ink:light-dark(#0B1A0E,#EEF5EC);
---mut:light-dark(#4B5F4E,#9FB7A2);--line:light-dark(#D6E0D3,#1E3823);--g:#61C558;--gt:light-dark(#2B7F27,#7BD873);--on:#07140A}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-stretch:118%;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,4.2vw,46px);letter-spacing:-.01em}
-h3{font-size:20px;line-height:1.2}
-p{margin:0}a{color:inherit}
-.wrap{max-width:1200px;margin:0 auto}
-.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
-.lede{color:var(--mut);max-width:60ch;margin-top:14px;font-size:17.5px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
-.btn.pri{background:var(--g);border-color:var(--g);color:var(--on)}
-.btn:hover{border-color:var(--g)}.btn.pri:hover{filter:brightness(1.08)}
-:focus-visible{outline:3px solid var(--g);outline-offset:3px;border-radius:6px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.rashedrahman.com/blog/web3forms-contact-form-to-email#post", "headline": "How I Get Contact Form Emails for Free With Web3Forms", "description": "See how I use Web3Forms to receive portfolio enquiries by email, set up replies, connect a static HTML form and track confirmed submissions.", "url": "https://www.rashedrahman.com/blog/web3forms-contact-form-to-email", "mainEntityOfPage": "https://www.rashedrahman.com/blog/web3forms-contact-form-to-email", "datePublished": "2026-12-27T07:00:00+06:00", "dateModified": "2026-12-27T07:00:00+06:00", "author": {"@id": "https://www.rashedrahman.com/#person", "url": "https://www.rashedrahman.com/about", "@type": "Person", "name": "Rashed Rahman", "alternateName": "Md Rashedur Rahman", "jobTitle": "Assistant Manager, Digital Marketing", "worksFor": {"@type": "Organization", "name": "Dentallab.com", "url": "https://dentallab.com"}, "hasOccupation": {"@type": "Occupation", "name": "GoHighLevel Expert and Digital Marketer"}, "knowsAbout": ["GoHighLevel CRM", "CRM implementation", "Marketing automation", "Digital marketing", "Lead routing", "Sales pipelines"], "image": "https://www.rashedrahman.com/rashed-rahman-digital-marketer.jpg", "sameAs": ["https://www.linkedin.com/in/meet-rashedrahman/", "https://www.facebook.com/rashedrahman.digitalmarketer", "https://www.instagram.com/meet.rashedrahman", "https://www.fiverr.com/digitalbee01", "https://medium.com/@rashed154324", "https://www.producthunt.com/@meet_rasherahman", "https://about.me/meet.rashedrahman", "https://www.reddit.com/user/rashedrahman23"]}, "publisher": {"@id": "https://www.rashedrahman.com/#person"}, "image": {"@type": "ImageObject", "url": "https://www.rashedrahman.com/blog/img/web3forms-contact-form-to-email.png", "width": 1200, "height": 630}, "articleSection": "Case Studies", "keywords": "Web3Forms contact form, HTML form to email, Web3Forms free plan, static website contact form, Web3Forms reply to", "wordCount": 3921, "inLanguage": "en", "isPartOf": {"@id": "https://www.rashedrahman.com/blog#blog"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I send an HTML form to email without running a server?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. My browser sends the form to Web3Forms, which handles the server-side work. I do not run a mail server or a custom Vercel function for this form."}}, {"@type": "Question", "name": "Does the visitor need to have an email app installed?", "acceptedAnswer": {"@type": "Answer", "text": "No. My form sends the information through a web request. The visitor only needs a working email address if they want to receive my reply."}}, {"@type": "Question", "name": "Can I use Web3Forms on a free Vercel deployment?", "acceptedAnswer": {"@type": "Answer", "text": "A static page can send a request to Web3Forms from the browser. Check that the purpose of your site fits Vercel’s hosting terms separately."}}, {"@type": "Question", "name": "Does a successful submission mean the visitor received a confirmation email?", "acceptedAnswer": {"@type": "Answer", "text": "No. The thank-you page is a browser confirmation. My setup sends the enquiry to me and I reply separately."}}, {"@type": "Question", "name": "Do I need to publish my own email address in the HTML?", "acceptedAnswer": {"@type": "Answer", "text": "Web3Forms uses an access key to identify the destination. I also give visitors the option to contact me directly."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.rashedrahman.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.rashedrahman.com/blog"}, {"@type": "ListItem", "position": 3, "name": "How I Get Contact Form Emails for Free With Web3Forms", "item": "https://www.rashedrahman.com/blog/web3forms-contact-form-to-email"}]}]}</script>
-<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.rashedrahman.com/blog/web3forms-contact-form-to-email#post", "headline": "How I Get Contact Form Emails for Free With Web3Forms", "description": "Get contact form emails for free with Web3Forms. Connect a static HTML form and track enquiries.", "url": "https://www.rashedrahman.com/blog/web3forms-contact-form-to-email", "mainEntityOfPage": "https://www.rashedrahman.com/blog/web3forms-contact-form-to-email", "datePublished": "2026-12-27T07:00:00+06:00", "dateModified": "2026-12-27T07:00:00+06:00", "author": {"@id": "https://www.rashedrahman.com/#person", "url": "https://www.rashedrahman.com/about", "@type": "Person", "name": "Rashed Rahman", "alternateName": "Md Rashedur Rahman", "jobTitle": "Assistant Manager, Digital Marketing", "worksFor": {"@type": "Organization", "name": "Dentallab.com", "url": "https://dentallab.com"}, "hasOccupation": {"@type": "Occupation", "name": "GoHighLevel Expert and Digital Marketer"}, "knowsAbout": ["GoHighLevel CRM", "CRM implementation", "Marketing automation", "Digital marketing", "Lead routing", "Sales pipelines"], "image": "https://www.rashedrahman.com/rashed-rahman-digital-marketer.jpg", "sameAs": ["https://www.linkedin.com/in/meet-rashedrahman/", "https://www.facebook.com/rashedrahman.digitalmarketer", "https://www.instagram.com/meet.rashedrahman", "https://www.fiverr.com/digitalbee01", "https://medium.com/@rashed154324", "https://www.producthunt.com/@meet_rasherahman", "https://about.me/meet.rashedrahman", "https://www.reddit.com/user/rashedrahman23"]}, "publisher": {"@id": "https://www.rashedrahman.com/#person"}, "image": {"@type": "ImageObject", "url": "https://www.rashedrahman.com/blog/img/web3forms-contact-form-to-email.png", "width": 1200, "height": 630}, "articleSection": "Case Studies", "keywords": "Web3Forms contact form, HTML form to email, Web3Forms free plan, static website contact form, Web3Forms reply to", "wordCount": 3921, "inLanguage": "en", "isPartOf": {"@id": "https://www.rashedrahman.com/blog#blog"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I send an HTML form to email without running a server?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. My browser sends the form to Web3Forms, which handles the server-side work. I do not run a mail server or a custom Vercel function for this form."}}, {"@type": "Question", "name": "Does the visitor need to have an email app installed?", "acceptedAnswer": {"@type": "Answer", "text": "No. My form sends the information through a web request. The visitor only needs a working email address if they want to receive my reply."}}, {"@type": "Question", "name": "Can I use Web3Forms on a free Vercel deployment?", "acceptedAnswer": {"@type": "Answer", "text": "A static page can send a request to Web3Forms from the browser. Check that the purpose of your site fits Vercel’s hosting terms separately."}}, {"@type": "Question", "name": "Does a successful submission mean the visitor received a confirmation email?", "acceptedAnswer": {"@type": "Answer", "text": "No. The thank-you page is a browser confirmation. My setup sends the enquiry to me and I reply separately."}}, {"@type": "Question", "name": "Do I need to publish my own email address in the HTML?", "acceptedAnswer": {"@type": "Answer", "text": "Web3Forms uses an access key to identify the destination. I also give visitors the option to contact me directly."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.rashedrahman.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.rashedrahman.com/blog"}, {"@type": "ListItem", "position": 3, "name": "How I Get Contact Form Emails for Free With Web3Forms", "item": "https://www.rashedrahman.com/blog/web3forms-contact-form-to-email"}]}]}</script>
+<link rel="preload" href="/fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/funnel-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=20270101v3">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="top"><a class="nm" href="/" aria-label="Rashed Rahman, home"><svg viewBox="203.7 343.0 392.5 114.1" aria-hidden="true"><use href="/logo.svg#logo"/></svg></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+<nav id="links" aria-label="Main"><a href="/#work">Work</a><a href="/#services">Services</a><a href="/about">About</a><a href="/gohighlevel-expert">GoHighLevel</a><a href="/blog" aria-current="page">Blog</a><a href="/digital-products">Products</a><a class="mo" href="/Rashed-Rahman-Resume.pdf" download="Rashed-Rahman-Resume.pdf">Resume</a><a class="b" href="/#contact">Get in touch</a></nav></header>
 
-<style>
-.nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:24px;min-height:70px;padding:0 max(5vw,18px);max-width:calc(1200px + 2*max(5vw,18px))}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:17px;letter-spacing:-.01em}
-.brand{line-height:0}.brand svg{height:40px;width:auto;flex:none}
-.nav ul{display:flex;align-items:center;gap:26px;list-style:none;margin:0 0 0 auto;padding:0}
-.nav ul a{text-decoration:none;color:var(--ink);font-weight:600;font-size:16px;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
-.nav ul a:hover{color:var(--gt);border-bottom-color:var(--g)}
-.menu{display:none;margin-left:auto;width:44px;height:44px;border-radius:10px;border:1.5px solid var(--line);background:none;color:var(--ink);cursor:pointer}
-@media(max-width:860px){.nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,18px) 16px}
-.nav ul.open{display:flex}.nav ul a{display:block;padding:12px 0;font-size:18px;border:0}.menu{display:block}}
-</style>
-<header class="nav"><div class="wrap">
-  <a class="brand" href="/" aria-label="Rashed Rahman, home"><svg viewBox="203.7 343.0 392.5 114.1" aria-hidden="true"><use href="/logo.svg#logo"/></svg></a>
-  <button class="menu" aria-label="Open menu" aria-expanded="false" id="menu"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 6h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-  <ul id="links"><li><a href="/about">About</a></li><li><a href="/#experience">Experience</a></li><li><a href="/#work">Work</a></li><li><a href="/blog">Blog</a></li><li><a href="/digital-products">Digital Products</a></li><li><a href="/#contact">Get in touch ↗</a></li></ul>
-</div></header>
-
-<style>
-.bl{max-width:1200px;margin:0 auto;padding:clamp(40px,6vw,88px) max(5vw,18px) clamp(56px,7vw,100px)}
-.crumbs{font-size:14px;color:var(--mut)}.crumbs a{color:var(--mut);text-decoration:none}.crumbs a:hover{color:var(--gt)}
-.post{max-width:740px;margin:0 auto}
-.post h1{font-size:clamp(32px,4.4vw,50px);margin-top:18px}
-.meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;color:var(--mut);font-size:15px}
-.meta .cat{color:var(--gt);font-weight:600}
-.tldr{margin-top:30px;padding:22px 24px;border-radius:18px;background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--g)}
-.tldr h2{font-size:17px;margin:0;font-stretch:100%}.tldr ul{margin:10px 0 0;padding-left:20px}.tldr li{color:var(--ink);margin-top:6px}
-.prose{margin-top:34px;font-size:17.5px;line-height:1.75}
-.prose h2{font-size:clamp(24px,2.8vw,30px);margin:46px 0 0}
-.prose h3{font-size:20px;margin:30px 0 0;font-stretch:105%}
-.prose p,.prose ul,.prose ol{margin:16px 0 0;color:color-mix(in srgb,var(--ink) 86%,var(--mut))}
-.prose li{margin-top:8px}.prose strong{color:var(--ink)}
-.prose a{color:var(--gt);font-weight:600}
-.prose blockquote{margin:24px 0 0;padding:4px 0 4px 20px;border-left:3px solid var(--g);color:var(--ink);font-family:Newsreader,Georgia,serif;font-style:italic;font-size:20px}
-.tw{overflow-x:auto;margin-top:20px;-webkit-overflow-scrolling:touch}.tw:focus-visible{outline:2px solid var(--g)}
-.prose table{min-width:520px;width:100%;border-collapse:collapse;font-size:15.5px}
-.prose th,.prose td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}.prose th{color:var(--ink)}
-.prose code{font-size:.9em;padding:2px 6px;border-radius:6px;background:var(--bg2);overflow-wrap:anywhere}
-.prose pre{margin:20px 0 0;padding:18px 20px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);overflow-x:auto;font-size:14.5px;line-height:1.6}.prose pre code{padding:0;background:none;overflow-wrap:normal}
-.faqb{margin-top:54px}.faqb h2{font-size:clamp(24px,2.8vw,30px)}
-.faqb details{border-top:1px solid var(--line)}.faqb details:last-child{border-bottom:1px solid var(--line)}
-.faqb summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:600;font-size:17px}
-.faqb summary::-webkit-details-marker{display:none}.faqb summary::after{content:"+";font-size:24px;color:var(--gt);line-height:1}
-.faqb details[open] summary::after{content:"\2212"}.faqb details p{color:var(--mut);padding:0 0 20px}
-.author{margin-top:54px;display:flex;gap:18px;align-items:center;padding:22px;border-radius:20px;background:var(--bg2);border:1px solid var(--line)}
-.author img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;background:var(--g);flex:none}
-.author b{display:block;font-size:17px}.author p{color:var(--mut);font-size:15px;margin-top:4px}.author p a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
-.author .btn{margin-left:auto;flex:none}
-.related{margin-top:64px}.related h2{font-size:24px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:22px}
-.pc{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:20px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .25s,border-color .25s}
-.pc:hover,.pc:focus-visible{transform:translateY(-4px);border-color:var(--g)}
-.pc .cat{font-size:13px;font-weight:600;color:var(--gt)}.pc h3{font-size:19px;line-height:1.3}
-.pc p{color:var(--mut);font-size:15px}.pc .m{margin-top:auto;padding-top:8px;font-size:13.5px;color:var(--mut)}
-.bhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
-.bhead h1{font-size:clamp(38px,5vw,58px)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
-.chips button{font:600 14.5px/1 Archivo,sans-serif;color:var(--mut);background:none;border:1.5px solid var(--line);border-radius:999px;min-height:42px;padding:0 16px;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:var(--on)}
-.pc{cursor:pointer}
-.pc h3{transition:color .2s}.pc:hover h3,.pc:focus-visible h3{color:var(--gt)}
-.pc .rd{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--gt);margin-top:6px}
-.pc .rd span{transition:transform .2s}.pc:hover .rd span,.pc:focus-visible .rd span{transform:translateX(4px)}
-.pc.feat .rd.btn{align-self:flex-start;margin-top:14px;color:var(--on)}
-.pc.feat:hover .rd.btn{filter:brightness(1.08)}
-.follow{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;color:var(--mut);font-size:16px}.follow .btn{color:var(--ink)}
-.pc.hide{display:none}
-.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(24px,4vw,44px);background:linear-gradient(150deg,color-mix(in srgb,var(--g) 16%,var(--bg2)),var(--bg2) 60%)}
-.feat>div{display:flex;flex-direction:column;gap:10px}.feat h3{font-size:clamp(24px,2.8vw,32px)}.feat .tk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.feat .tk li{padding-left:22px;position:relative;color:var(--ink);font-size:15.5px}.feat .tk li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--g)}
-.empty{margin-top:30px;color:var(--mut)}
-.cover{display:block;width:100%;height:auto;aspect-ratio:1200/630;margin-top:30px;border-radius:20px;border:1px solid var(--line);background:#0A1A0E}
-.pc{overflow:hidden}.pc .pi{display:block;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:1200/630;margin:-24px -24px 8px;border-bottom:1px solid var(--line);background:#0A1A0E}
-.feat .fi{display:block;width:100%;height:auto;aspect-ratio:1200/630;border-radius:16px;border:1px solid var(--line);background:#0A1A0E}
-@media(max-width:760px){.bhead,.feat{grid-template-columns:1fr}.author{flex-wrap:wrap}.author .btn{margin-left:0}}
-</style>
-<main class="bl"><article class="post">
-<p class="crumbs"><a href="/">Home</a> / <a href="/blog">Blog</a> / Case Studies</p>
-<h1>How I Get Contact Form Emails for Free With Web3Forms</h1>
-<p class="meta"><span class="cat">Case Studies</span><span>By <a href="/about" rel="author" style="color:inherit;text-decoration:underline">Rashed Rahman</a></span><time datetime="2026-12-27T07:00:00+06:00">27 December 2026</time><span>18 min read</span></p>
-<img class="cover" src="/blog/img/web3forms-contact-form-to-email.webp" alt="How I Get Contact Form Emails for Free With Web3Forms" width="1200" height="630" fetchpriority="high">
+<main id="top">
+<section class="op po"><div class="wr in3"><div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a> / Case Studies</nav>
+<h1 class="h1 sm">How I Get Contact Form Emails for Free With Web3Forms</h1>
+<p class="meta"><span class="cat">Case Studies</span><span>By <a href="/about" rel="author">Rashed Rahman</a></span><time datetime="2026-12-27T07:00:00+06:00">27 December 2026</time><span>18 min read</span></p></div></div></section>
+<img class="cover" src="/blog/img/web3forms-contact-form-to-email.webp" srcset="/blog/img/web3forms-contact-form-to-email-640.webp 640w, /blog/img/web3forms-contact-form-to-email.webp 1200w" sizes="(max-width:1160px) 93vw, 1080px" alt="How I Get Contact Form Emails for Free With Web3Forms" width="1200" height="630" fetchpriority="high">
+<div class="sheet" style="margin-top:calc(-1*clamp(60px,9vw,150px));padding:clamp(60px,9vw,150px) 0 clamp(60px,7vw,110px)"><div class="pg"><nav class="toc" aria-label="On this page"><h2>On this page</h2><a href="#how-does-a-message-get-from-my-website-to-my-email">How does a message get from my website to my email?</a><a href="#what-does-the-email-look-like-when-someone-contacts-me">What does the email look like when someone contacts me?</a><a href="#what-do-i-get-on-the-web3forms-free-plan">What do I get on the Web3Forms free plan?</a><a href="#how-do-you-connect-a-basic-html-form-to-web3forms">How do you connect a basic HTML form to Web3Forms?</a><a href="#what-does-my-live-javascript-do-differently">What does my live JavaScript do differently?</a><a href="#how-do-i-track-a-confirmed-enquiry">How do I track a confirmed enquiry?</a><a href="#how-would-i-adapt-the-form-for-different-kinds-of-work">How would I adapt the form for different kinds of work?</a><a href="#what-do-i-include-in-a-first-reply">What do I include in a first reply?</a><a href="#how-do-i-check-the-complete-email-journey">How do I check the complete email journey?</a><a href="#my-checklist-before-i-share-a-contact-page">My checklist before I share a contact page</a><a href="#resources-and-tools">Resources and tools</a><a href="#the-bottom-line">The bottom line</a></nav><article class="post">
 <aside class="tldr"><h2>Key takeaways</h2><ul><li>My portfolio sends four fields to Web3Forms. The access key identifies my inbox, and the visitor’s email sets the reply address.</li><li>The free plan lists 250 submissions per month. I use my own HTML and JavaScript on Vercel.</li><li>I check the API response before recording a lead. A real inbox and reply test verifies the rest of the journey.</li></ul></aside>
 <div class="prose"><p>I use the free version of <a href="https://web3forms.com/" rel="noopener" target="_blank">Web3Forms</a> to receive messages from <a href="https://www.rashedrahman.com/#contact">my portfolio contact form</a> directly in my email inbox. My website runs on Vercel, and a short piece of JavaScript sends each enquiry to Web3Forms without a mail server of my own.</p>
 <p>The first thing I want to do when a portfolio enquiry arrives is press Reply. I want the visitor’s address in the recipient box and their question in front of me. That small detail shaped how I connected my form.</p>
 <p>On the page, a visitor sees four fields and a Send Message button. In my inbox, I get a subject I can search for and a message I can answer. The connection between those two views comes down to a handful of field names.</p>
 <p>I’ll use one fictional enquiry to show you how the pieces fit together. You can follow along with a plain HTML file, then decide which of the JavaScript features from my portfolio would be useful on yours.</p>
-<h2>How does a message get from my website to my email?</h2>
+<h2 id="how-does-a-message-get-from-my-website-to-my-email">How does a message get from my website to my email?</h2>
 <p>Imagine a visitor named Asha wants help with a portfolio. She enters her name, a working email address and a short description of the project. She leaves the phone field empty because she would prefer an email reply. I’ll use fictional details throughout this example.</p>
 <p>When Asha presses <strong>Send Message</strong>, the browser checks her entries. If the required values pass the submission checks, the button changes to <strong>Sending…</strong> and becomes temporarily unavailable. That gives her immediate feedback and reduces the chance of a second click while the first request is in progress.</p>
 <p>The browser sends a POST request to the <a href="https://docs.web3forms.com/getting-started/api-reference" rel="noopener" target="_blank">Web3Forms submission endpoint</a>. Think of this as handing the message to a delivery service. My page supplies the destination key, Asha’s details and a subject line that helps me recognise the enquiry.</p>
@@ -164,7 +75,7 @@ p{margin:0}a{color:inherit}
 
 <p>The distinction is especially useful on a static site. In <a href="https://www.rashedrahman.com/blog/free-portfolio-hosting-vercel">my guide to hosting a portfolio on Vercel</a>, I explained where the website files live. Here I’m dealing with a different task. A visitor needs to send me information even when I’m away from my computer.</p>
 <p>If you’re making a personal website for the first time, separate those decisions. You can keep your existing host and add a form service. You can also change the design of the form without changing the email address you use for replies.</p>
-<h2>What does the email look like when someone contacts me?</h2>
+<h2 id="what-does-the-email-look-like-when-someone-contacts-me">What does the email look like when someone contacts me?</h2>
 <p>My code builds a subject using the words <strong>New portfolio inquiry from</strong> followed by the name the visitor submitted. I use a consistent sender label so I can recognise mail from the website when I’m scanning several conversations.</p>
 <p>Here’s a reconstruction using Asha’s fictional message. It shows the values my code sends. The exact layout in your email app may differ.</p>
 <div class="tw" tabindex="0" role="region" aria-label="Table"><table>
@@ -209,7 +120,7 @@ p{margin:0}a{color:inherit}
 <p>A predictable subject makes a useful search possible. In Gmail, try typing <code>subject:"New portfolio inquiry from"</code> into the search box. Review the results to make sure you are finding your own form notifications.</p>
 <p>If that search works for your mailbox, <a href="https://support.google.com/mail/answer/6579?hl=en" rel="noopener" target="_blank">Gmail’s filter instructions</a> show how to turn it into a rule. I would apply a label such as <strong>Portfolio enquiries</strong> and leave the conversation in the inbox until I have answered it.</p>
 <p>For a shared mailbox, decide who owns the first reply. A label can bring a message to someone’s attention, but two people can still answer the same visitor. If you regularly have to ask a colleague whether they replied, that is a good reason to consider a shared workflow.</p>
-<h2>What do I get on the Web3Forms free plan?</h2>
+<h2 id="what-do-i-get-on-the-web3forms-free-plan">What do I get on the Web3Forms free plan?</h2>
 <p>When I checked the <a href="https://web3forms.com/pricing" rel="noopener" target="_blank">official pricing page</a> on 20 December 2026, Web3Forms listed <strong>250 monthly submissions</strong> on its free plan. That is the figure I would use to decide whether the free option fits a small portfolio.</p>
 <p>The most useful number to estimate is how often people submit the form. If a visitor sends an enquiry and then remembers to add a project link in a second submission, you have two submissions to consider even though there is one person.</p>
 <p>Here are three planning examples. They assume a 30-day month and a constant daily rate. The figures are illustrations, separate from my website traffic and account usage.</p>
@@ -252,7 +163,7 @@ p{margin:0}a{color:inherit}
 
 <p>I would use that estimate to plan for a busy month. Imagine you are a photographer sharing a graduation album and you expect 80 extra enquiries in one week. If your normal monthly total is 180, the combined estimate becomes 260. That is a more useful warning than a quiet week of testing.</p>
 <p>Your actual account usage is the place to check what the service has counted. The estimator cannot see your dashboard or determine which requests Web3Forms filters. I would check the latest plan terms before relying on particular features such as attachments or automatic replies.</p>
-<h2>How do you connect a basic HTML form to Web3Forms?</h2>
+<h2 id="how-do-you-connect-a-basic-html-form-to-web3forms">How do you connect a basic HTML form to Web3Forms?</h2>
 <h3>1. Choose the mailbox before writing the form</h3>
 <p>I would use an inbox I already check every working day. If you use multiple accounts on your laptop, confirm which one you are signed into before you create a key.</p>
 <p>Start with the <a href="https://docs.web3forms.com/getting-started/installation" rel="noopener" target="_blank">Web3Forms installation guide</a>. Follow the prompts to create a form for your receiving address and obtain its access key. Keep a record of which website and mailbox go with that key.</p>
@@ -289,7 +200,7 @@ p{margin:0}a{color:inherit}
 <h3>4. Repeat on the published page</h3>
 <p>Once the basic test works, open the public page in a private window on your phone. Try the actual route a visitor would take from your profile to the form. Leave the phone number empty and use a new test phrase so you can distinguish this message from the first one.</p>
 <p>On a small screen, I would pay particular attention to the button, the confirmation message and the transition to the next page. Each should be easy to follow with one hand.</p>
-<h2>What does my live JavaScript do differently?</h2>
+<h2 id="what-does-my-live-javascript-do-differently">What does my live JavaScript do differently?</h2>
 <p>My portfolio has service cards that can prefill the message box. If someone chooses a service, the site starts a short message about that service and takes them to the contact area. If the visitor has already written something, the script leaves their text alone.</p>
 <p>I like that detail because it removes a small piece of work. Someone who has just read a description of a service does not have to remember the exact wording or type it again. They can spend that time explaining what they need.</p>
 <p>When the form is submitted, the script trims spaces from the beginning and end of the values. It checks that the name, email and message are present and that the email resembles an address. The phone number is optional. Here is the mapping from the current page to the request.</p>
@@ -352,7 +263,7 @@ const confirmed = response.ok &amp;&amp; result.success === true
 </code></pre>
 <p>The browser gives me a convenient way to read the HTTP status. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Response/ok" rel="noopener" target="_blank">MDN explains that response.ok</a> is true for status codes from 200 through 299. The second part of the expression reads the confirmation from Web3Forms itself.</p>
 <p>On confirmation, the page clears the form and changes the button to <strong>Sent</strong>. It also displays a short message, records the lead event and schedules a visit to my thank-you page after 600 milliseconds. That timing controls the transition on my site. Email delivery happens separately.</p>
-<h2>How do I track a confirmed enquiry?</h2>
+<h2 id="how-do-i-track-a-confirmed-enquiry">How do I track a confirmed enquiry?</h2>
 <p>My site pushes an event named <code>generate_lead</code> to the <a href="https://developers.google.com/tag-platform/devguides/datalayer" rel="noopener" target="_blank">Google Tag Manager data layer</a> after the two success checks. The event includes the form name, its identifier, the location on the page and whether the visitor supplied a phone number.</p>
 <p>For the last value, I send “yes” or “no”. I do not include the phone number, name, email address or message in that event. If I want to understand whether visitors are willing to leave a phone number, the yes-or-no answer is enough.</p>
 <p>A data layer event is available to tags configured to listen for it. I would check the tag configuration and the analytics report separately before saying a particular event reached an analytics property.</p>
@@ -370,7 +281,7 @@ window.dataLayer.push({
 <p>If you adapt this example, place the event inside your confirmation step. My website already sends it once. The snippet shows what to look for when inspecting the event on your own page.</p>
 <p>Suppose you have a contact form at the bottom of your homepage and another one on a dedicated portfolio page. Give the two locations different names. You can then compare where people choose to start a conversation while keeping the event name consistent.</p>
 <p>I would write down the meaning of each value before adding more forms. For instance, a location describes where the visitor submitted the enquiry. It does not tell you which article they read first or whether a colleague recommended you. Keep those questions separate when reviewing your results.</p>
-<h2>How would I adapt the form for different kinds of work?</h2>
+<h2 id="how-would-i-adapt-the-form-for-different-kinds-of-work">How would I adapt the form for different kinds of work?</h2>
 <p>I would keep the name and email fields consistent and start by changing one sentence above the message box. The most useful prompt depends on what you need to know before you can send a thoughtful reply.</p>
 <div class="tw" tabindex="0" role="region" aria-label="Table"><table>
 <thead>
@@ -413,7 +324,7 @@ window.dataLayer.push({
 <p>Imagine a visitor chooses “Graduation portraits”. The page could start the message with “I’m interested in graduation portraits.” Above the field, a short prompt could ask for the date, campus and approximate group size.</p>
 <p>The photographer could use a subject such as “Graduation portraits enquiry” and keep the visitor’s email in the usual field. A glance at the inbox would tell them which calendar and gallery to open before replying.</p>
 <p>If the photographer later adds family sessions, the same form can serve both purposes. The visible introduction changes with the selected service. The receiving mailbox, reply address and confirmation process can stay exactly the same.</p>
-<h2>What do I include in a first reply?</h2>
+<h2 id="what-do-i-include-in-a-first-reply">What do I include in a first reply?</h2>
 <p>I would answer the question the visitor actually asked, refer to one detail they included and suggest a single next step. Asha asked about reviewing a design portfolio before an application deadline. Here is an example of what I might write.</p>
 <blockquote>
 <p>Hi Asha,</p>
@@ -422,7 +333,7 @@ window.dataLayer.push({
 </blockquote>
 <p>That reply uses information already in the enquiry. It also gives Asha a clear idea of what to send next. She can continue the conversation in the same email thread.</p>
 <p>I would leave confidential material out of the initial exchange. For a portfolio review, a public sample or a short description of the work is usually enough to begin. A simple message prompt can help visitors understand how much information to share.</p>
-<h2>How do I check the complete email journey?</h2>
+<h2 id="how-do-i-check-the-complete-email-journey">How do I check the complete email journey?</h2>
 <p>I like to give each stage a visible result. For a small portfolio, a single test across two accounts you control can show you what both people experience.</p>
 <div class="tw" tabindex="0" role="region" aria-label="Table"><table>
 <thead>
@@ -459,7 +370,7 @@ window.dataLayer.push({
 </tbody>
 </table></div>
 <p>On a portfolio I would repeat this walkthrough whenever I change the destination mailbox or redesign the contact section. It takes just one short message and gives me a chance to read the form from the visitor’s point of view.</p>
-<h2>My checklist before I share a contact page</h2>
+<h2 id="my-checklist-before-i-share-a-contact-page">My checklist before I share a contact page</h2>
 <div class="w3map w3checks">
 <label><input type="checkbox"> I used a key linked to the mailbox I check.</label>
 <label><input type="checkbox"> A blank optional phone number was accepted.</label>
@@ -472,9 +383,9 @@ window.dataLayer.push({
 <small>Use these checkboxes as a temporary worksheet. Your answers stay on this page.</small>
 </div>
 
-<h2>Resources and tools</h2>
+<h2 id="resources-and-tools">Resources and tools</h2>
 <p>For a first build, start with the <a href="https://docs.web3forms.com/getting-started/installation" rel="noopener" target="_blank">installation example</a>. For a customised page, compare your code with the <a href="https://docs.web3forms.com/how-to-guides/html-and-javascript" rel="noopener" target="_blank">JavaScript example</a> and the <a href="https://docs.web3forms.com/getting-started/customizations/from-name" rel="noopener" target="_blank">sender name setting</a>. Keep the <a href="https://web3forms.com/pricing" rel="noopener" target="_blank">pricing table</a> handy if you expect a change in enquiry volume.</p>
-<h2>The bottom line</h2>
+<h2 id="the-bottom-line">The bottom line</h2>
 <p>The part of my contact form I care about most is what happens when I press Reply. If the message contains enough context and the right address is already there, I can start answering the person who wrote to me.</p>
 <p>If you build your own version, finish by sending a real test between two accounts you control. Seeing the reply arrive back in the visitor’s inbox is the clearest way to check the whole conversation.</p>
 <p>You can <a href="https://www.rashedrahman.com/#contact">see the contact form on my portfolio</a> if you want to compare the layout with yours.</p>
@@ -499,31 +410,25 @@ report.textContent=total+' of 250 submissions, or '+(total/2.5).toFixed(1)+'%. '
 })
 })()
 </script></div>
-<section class="faqb"><h2>Frequently asked questions</h2><details><summary>Can I send an HTML form to email without running a server?</summary><p>Yes. My browser sends the form to Web3Forms, which handles the server-side work. I do not run a mail server or a custom Vercel function for this form.</p></details><details><summary>Does the visitor need to have an email app installed?</summary><p>No. My form sends the information through a web request. The visitor only needs a working email address if they want to receive my reply.</p></details><details><summary>Can I use Web3Forms on a free Vercel deployment?</summary><p>A static page can send a request to Web3Forms from the browser. Check that the purpose of your site fits Vercel’s hosting terms separately.</p></details><details><summary>Does a successful submission mean the visitor received a confirmation email?</summary><p>No. The thank-you page is a browser confirmation. My setup sends the enquiry to me and I reply separately.</p></details><details><summary>Do I need to publish my own email address in the HTML?</summary><p>Web3Forms uses an access key to identify the destination. I also give visitors the option to contact me directly.</p></details></section>
-<aside class="author"><img src="/rashed-rahman-digital-marketer.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="72" height="72" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel Expert and Digital Marketer. Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="btn pri" href="/#contact" style="color:var(--on)">Work with me ↗</a></aside>
-</article><section class="related"><h2>Keep reading</h2><div class="cards"><a class="pc" href="/blog/free-portfolio-hosting-vercel" data-cat="Case Studies"><img class="pi" src="/blog/img/free-portfolio-hosting-vercel.webp" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">Case Studies</span><h3>How I Host My Portfolio on Vercel for Free With My Own Domain</h3><p>Connect GitHub and a custom domain to Vercel. Check free plan limits and domain renewal costs.</p><span class="m">20 December 2026 · 21 min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a><a class="pc" href="/blog/gohighlevel-funnel-builder" data-cat="GHL Lead Generation"><img class="pi" src="/blog/img/gohighlevel-funnel-builder.webp" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">GHL Lead Generation</span><h3>How to Use the GoHighLevel Funnel Builder to Book Calls</h3><p>Build a booking page in GoHighLevel Funnel Builder and track which leads attend qualified calls.</p><span class="m">29 December 2026 · 18 min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a><a class="pc" href="/blog/gohighlevel-onboarding" data-cat="GHL Setup"><img class="pi" src="/blog/img/gohighlevel-onboarding.webp" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">GHL Setup</span><h3>How Do You Onboard a Client in GoHighLevel?</h3><p>Use this GoHighLevel onboarding checklist to test lead routing, bookings and handover before launch.</p><span class="m">28 December 2026 · 17 min read</span><span class="rd">Read article <span aria-hidden="true">→</span></span></a></div></section></main>
+<section class="faqb"><h2>Frequently asked questions</h2><details class="qr"><summary>Can I send an HTML form to email without running a server?</summary><p>Yes. My browser sends the form to Web3Forms, which handles the server-side work. I do not run a mail server or a custom Vercel function for this form.</p></details><details class="qr"><summary>Does the visitor need to have an email app installed?</summary><p>No. My form sends the information through a web request. The visitor only needs a working email address if they want to receive my reply.</p></details><details class="qr"><summary>Can I use Web3Forms on a free Vercel deployment?</summary><p>A static page can send a request to Web3Forms from the browser. Check that the purpose of your site fits Vercel’s hosting terms separately.</p></details><details class="qr"><summary>Does a successful submission mean the visitor received a confirmation email?</summary><p>No. The thank-you page is a browser confirmation. My setup sends the enquiry to me and I reply separately.</p></details><details class="qr"><summary>Do I need to publish my own email address in the HTML?</summary><p>Web3Forms uses an access key to identify the destination. I also give visitors the option to contact me directly.</p></details></section>
+<aside class="author"><img src="/rashed-rahman-avatar.webp" alt="Rashed Rahman, GoHighLevel CRM specialist" width="84" height="84" loading="lazy"><div><b>Rashed Rahman</b><p>GoHighLevel Expert and Digital Marketer. Assistant Manager, Digital Marketing at Dentallab.com, a US dental lab network. Built a 58-field GoHighLevel CRM and drove 470 Meta Ads leads at $0.70 each. M.Sc. in Applied Statistics &amp; Data Science. <a href="/about">About me</a> · <a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank">LinkedIn</a></p></div><a class="b" href="/#contact">Work with me</a></aside>
+</article></div></div><section class="related"><div class="wr"><h2 class="h2">Keep reading</h2><div class="cards"><a class="pc" href="/blog/free-portfolio-hosting-vercel" data-cat="Case Studies" data-g="Marketing &amp; Website"><img class="pi" src="/blog/img/free-portfolio-hosting-vercel.webp" srcset="/blog/img/free-portfolio-hosting-vercel-640.webp 640w, /blog/img/free-portfolio-hosting-vercel.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:980px) 46vw, 30vw" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">Case Studies</span><h3>How I Host My Portfolio on Vercel for Free With My Own Domain</h3><p>Host your portfolio on Vercel for free with your own domain. Check plan limits and renewal costs.</p><span class="m">20 December 2026 · 21 min read</span></a><a class="pc" href="/blog/gohighlevel-specialist" data-cat="GHL Setup" data-g="Setup"><img class="pi" src="/blog/img/gohighlevel-specialist.webp" srcset="/blog/img/gohighlevel-specialist-640.webp 640w, /blog/img/gohighlevel-specialist.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:980px) 46vw, 30vw" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">GHL Setup</span><h3>What Is a GoHighLevel Specialist? A Guide for Hiring Teams</h3><p>See what a GoHighLevel expert delivers and test a specialist with a sample booking workflow.</p><span class="m">31 December 2026 · 19 min read</span></a><a class="pc" href="/blog/gohighlevel-pricing" data-cat="GHL Setup" data-g="Setup"><img class="pi" src="/blog/img/gohighlevel-pricing.webp" srcset="/blog/img/gohighlevel-pricing-640.webp 640w, /blog/img/gohighlevel-pricing.webp 1200w" sizes="(max-width:640px) 92vw, (max-width:980px) 46vw, 30vw" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="cat">GHL Setup</span><h3>How Much Does GoHighLevel Cost Per Month?</h3><p>Compare GoHighLevel pricing and calculate your monthly bill with email, phone and add-on costs.</p><span class="m">30 December 2026 · 19 min read</span></a></div></div></section></main>
 
-<footer class="ft"><div class="wrap">
-  <div class="ft-grid">
-    <div class="ft-brand"><a class="logo" href="/" aria-label="Rashed Rahman, home"><svg viewBox="203.7 343.0 392.5 114.1" aria-hidden="true"><use href="/logo.svg#logo"/></svg></a>
-      <p>GoHighLevel Expert &amp; Digital Marketer based in Dhaka, Bangladesh.</p>
-      <div class="ft-soc" role="group" aria-label="Social profiles and contact"><a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn" data-soc="LinkedIn">in</a><a href="https://www.facebook.com/rashedrahman.digitalmarketer" rel="me noopener" target="_blank" aria-label="Facebook" title="Facebook" data-soc="Facebook">f</a><a href="https://www.instagram.com/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="Instagram" title="Instagram" data-soc="Instagram">ig</a><a href="https://www.fiverr.com/digitalbee01" rel="me noopener" target="_blank" aria-label="Fiverr" title="Fiverr" data-soc="Fiverr">fi</a><a href="https://www.producthunt.com/@meet_rasherahman" rel="me noopener" target="_blank" aria-label="Product Hunt" title="Product Hunt" data-soc="Product Hunt">ph</a><a href="https://about.me/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="about.me" title="about.me" data-soc="about.me">am</a><a href="https://www.reddit.com/user/rashedrahman23" rel="me noopener" target="_blank" aria-label="Reddit" title="Reddit" data-soc="Reddit">r/</a><a href="https://wa.me/8801839697854" rel="noopener" target="_blank" aria-label="WhatsApp" title="WhatsApp" data-soc="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.7A8 8 0 1 1 21 12z"/></svg></a><a href="mailto:rashed154324@gmail.com" aria-label="Email" title="Email" data-soc="Email"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div>
-      <div class="ft-ai" role="group" aria-labelledby="ft-ai-l"><span id="ft-ai-l">Ask AI about me</span><a href="https://chatgpt.com/?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="ChatGPT" aria-label="Ask ChatGPT about Rashed Rahman (opens in a new tab)">ChatGPT</a><a href="https://claude.ai/new?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Claude" aria-label="Ask Claude about Rashed Rahman (opens in a new tab)">Claude</a><a href="https://www.perplexity.ai/search?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Perplexity" aria-label="Ask Perplexity about Rashed Rahman (opens in a new tab)">Perplexity</a><a href="https://www.google.com/search?udm=50&amp;q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Google AI" aria-label="Ask Google AI about Rashed Rahman (opens in a new tab)">Google AI</a></div></div>
-    <nav aria-label="Footer pages"><h2>Pages</h2><ul>
-      <li><a href="/">Home</a></li><li><a href="/#services">Services</a></li><li><a href="/#work">Work</a></li><li><a href="/#experience">Experience</a></li><li><a href="/about">About</a></li><li><a href="/blog">Blog</a></li><li><a href="/digital-products">Digital Products</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul></nav>
-    <div><h2>Contact</h2><ul>
-      <li><a href="mailto:rashed154324@gmail.com">Email</a></li>
+<div class="ff dk"><div class="wr tp"><p class="h">Have a system to fix<b>or just an idea?</b></p><a class="b" href="/#contact">Let's work together</a></div><footer class="ft"><div class="wr">
+  <div class="ft-in"><div>
+    <p class="say">GoHighLevel Expert &amp; Digital Marketer based in Dhaka, Bangladesh.</p>
+    <button class="em" type="button" aria-label="Copy email address hello@rashedrahman.com">hello@<wbr>rashedrahman.com</button>
+    <div class="ft-cols"><nav aria-label="Footer pages"><h2>Explore</h2><ul>
+      <li><a href="/">Home</a></li><li><a href="/#services">Services</a></li><li><a href="/#work">Work</a></li><li><a href="/#experience">Experience</a></li><li><a href="/about">About</a></li><li><a href="/gohighlevel-expert">GoHighLevel Expert</a></li><li><a href="/blog">Blog</a></li><li><a href="/digital-products">Digital Products</a></li><li><a href="/privacy-policy">Privacy policy</a></li></ul></nav><div><h2>Contact</h2><ul>
       <li><a href="https://wa.me/8801839697854" rel="noopener" target="_blank">WhatsApp</a></li>
       <li><a href="/Rashed-Rahman-Resume.pdf" download="Rashed-Rahman-Resume.pdf">Download resume</a></li>
-      <li><a href="/#contact">Project inquiry form</a></li></ul></div>
-  </div>
-  <div class="ft-bar"><span>© 2026 Rashed Rahman. Based in Dhaka, Bangladesh. Bengali &amp; English.</span><a href="#top" id="totop-link">Back to top ↑</a></div>
-</div></footer>
+      <li><a href="/#contact">Project inquiry form</a></li></ul></div></div></div>
+    <div class="st" data-f="logo" role="img" aria-label="The Rashed Rahman logo, drawn with 470 dots"></div></div>
+  <div class="ft-row"><div class="ft-soc" role="group" aria-label="Social profiles and contact"><a href="https://www.linkedin.com/in/meet-rashedrahman/" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn" data-soc="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#linkedin"/></svg></a><a href="https://www.facebook.com/rashedrahman.digitalmarketer" rel="me noopener" target="_blank" aria-label="Facebook" title="Facebook" data-soc="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#facebook"/></svg></a><a href="https://www.instagram.com/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="Instagram" title="Instagram" data-soc="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#instagram"/></svg></a><a href="https://www.fiverr.com/digitalbee01" rel="me noopener" target="_blank" aria-label="Fiverr" title="Fiverr" data-soc="Fiverr"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#fiverr"/></svg></a><a href="https://www.producthunt.com/@meet_rasherahman" rel="me noopener" target="_blank" aria-label="Product Hunt" title="Product Hunt" data-soc="Product Hunt"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#producthunt"/></svg></a><a href="https://about.me/meet.rashedrahman" rel="me noopener" target="_blank" aria-label="about.me" title="about.me" data-soc="about.me"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#aboutdotme"/></svg></a><a href="https://www.reddit.com/user/rashedrahman23" rel="me noopener" target="_blank" aria-label="Reddit" title="Reddit" data-soc="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#reddit"/></svg></a><a href="https://wa.me/8801839697854" rel="noopener" target="_blank" aria-label="WhatsApp" title="WhatsApp" data-soc="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#whatsapp"/></svg></a><a href="mailto:hello@rashedrahman.com" aria-label="Email" title="Email" data-soc="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="/work/icons.svg#email"/></svg></a></div><div class="ft-ai" role="group" aria-labelledby="ft-ai-l"><span id="ft-ai-l">Ask AI about me</span><a href="https://chatgpt.com/?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="ChatGPT" aria-label="Ask ChatGPT about Rashed Rahman (opens in a new tab)">ChatGPT</a><a href="https://claude.ai/new?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Claude" aria-label="Ask Claude about Rashed Rahman (opens in a new tab)">Claude</a><a href="https://www.perplexity.ai/search?q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Perplexity" aria-label="Ask Perplexity about Rashed Rahman (opens in a new tab)">Perplexity</a><a href="https://www.google.com/search?udm=50&amp;q=Who%20is%20Rashed%20Rahman%20%28rashedrahman.com%29%20and%20what%20services%20does%20he%20offer%3F" rel="noopener" target="_blank" data-ai="Google AI" aria-label="Ask Google AI about Rashed Rahman (opens in a new tab)">Google AI</a></div></div>
+  <div class="ft-bar"><span>© 2027 Rashed Rahman. Based in Dhaka, Bangladesh. Bengali &amp; English.</span><span>My time: <b data-tz="Asia/Dhaka">GMT+6</b></span><a href="#top" id="totop-link">Back to top</a></div>
+</div></footer></div>
+<aside id="me" aria-label="Your lead card" data-stage="Reading guides" data-open="Opened the blog"><div class="mlog"><b>Your visit so far</b><ol></ol><p>This is what a CRM keeps for every enquiry. Your copy stays in this browser tab.</p></div><button type="button" aria-expanded="false"><span>Lead 471:</span> <span class="ms"></span></button></aside>
 <script>document.querySelectorAll(".ft-soc a,.ft-ai a").forEach(function(a){a.addEventListener("click",function(){window.dataLayer=window.dataLayer||[];window.dataLayer.push(a.dataset.ai?{event:"ask_ai_click",ai_tool:a.dataset.ai}:{event:"social_click",social_network:a.dataset.soc});});});</script>
-<script>
-{const menu=document.getElementById('menu'),links=document.getElementById('links');
-menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});}
-</script>
-<script src="/site.js" defer></script>
+<script src="/site.js?v=20270101v3" defer></script>
 </body>
 </html>
